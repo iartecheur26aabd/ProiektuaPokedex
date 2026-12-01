@@ -1,0 +1,7042 @@
+[
+  {
+    "pokedex_id": 1,
+    "izena": "bulbasaur",
+    "altuera_m": 0.7,
+    "pisua_kg": 6.9,
+    "oinarrizko_esperientzia": 64,
+    "estatistikak": {
+      "hp": 45,
+      "erasoa": 49,
+      "defentsa": 49,
+      "eraso_berezia": 65,
+      "defentsa_berezia": 65,
+      "abiadura": 45
+    },
+    "mota_id": [
+      12,
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 65,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 34,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      13,
+      14,
+      15,
+      20,
+      22,
+      29,
+      33,
+      34,
+      36,
+      38,
+      45,
+      70
+    ],
+    "espezie_id": 1,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png"
+  },
+  {
+    "pokedex_id": 2,
+    "izena": "ivysaur",
+    "altuera_m": 1.0,
+    "pisua_kg": 13.0,
+    "oinarrizko_esperientzia": 142,
+    "estatistikak": {
+      "hp": 60,
+      "erasoa": 62,
+      "defentsa": 63,
+      "eraso_berezia": 80,
+      "defentsa_berezia": 80,
+      "abiadura": 60
+    },
+    "mota_id": [
+      12,
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 65,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 34,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      14,
+      15,
+      20,
+      22,
+      29,
+      33,
+      34,
+      36,
+      38,
+      45,
+      46,
+      70
+    ],
+    "espezie_id": 2,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/2.png"
+  },
+  {
+    "pokedex_id": 3,
+    "izena": "venusaur",
+    "altuera_m": 2.0,
+    "pisua_kg": 100.0,
+    "oinarrizko_esperientzia": 236,
+    "estatistikak": {
+      "hp": 80,
+      "erasoa": 82,
+      "defentsa": 83,
+      "eraso_berezia": 100,
+      "defentsa_berezia": 100,
+      "abiadura": 80
+    },
+    "mota_id": [
+      12,
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 65,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 34,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      14,
+      15,
+      20,
+      22,
+      29,
+      33,
+      34,
+      36,
+      38,
+      45,
+      46,
+      63
+    ],
+    "espezie_id": 3,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png"
+  },
+  {
+    "pokedex_id": 4,
+    "izena": "charmander",
+    "altuera_m": 0.6,
+    "pisua_kg": 8.5,
+    "oinarrizko_esperientzia": 62,
+    "estatistikak": {
+      "hp": 39,
+      "erasoa": 52,
+      "defentsa": 43,
+      "eraso_berezia": 60,
+      "defentsa_berezia": 50,
+      "abiadura": 65
+    },
+    "mota_id": [
+      10
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 66,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 94,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      7,
+      9,
+      10,
+      14,
+      15,
+      17,
+      25,
+      29,
+      33,
+      34,
+      36
+    ],
+    "espezie_id": 4,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png"
+  },
+  {
+    "pokedex_id": 5,
+    "izena": "charmeleon",
+    "altuera_m": 1.1,
+    "pisua_kg": 19.0,
+    "oinarrizko_esperientzia": 142,
+    "estatistikak": {
+      "hp": 58,
+      "erasoa": 64,
+      "defentsa": 58,
+      "eraso_berezia": 80,
+      "defentsa_berezia": 65,
+      "abiadura": 80
+    },
+    "mota_id": [
+      10
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 66,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 94,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      7,
+      9,
+      10,
+      14,
+      15,
+      25,
+      29,
+      33,
+      34,
+      36,
+      38
+    ],
+    "espezie_id": 5,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/5.png"
+  },
+  {
+    "pokedex_id": 6,
+    "izena": "charizard",
+    "altuera_m": 1.7,
+    "pisua_kg": 90.5,
+    "oinarrizko_esperientzia": 240,
+    "estatistikak": {
+      "hp": 78,
+      "erasoa": 84,
+      "defentsa": 78,
+      "eraso_berezia": 109,
+      "defentsa_berezia": 85,
+      "abiadura": 100
+    },
+    "mota_id": [
+      10,
+      3
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 66,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 94,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      7,
+      9,
+      10,
+      14,
+      15,
+      17,
+      19,
+      25,
+      29,
+      33,
+      34
+    ],
+    "espezie_id": 6,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png"
+  },
+  {
+    "pokedex_id": 7,
+    "izena": "squirtle",
+    "altuera_m": 0.5,
+    "pisua_kg": 9.0,
+    "oinarrizko_esperientzia": 63,
+    "estatistikak": {
+      "hp": 44,
+      "erasoa": 48,
+      "defentsa": 65,
+      "eraso_berezia": 50,
+      "defentsa_berezia": 64,
+      "abiadura": 43
+    },
+    "mota_id": [
+      11
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 67,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 44,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      8,
+      25,
+      29,
+      33,
+      34,
+      36,
+      38,
+      39,
+      44,
+      54,
+      55
+    ],
+    "espezie_id": 7,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png"
+  },
+  {
+    "pokedex_id": 8,
+    "izena": "wartortle",
+    "altuera_m": 1.0,
+    "pisua_kg": 22.5,
+    "oinarrizko_esperientzia": 142,
+    "estatistikak": {
+      "hp": 59,
+      "erasoa": 63,
+      "defentsa": 80,
+      "eraso_berezia": 65,
+      "defentsa_berezia": 80,
+      "abiadura": 58
+    },
+    "mota_id": [
+      11
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 67,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 44,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      8,
+      25,
+      29,
+      33,
+      34,
+      36,
+      38,
+      39,
+      44,
+      55,
+      56
+    ],
+    "espezie_id": 8,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/8.png"
+  },
+  {
+    "pokedex_id": 9,
+    "izena": "blastoise",
+    "altuera_m": 1.6,
+    "pisua_kg": 85.5,
+    "oinarrizko_esperientzia": 239,
+    "estatistikak": {
+      "hp": 79,
+      "erasoa": 83,
+      "defentsa": 100,
+      "eraso_berezia": 85,
+      "defentsa_berezia": 105,
+      "abiadura": 78
+    },
+    "mota_id": [
+      11
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 67,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 44,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      8,
+      25,
+      29,
+      33,
+      34,
+      36,
+      38,
+      39,
+      44,
+      46,
+      55
+    ],
+    "espezie_id": 9,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png"
+  },
+  {
+    "pokedex_id": 10,
+    "izena": "caterpie",
+    "altuera_m": 0.3,
+    "pisua_kg": 2.9,
+    "oinarrizko_esperientzia": 39,
+    "estatistikak": {
+      "hp": 45,
+      "erasoa": 30,
+      "defentsa": 35,
+      "eraso_berezia": 20,
+      "defentsa_berezia": 20,
+      "abiadura": 45
+    },
+    "mota_id": [
+      7
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 19,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 50,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      33,
+      81,
+      173,
+      450,
+      527
+    ],
+    "espezie_id": 10,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10.png"
+  },
+  {
+    "pokedex_id": 11,
+    "izena": "metapod",
+    "altuera_m": 0.7,
+    "pisua_kg": 9.9,
+    "oinarrizko_esperientzia": 72,
+    "estatistikak": {
+      "hp": 50,
+      "erasoa": 20,
+      "defentsa": 55,
+      "eraso_berezia": 25,
+      "defentsa_berezia": 25,
+      "abiadura": 30
+    },
+    "mota_id": [
+      7
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 61,
+        "ezkutukoa_da": false
+      }
+    ],
+    "mugimendu_id": [
+      81,
+      106,
+      334,
+      450,
+      527
+    ],
+    "espezie_id": 11,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/11.png"
+  },
+  {
+    "pokedex_id": 12,
+    "izena": "butterfree",
+    "altuera_m": 1.1,
+    "pisua_kg": 32.0,
+    "oinarrizko_esperientzia": 178,
+    "estatistikak": {
+      "hp": 60,
+      "erasoa": 45,
+      "defentsa": 50,
+      "eraso_berezia": 90,
+      "defentsa_berezia": 80,
+      "abiadura": 70
+    },
+    "mota_id": [
+      7,
+      3
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 14,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 110,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      13,
+      16,
+      18,
+      29,
+      33,
+      36,
+      38,
+      48,
+      60,
+      63,
+      72,
+      76
+    ],
+    "espezie_id": 12,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png"
+  },
+  {
+    "pokedex_id": 13,
+    "izena": "weedle",
+    "altuera_m": 0.3,
+    "pisua_kg": 3.2,
+    "oinarrizko_esperientzia": 39,
+    "estatistikak": {
+      "hp": 40,
+      "erasoa": 35,
+      "defentsa": 30,
+      "eraso_berezia": 20,
+      "defentsa_berezia": 20,
+      "abiadura": 50
+    },
+    "mota_id": [
+      7,
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 19,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 50,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      40,
+      81,
+      263,
+      450,
+      527
+    ],
+    "espezie_id": 13,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/13.png"
+  },
+  {
+    "pokedex_id": 14,
+    "izena": "kakuna",
+    "altuera_m": 0.6,
+    "pisua_kg": 10.0,
+    "oinarrizko_esperientzia": 72,
+    "estatistikak": {
+      "hp": 45,
+      "erasoa": 25,
+      "defentsa": 50,
+      "eraso_berezia": 25,
+      "defentsa_berezia": 25,
+      "abiadura": 35
+    },
+    "mota_id": [
+      7,
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 61,
+        "ezkutukoa_da": false
+      }
+    ],
+    "mugimendu_id": [
+      40,
+      81,
+      106,
+      263,
+      334,
+      450,
+      527
+    ],
+    "espezie_id": 14,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/14.png"
+  },
+  {
+    "pokedex_id": 15,
+    "izena": "beedrill",
+    "altuera_m": 1.0,
+    "pisua_kg": 29.5,
+    "oinarrizko_esperientzia": 178,
+    "estatistikak": {
+      "hp": 65,
+      "erasoa": 90,
+      "defentsa": 40,
+      "eraso_berezia": 45,
+      "defentsa_berezia": 80,
+      "abiadura": 75
+    },
+    "mota_id": [
+      7,
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 68,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 97,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      14,
+      15,
+      29,
+      31,
+      36,
+      38,
+      40,
+      41,
+      42,
+      63,
+      64,
+      72
+    ],
+    "espezie_id": 15,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/15.png"
+  },
+  {
+    "pokedex_id": 16,
+    "izena": "pidgey",
+    "altuera_m": 0.3,
+    "pisua_kg": 1.8,
+    "oinarrizko_esperientzia": 50,
+    "estatistikak": {
+      "hp": 40,
+      "erasoa": 45,
+      "defentsa": 40,
+      "eraso_berezia": 35,
+      "defentsa_berezia": 35,
+      "abiadura": 56
+    },
+    "mota_id": [
+      1,
+      3
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 51,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 77,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 145,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      13,
+      16,
+      17,
+      18,
+      19,
+      28,
+      29,
+      33,
+      36,
+      38,
+      45,
+      92
+    ],
+    "espezie_id": 16,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/16.png"
+  },
+  {
+    "pokedex_id": 17,
+    "izena": "pidgeotto",
+    "altuera_m": 1.1,
+    "pisua_kg": 30.0,
+    "oinarrizko_esperientzia": 122,
+    "estatistikak": {
+      "hp": 63,
+      "erasoa": 60,
+      "defentsa": 55,
+      "eraso_berezia": 50,
+      "defentsa_berezia": 50,
+      "abiadura": 71
+    },
+    "mota_id": [
+      1,
+      3
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 51,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 77,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 145,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      13,
+      16,
+      17,
+      18,
+      19,
+      28,
+      29,
+      33,
+      36,
+      38,
+      45,
+      92
+    ],
+    "espezie_id": 17,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/17.png"
+  },
+  {
+    "pokedex_id": 18,
+    "izena": "pidgeot",
+    "altuera_m": 1.5,
+    "pisua_kg": 39.5,
+    "oinarrizko_esperientzia": 216,
+    "estatistikak": {
+      "hp": 83,
+      "erasoa": 80,
+      "defentsa": 75,
+      "eraso_berezia": 70,
+      "defentsa_berezia": 70,
+      "abiadura": 101
+    },
+    "mota_id": [
+      1,
+      3
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 51,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 77,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 145,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      13,
+      16,
+      17,
+      18,
+      19,
+      28,
+      29,
+      33,
+      36,
+      38,
+      45,
+      63
+    ],
+    "espezie_id": 18,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/18.png"
+  },
+  {
+    "pokedex_id": 19,
+    "izena": "rattata",
+    "altuera_m": 0.3,
+    "pisua_kg": 3.5,
+    "oinarrizko_esperientzia": 51,
+    "estatistikak": {
+      "hp": 30,
+      "erasoa": 56,
+      "defentsa": 35,
+      "eraso_berezia": 25,
+      "defentsa_berezia": 35,
+      "abiadura": 72
+    },
+    "mota_id": [
+      1
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 50,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 62,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 55,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      15,
+      29,
+      33,
+      34,
+      36,
+      38,
+      39,
+      44,
+      55,
+      58,
+      59,
+      61
+    ],
+    "espezie_id": 19,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/19.png"
+  },
+  {
+    "pokedex_id": 20,
+    "izena": "raticate",
+    "altuera_m": 0.7,
+    "pisua_kg": 18.5,
+    "oinarrizko_esperientzia": 145,
+    "estatistikak": {
+      "hp": 55,
+      "erasoa": 81,
+      "defentsa": 60,
+      "eraso_berezia": 50,
+      "defentsa_berezia": 70,
+      "abiadura": 97
+    },
+    "mota_id": [
+      1
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 50,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 62,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 55,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      14,
+      15,
+      29,
+      33,
+      34,
+      36,
+      38,
+      39,
+      44,
+      46,
+      55,
+      58
+    ],
+    "espezie_id": 20,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/20.png"
+  },
+  {
+    "pokedex_id": 21,
+    "izena": "spearow",
+    "altuera_m": 0.3,
+    "pisua_kg": 2.0,
+    "oinarrizko_esperientzia": 52,
+    "estatistikak": {
+      "hp": 40,
+      "erasoa": 60,
+      "defentsa": 30,
+      "eraso_berezia": 31,
+      "defentsa_berezia": 31,
+      "abiadura": 70
+    },
+    "mota_id": [
+      1,
+      3
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 51,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 97,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      13,
+      17,
+      18,
+      19,
+      29,
+      31,
+      36,
+      38,
+      43,
+      45,
+      64,
+      65
+    ],
+    "espezie_id": 21,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/21.png"
+  },
+  {
+    "pokedex_id": 22,
+    "izena": "fearow",
+    "altuera_m": 1.2,
+    "pisua_kg": 38.0,
+    "oinarrizko_esperientzia": 155,
+    "estatistikak": {
+      "hp": 65,
+      "erasoa": 90,
+      "defentsa": 65,
+      "eraso_berezia": 61,
+      "defentsa_berezia": 61,
+      "abiadura": 100
+    },
+    "mota_id": [
+      1,
+      3
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 51,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 97,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      13,
+      17,
+      18,
+      19,
+      29,
+      31,
+      36,
+      38,
+      43,
+      45,
+      63,
+      64
+    ],
+    "espezie_id": 22,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/22.png"
+  },
+  {
+    "pokedex_id": 23,
+    "izena": "ekans",
+    "altuera_m": 2.0,
+    "pisua_kg": 6.9,
+    "oinarrizko_esperientzia": 58,
+    "estatistikak": {
+      "hp": 35,
+      "erasoa": 60,
+      "defentsa": 44,
+      "eraso_berezia": 40,
+      "defentsa_berezia": 54,
+      "abiadura": 55
+    },
+    "mota_id": [
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 22,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 61,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 127,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      20,
+      21,
+      29,
+      33,
+      34,
+      35,
+      36,
+      38,
+      40,
+      43,
+      44,
+      50
+    ],
+    "espezie_id": 23,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/23.png"
+  },
+  {
+    "pokedex_id": 24,
+    "izena": "arbok",
+    "altuera_m": 3.5,
+    "pisua_kg": 65.0,
+    "oinarrizko_esperientzia": 157,
+    "estatistikak": {
+      "hp": 60,
+      "erasoa": 95,
+      "defentsa": 69,
+      "eraso_berezia": 65,
+      "defentsa_berezia": 79,
+      "abiadura": 80
+    },
+    "mota_id": [
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 22,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 61,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 127,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      20,
+      21,
+      29,
+      33,
+      34,
+      35,
+      36,
+      38,
+      40,
+      43,
+      44,
+      51
+    ],
+    "espezie_id": 24,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/24.png"
+  },
+  {
+    "pokedex_id": 25,
+    "izena": "pikachu",
+    "altuera_m": 0.4,
+    "pisua_kg": 6.0,
+    "oinarrizko_esperientzia": 112,
+    "estatistikak": {
+      "hp": 35,
+      "erasoa": 55,
+      "defentsa": 40,
+      "eraso_berezia": 50,
+      "defentsa_berezia": 50,
+      "abiadura": 90
+    },
+    "mota_id": [
+      13
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 9,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 31,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      6,
+      9,
+      21,
+      24,
+      25,
+      29,
+      34,
+      36,
+      38,
+      39,
+      45
+    ],
+    "espezie_id": 25,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png"
+  },
+  {
+    "pokedex_id": 26,
+    "izena": "raichu",
+    "altuera_m": 0.8,
+    "pisua_kg": 30.0,
+    "oinarrizko_esperientzia": 218,
+    "estatistikak": {
+      "hp": 60,
+      "erasoa": 90,
+      "defentsa": 55,
+      "eraso_berezia": 90,
+      "defentsa_berezia": 80,
+      "abiadura": 110
+    },
+    "mota_id": [
+      13
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 9,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 31,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      6,
+      9,
+      21,
+      25,
+      29,
+      34,
+      36,
+      38,
+      39,
+      45,
+      57
+    ],
+    "espezie_id": 26,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/26.png"
+  },
+  {
+    "pokedex_id": 27,
+    "izena": "sandshrew",
+    "altuera_m": 0.6,
+    "pisua_kg": 12.0,
+    "oinarrizko_esperientzia": 60,
+    "estatistikak": {
+      "hp": 50,
+      "erasoa": 75,
+      "defentsa": 85,
+      "eraso_berezia": 20,
+      "defentsa_berezia": 30,
+      "abiadura": 40
+    },
+    "mota_id": [
+      5
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 8,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 146,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      10,
+      14,
+      15,
+      28,
+      29,
+      34,
+      36,
+      38,
+      40,
+      66,
+      67,
+      68
+    ],
+    "espezie_id": 27,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/27.png"
+  },
+  {
+    "pokedex_id": 28,
+    "izena": "sandslash",
+    "altuera_m": 1.0,
+    "pisua_kg": 29.5,
+    "oinarrizko_esperientzia": 158,
+    "estatistikak": {
+      "hp": 75,
+      "erasoa": 100,
+      "defentsa": 110,
+      "eraso_berezia": 45,
+      "defentsa_berezia": 55,
+      "abiadura": 65
+    },
+    "mota_id": [
+      5
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 8,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 146,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      10,
+      14,
+      15,
+      28,
+      29,
+      34,
+      36,
+      38,
+      40,
+      42,
+      63,
+      66
+    ],
+    "espezie_id": 28,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/28.png"
+  },
+  {
+    "pokedex_id": 29,
+    "izena": "nidoran-f",
+    "altuera_m": 0.4,
+    "pisua_kg": 7.0,
+    "oinarrizko_esperientzia": 55,
+    "estatistikak": {
+      "hp": 55,
+      "erasoa": 47,
+      "defentsa": 52,
+      "eraso_berezia": 40,
+      "defentsa_berezia": 40,
+      "abiadura": 41
+    },
+    "mota_id": [
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 38,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 79,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 55,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      10,
+      15,
+      24,
+      29,
+      33,
+      34,
+      36,
+      38,
+      39,
+      40,
+      44,
+      45
+    ],
+    "espezie_id": 29,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/29.png"
+  },
+  {
+    "pokedex_id": 30,
+    "izena": "nidorina",
+    "altuera_m": 0.8,
+    "pisua_kg": 20.0,
+    "oinarrizko_esperientzia": 128,
+    "estatistikak": {
+      "hp": 70,
+      "erasoa": 62,
+      "defentsa": 67,
+      "eraso_berezia": 55,
+      "defentsa_berezia": 55,
+      "abiadura": 56
+    },
+    "mota_id": [
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 38,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 79,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 55,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      10,
+      15,
+      24,
+      29,
+      32,
+      33,
+      34,
+      36,
+      38,
+      39,
+      40,
+      44
+    ],
+    "espezie_id": 30,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/30.png"
+  },
+  {
+    "pokedex_id": 31,
+    "izena": "nidoqueen",
+    "altuera_m": 1.3,
+    "pisua_kg": 60.0,
+    "oinarrizko_esperientzia": 227,
+    "estatistikak": {
+      "hp": 90,
+      "erasoa": 92,
+      "defentsa": 87,
+      "eraso_berezia": 75,
+      "defentsa_berezia": 85,
+      "abiadura": 76
+    },
+    "mota_id": [
+      4,
+      5
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 38,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 79,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 125,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      15,
+      24,
+      25,
+      29,
+      32,
+      33
+    ],
+    "espezie_id": 31,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/31.png"
+  },
+  {
+    "pokedex_id": 32,
+    "izena": "nidoran-m",
+    "altuera_m": 0.5,
+    "pisua_kg": 9.0,
+    "oinarrizko_esperientzia": 55,
+    "estatistikak": {
+      "hp": 46,
+      "erasoa": 57,
+      "defentsa": 40,
+      "eraso_berezia": 40,
+      "defentsa_berezia": 40,
+      "abiadura": 50
+    },
+    "mota_id": [
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 38,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 79,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 55,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      15,
+      24,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      36,
+      37,
+      38,
+      40
+    ],
+    "espezie_id": 32,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/32.png"
+  },
+  {
+    "pokedex_id": 33,
+    "izena": "nidorino",
+    "altuera_m": 0.9,
+    "pisua_kg": 19.5,
+    "oinarrizko_esperientzia": 128,
+    "estatistikak": {
+      "hp": 61,
+      "erasoa": 72,
+      "defentsa": 57,
+      "eraso_berezia": 55,
+      "defentsa_berezia": 55,
+      "abiadura": 65
+    },
+    "mota_id": [
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 38,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 79,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 55,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      15,
+      24,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      36,
+      38,
+      40,
+      43
+    ],
+    "espezie_id": 33,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/33.png"
+  },
+  {
+    "pokedex_id": 34,
+    "izena": "nidoking",
+    "altuera_m": 1.4,
+    "pisua_kg": 62.0,
+    "oinarrizko_esperientzia": 227,
+    "estatistikak": {
+      "hp": 81,
+      "erasoa": 102,
+      "defentsa": 77,
+      "eraso_berezia": 85,
+      "defentsa_berezia": 75,
+      "abiadura": 85
+    },
+    "mota_id": [
+      4,
+      5
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 38,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 79,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 125,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      15,
+      24,
+      25,
+      29,
+      30,
+      31,
+      32
+    ],
+    "espezie_id": 34,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/34.png"
+  },
+  {
+    "pokedex_id": 35,
+    "izena": "clefairy",
+    "altuera_m": 0.6,
+    "pisua_kg": 7.5,
+    "oinarrizko_esperientzia": 113,
+    "estatistikak": {
+      "hp": 70,
+      "erasoa": 45,
+      "defentsa": 48,
+      "eraso_berezia": 60,
+      "defentsa_berezia": 65,
+      "abiadura": 35
+    },
+    "mota_id": [
+      18
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 56,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 98,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 132,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      1,
+      3,
+      5,
+      7,
+      8,
+      9,
+      25,
+      29,
+      33,
+      34,
+      36,
+      38
+    ],
+    "espezie_id": 35,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/35.png"
+  },
+  {
+    "pokedex_id": 36,
+    "izena": "clefable",
+    "altuera_m": 1.3,
+    "pisua_kg": 40.0,
+    "oinarrizko_esperientzia": 217,
+    "estatistikak": {
+      "hp": 95,
+      "erasoa": 70,
+      "defentsa": 73,
+      "eraso_berezia": 95,
+      "defentsa_berezia": 90,
+      "abiadura": 60
+    },
+    "mota_id": [
+      18
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 56,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 98,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 109,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      1,
+      3,
+      5,
+      7,
+      8,
+      9,
+      25,
+      29,
+      33,
+      34,
+      36,
+      38
+    ],
+    "espezie_id": 36,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/36.png"
+  },
+  {
+    "pokedex_id": 37,
+    "izena": "vulpix",
+    "altuera_m": 0.6,
+    "pisua_kg": 9.9,
+    "oinarrizko_esperientzia": 60,
+    "estatistikak": {
+      "hp": 38,
+      "erasoa": 41,
+      "defentsa": 40,
+      "eraso_berezia": 50,
+      "defentsa_berezia": 65,
+      "abiadura": 65
+    },
+    "mota_id": [
+      10
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 18,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 70,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      29,
+      33,
+      34,
+      36,
+      38,
+      39,
+      46,
+      50,
+      52,
+      53,
+      83,
+      91
+    ],
+    "espezie_id": 37,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/37.png"
+  },
+  {
+    "pokedex_id": 38,
+    "izena": "ninetales",
+    "altuera_m": 1.1,
+    "pisua_kg": 19.9,
+    "oinarrizko_esperientzia": 177,
+    "estatistikak": {
+      "hp": 73,
+      "erasoa": 76,
+      "defentsa": 75,
+      "eraso_berezia": 81,
+      "defentsa_berezia": 100,
+      "abiadura": 100
+    },
+    "mota_id": [
+      10
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 18,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 70,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      29,
+      33,
+      34,
+      36,
+      38,
+      39,
+      46,
+      50,
+      52,
+      53,
+      63,
+      76
+    ],
+    "espezie_id": 38,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/38.png"
+  },
+  {
+    "pokedex_id": 39,
+    "izena": "jigglypuff",
+    "altuera_m": 0.5,
+    "pisua_kg": 5.5,
+    "oinarrizko_esperientzia": 95,
+    "estatistikak": {
+      "hp": 115,
+      "erasoa": 45,
+      "defentsa": 20,
+      "eraso_berezia": 45,
+      "defentsa_berezia": 25,
+      "abiadura": 20
+    },
+    "mota_id": [
+      1,
+      18
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 56,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 172,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 132,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      1,
+      3,
+      5,
+      7,
+      8,
+      9,
+      25,
+      29,
+      33,
+      34,
+      36,
+      38
+    ],
+    "espezie_id": 39,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/39.png"
+  },
+  {
+    "pokedex_id": 40,
+    "izena": "wigglytuff",
+    "altuera_m": 1.0,
+    "pisua_kg": 12.0,
+    "oinarrizko_esperientzia": 196,
+    "estatistikak": {
+      "hp": 140,
+      "erasoa": 70,
+      "defentsa": 45,
+      "eraso_berezia": 85,
+      "defentsa_berezia": 50,
+      "abiadura": 45
+    },
+    "mota_id": [
+      1,
+      18
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 56,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 172,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 119,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      1,
+      3,
+      5,
+      7,
+      8,
+      9,
+      25,
+      29,
+      33,
+      34,
+      36,
+      38
+    ],
+    "espezie_id": 40,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/40.png"
+  },
+  {
+    "pokedex_id": 41,
+    "izena": "zubat",
+    "altuera_m": 0.8,
+    "pisua_kg": 7.5,
+    "oinarrizko_esperientzia": 49,
+    "estatistikak": {
+      "hp": 40,
+      "erasoa": 45,
+      "defentsa": 35,
+      "eraso_berezia": 30,
+      "defentsa_berezia": 40,
+      "abiadura": 55
+    },
+    "mota_id": [
+      4,
+      3
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 39,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 151,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      13,
+      16,
+      17,
+      18,
+      19,
+      29,
+      36,
+      38,
+      44,
+      48,
+      71,
+      72
+    ],
+    "espezie_id": 41,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/41.png"
+  },
+  {
+    "pokedex_id": 42,
+    "izena": "golbat",
+    "altuera_m": 1.6,
+    "pisua_kg": 55.0,
+    "oinarrizko_esperientzia": 159,
+    "estatistikak": {
+      "hp": 75,
+      "erasoa": 80,
+      "defentsa": 70,
+      "eraso_berezia": 65,
+      "defentsa_berezia": 75,
+      "abiadura": 90
+    },
+    "mota_id": [
+      4,
+      3
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 39,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 151,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      13,
+      16,
+      17,
+      18,
+      19,
+      29,
+      36,
+      38,
+      44,
+      48,
+      63,
+      71
+    ],
+    "espezie_id": 42,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/42.png"
+  },
+  {
+    "pokedex_id": 43,
+    "izena": "oddish",
+    "altuera_m": 0.5,
+    "pisua_kg": 5.4,
+    "oinarrizko_esperientzia": 64,
+    "estatistikak": {
+      "hp": 45,
+      "erasoa": 50,
+      "defentsa": 55,
+      "eraso_berezia": 75,
+      "defentsa_berezia": 65,
+      "abiadura": 30
+    },
+    "mota_id": [
+      12,
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 34,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 50,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      14,
+      15,
+      29,
+      36,
+      38,
+      51,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76
+    ],
+    "espezie_id": 43,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/43.png"
+  },
+  {
+    "pokedex_id": 44,
+    "izena": "gloom",
+    "altuera_m": 0.8,
+    "pisua_kg": 8.6,
+    "oinarrizko_esperientzia": 138,
+    "estatistikak": {
+      "hp": 60,
+      "erasoa": 65,
+      "defentsa": 70,
+      "eraso_berezia": 85,
+      "defentsa_berezia": 75,
+      "abiadura": 40
+    },
+    "mota_id": [
+      12,
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 34,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 1,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      14,
+      15,
+      29,
+      36,
+      38,
+      51,
+      71,
+      72,
+      74,
+      75,
+      76,
+      77
+    ],
+    "espezie_id": 44,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/44.png"
+  },
+  {
+    "pokedex_id": 45,
+    "izena": "vileplume",
+    "altuera_m": 1.2,
+    "pisua_kg": 18.6,
+    "oinarrizko_esperientzia": 221,
+    "estatistikak": {
+      "hp": 75,
+      "erasoa": 80,
+      "defentsa": 85,
+      "eraso_berezia": 110,
+      "defentsa_berezia": 90,
+      "abiadura": 50
+    },
+    "mota_id": [
+      12,
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 34,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 27,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      14,
+      15,
+      29,
+      34,
+      36,
+      38,
+      51,
+      63,
+      71,
+      72,
+      73,
+      74
+    ],
+    "espezie_id": 45,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/45.png"
+  },
+  {
+    "pokedex_id": 46,
+    "izena": "paras",
+    "altuera_m": 0.3,
+    "pisua_kg": 5.4,
+    "oinarrizko_esperientzia": 57,
+    "estatistikak": {
+      "hp": 35,
+      "erasoa": 70,
+      "defentsa": 55,
+      "eraso_berezia": 45,
+      "defentsa_berezia": 55,
+      "abiadura": 25
+    },
+    "mota_id": [
+      7,
+      12
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 27,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 87,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 6,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      10,
+      14,
+      15,
+      29,
+      34,
+      36,
+      38,
+      60,
+      68,
+      71,
+      72,
+      73
+    ],
+    "espezie_id": 46,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/46.png"
+  },
+  {
+    "pokedex_id": 47,
+    "izena": "parasect",
+    "altuera_m": 1.0,
+    "pisua_kg": 29.5,
+    "oinarrizko_esperientzia": 142,
+    "estatistikak": {
+      "hp": 60,
+      "erasoa": 95,
+      "defentsa": 80,
+      "eraso_berezia": 60,
+      "defentsa_berezia": 80,
+      "abiadura": 30
+    },
+    "mota_id": [
+      7,
+      12
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 27,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 87,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 6,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      10,
+      14,
+      15,
+      29,
+      34,
+      36,
+      38,
+      63,
+      68,
+      71,
+      72,
+      73
+    ],
+    "espezie_id": 47,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/47.png"
+  },
+  {
+    "pokedex_id": 48,
+    "izena": "venonat",
+    "altuera_m": 1.0,
+    "pisua_kg": 30.0,
+    "oinarrizko_esperientzia": 61,
+    "estatistikak": {
+      "hp": 60,
+      "erasoa": 55,
+      "defentsa": 50,
+      "eraso_berezia": 40,
+      "defentsa_berezia": 55,
+      "abiadura": 45
+    },
+    "mota_id": [
+      7,
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 14,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 110,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 50,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      29,
+      33,
+      36,
+      38,
+      48,
+      50,
+      60,
+      72,
+      76,
+      77,
+      78,
+      79
+    ],
+    "espezie_id": 48,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/48.png"
+  },
+  {
+    "pokedex_id": 49,
+    "izena": "venomoth",
+    "altuera_m": 1.5,
+    "pisua_kg": 12.5,
+    "oinarrizko_esperientzia": 158,
+    "estatistikak": {
+      "hp": 70,
+      "erasoa": 65,
+      "defentsa": 60,
+      "eraso_berezia": 90,
+      "defentsa_berezia": 75,
+      "abiadura": 90
+    },
+    "mota_id": [
+      7,
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 19,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 110,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 147,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      13,
+      16,
+      18,
+      29,
+      33,
+      36,
+      38,
+      48,
+      50,
+      60,
+      63,
+      72
+    ],
+    "espezie_id": 49,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/49.png"
+  },
+  {
+    "pokedex_id": 50,
+    "izena": "diglett",
+    "altuera_m": 0.2,
+    "pisua_kg": 0.8,
+    "oinarrizko_esperientzia": 53,
+    "estatistikak": {
+      "hp": 10,
+      "erasoa": 55,
+      "defentsa": 25,
+      "eraso_berezia": 35,
+      "defentsa_berezia": 45,
+      "abiadura": 95
+    },
+    "mota_id": [
+      5
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 8,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 71,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 159,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      10,
+      14,
+      15,
+      28,
+      29,
+      34,
+      36,
+      38,
+      45,
+      89,
+      90,
+      91
+    ],
+    "espezie_id": 50,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/50.png"
+  },
+  {
+    "pokedex_id": 51,
+    "izena": "dugtrio",
+    "altuera_m": 0.7,
+    "pisua_kg": 33.3,
+    "oinarrizko_esperientzia": 149,
+    "estatistikak": {
+      "hp": 35,
+      "erasoa": 100,
+      "defentsa": 50,
+      "eraso_berezia": 50,
+      "defentsa_berezia": 70,
+      "abiadura": 120
+    },
+    "mota_id": [
+      5
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 8,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 71,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 159,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      10,
+      14,
+      15,
+      28,
+      29,
+      34,
+      36,
+      38,
+      45,
+      63,
+      89,
+      90
+    ],
+    "espezie_id": 51,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/51.png"
+  },
+  {
+    "pokedex_id": 52,
+    "izena": "meowth",
+    "altuera_m": 0.4,
+    "pisua_kg": 4.2,
+    "oinarrizko_esperientzia": 58,
+    "estatistikak": {
+      "hp": 40,
+      "erasoa": 45,
+      "defentsa": 35,
+      "eraso_berezia": 40,
+      "defentsa_berezia": 40,
+      "abiadura": 90
+    },
+    "mota_id": [
+      1
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 53,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 101,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 127,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      6,
+      10,
+      15,
+      29,
+      34,
+      36,
+      38,
+      39,
+      44,
+      45,
+      47,
+      55
+    ],
+    "espezie_id": 52,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/52.png"
+  },
+  {
+    "pokedex_id": 53,
+    "izena": "persian",
+    "altuera_m": 1.0,
+    "pisua_kg": 32.0,
+    "oinarrizko_esperientzia": 154,
+    "estatistikak": {
+      "hp": 65,
+      "erasoa": 70,
+      "defentsa": 60,
+      "eraso_berezia": 65,
+      "defentsa_berezia": 65,
+      "abiadura": 115
+    },
+    "mota_id": [
+      1
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 7,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 101,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 127,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      6,
+      10,
+      15,
+      29,
+      34,
+      36,
+      38,
+      39,
+      44,
+      45,
+      46,
+      55
+    ],
+    "espezie_id": 53,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/53.png"
+  },
+  {
+    "pokedex_id": 54,
+    "izena": "psyduck",
+    "altuera_m": 0.8,
+    "pisua_kg": 19.6,
+    "oinarrizko_esperientzia": 64,
+    "estatistikak": {
+      "hp": 50,
+      "erasoa": 52,
+      "defentsa": 48,
+      "eraso_berezia": 65,
+      "defentsa_berezia": 50,
+      "abiadura": 55
+    },
+    "mota_id": [
+      11
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 6,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 13,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 33,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      6,
+      8,
+      10,
+      25,
+      29,
+      34,
+      36,
+      38,
+      39,
+      50,
+      55
+    ],
+    "espezie_id": 54,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/54.png"
+  },
+  {
+    "pokedex_id": 55,
+    "izena": "golduck",
+    "altuera_m": 1.7,
+    "pisua_kg": 76.6,
+    "oinarrizko_esperientzia": 175,
+    "estatistikak": {
+      "hp": 80,
+      "erasoa": 82,
+      "defentsa": 78,
+      "eraso_berezia": 95,
+      "defentsa_berezia": 80,
+      "abiadura": 85
+    },
+    "mota_id": [
+      11
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 6,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 13,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 33,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      6,
+      8,
+      10,
+      25,
+      29,
+      34,
+      36,
+      38,
+      39,
+      50,
+      55
+    ],
+    "espezie_id": 55,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/55.png"
+  },
+  {
+    "pokedex_id": 56,
+    "izena": "mankey",
+    "altuera_m": 0.5,
+    "pisua_kg": 28.0,
+    "oinarrizko_esperientzia": 61,
+    "estatistikak": {
+      "hp": 40,
+      "erasoa": 80,
+      "defentsa": 35,
+      "eraso_berezia": 35,
+      "defentsa_berezia": 45,
+      "abiadura": 70
+    },
+    "mota_id": [
+      2
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 72,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 83,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 128,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      25,
+      29,
+      33,
+      34
+    ],
+    "espezie_id": 56,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/56.png"
+  },
+  {
+    "pokedex_id": 57,
+    "izena": "primeape",
+    "altuera_m": 1.0,
+    "pisua_kg": 32.0,
+    "oinarrizko_esperientzia": 159,
+    "estatistikak": {
+      "hp": 65,
+      "erasoa": 105,
+      "defentsa": 60,
+      "eraso_berezia": 60,
+      "defentsa_berezia": 70,
+      "abiadura": 95
+    },
+    "mota_id": [
+      2
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 72,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 83,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 128,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      25,
+      29,
+      33,
+      34
+    ],
+    "espezie_id": 57,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/57.png"
+  },
+  {
+    "pokedex_id": 58,
+    "izena": "growlithe",
+    "altuera_m": 0.7,
+    "pisua_kg": 19.0,
+    "oinarrizko_esperientzia": 70,
+    "estatistikak": {
+      "hp": 55,
+      "erasoa": 70,
+      "defentsa": 45,
+      "eraso_berezia": 70,
+      "defentsa_berezia": 50,
+      "abiadura": 60
+    },
+    "mota_id": [
+      10
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 22,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 18,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 154,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      24,
+      29,
+      34,
+      36,
+      37,
+      38,
+      43,
+      44,
+      46,
+      52,
+      53,
+      70
+    ],
+    "espezie_id": 58,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/58.png"
+  },
+  {
+    "pokedex_id": 59,
+    "izena": "arcanine",
+    "altuera_m": 1.9,
+    "pisua_kg": 155.0,
+    "oinarrizko_esperientzia": 194,
+    "estatistikak": {
+      "hp": 90,
+      "erasoa": 110,
+      "defentsa": 80,
+      "eraso_berezia": 100,
+      "defentsa_berezia": 80,
+      "abiadura": 95
+    },
+    "mota_id": [
+      10
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 22,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 18,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 154,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      29,
+      34,
+      36,
+      37,
+      38,
+      43,
+      44,
+      46,
+      52,
+      53,
+      63,
+      70
+    ],
+    "espezie_id": 59,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/59.png"
+  },
+  {
+    "pokedex_id": 60,
+    "izena": "poliwag",
+    "altuera_m": 0.6,
+    "pisua_kg": 12.4,
+    "oinarrizko_esperientzia": 60,
+    "estatistikak": {
+      "hp": 40,
+      "erasoa": 50,
+      "defentsa": 40,
+      "eraso_berezia": 40,
+      "defentsa_berezia": 40,
+      "abiadura": 90
+    },
+    "mota_id": [
+      11
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 11,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 6,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 33,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      1,
+      3,
+      29,
+      34,
+      36,
+      38,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59
+    ],
+    "espezie_id": 60,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/60.png"
+  },
+  {
+    "pokedex_id": 61,
+    "izena": "poliwhirl",
+    "altuera_m": 1.0,
+    "pisua_kg": 20.0,
+    "oinarrizko_esperientzia": 135,
+    "estatistikak": {
+      "hp": 65,
+      "erasoa": 65,
+      "defentsa": 65,
+      "eraso_berezia": 50,
+      "defentsa_berezia": 50,
+      "abiadura": 90
+    },
+    "mota_id": [
+      11
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 11,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 6,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 33,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      1,
+      3,
+      5,
+      8,
+      25,
+      29,
+      34,
+      36,
+      38,
+      55,
+      56,
+      57
+    ],
+    "espezie_id": 61,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/61.png"
+  },
+  {
+    "pokedex_id": 62,
+    "izena": "poliwrath",
+    "altuera_m": 1.3,
+    "pisua_kg": 54.0,
+    "oinarrizko_esperientzia": 230,
+    "estatistikak": {
+      "hp": 90,
+      "erasoa": 95,
+      "defentsa": 95,
+      "eraso_berezia": 70,
+      "defentsa_berezia": 90,
+      "abiadura": 70
+    },
+    "mota_id": [
+      11,
+      2
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 11,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 6,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 33,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      1,
+      3,
+      5,
+      8,
+      25,
+      29,
+      34,
+      36,
+      38,
+      54,
+      55,
+      56
+    ],
+    "espezie_id": 62,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/62.png"
+  },
+  {
+    "pokedex_id": 63,
+    "izena": "abra",
+    "altuera_m": 0.9,
+    "pisua_kg": 19.5,
+    "oinarrizko_esperientzia": 62,
+    "estatistikak": {
+      "hp": 25,
+      "erasoa": 20,
+      "defentsa": 15,
+      "eraso_berezia": 105,
+      "defentsa_berezia": 55,
+      "abiadura": 90
+    },
+    "mota_id": [
+      14
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 28,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 39,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 98,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      7,
+      8,
+      9,
+      25,
+      29,
+      34,
+      36,
+      38,
+      66,
+      68,
+      69
+    ],
+    "espezie_id": 63,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/63.png"
+  },
+  {
+    "pokedex_id": 64,
+    "izena": "kadabra",
+    "altuera_m": 1.3,
+    "pisua_kg": 56.5,
+    "oinarrizko_esperientzia": 140,
+    "estatistikak": {
+      "hp": 40,
+      "erasoa": 35,
+      "defentsa": 30,
+      "eraso_berezia": 120,
+      "defentsa_berezia": 70,
+      "abiadura": 105
+    },
+    "mota_id": [
+      14
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 28,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 39,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 98,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      7,
+      8,
+      9,
+      25,
+      29,
+      34,
+      36,
+      38,
+      50,
+      60,
+      66
+    ],
+    "espezie_id": 64,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/64.png"
+  },
+  {
+    "pokedex_id": 65,
+    "izena": "alakazam",
+    "altuera_m": 1.5,
+    "pisua_kg": 48.0,
+    "oinarrizko_esperientzia": 225,
+    "estatistikak": {
+      "hp": 55,
+      "erasoa": 50,
+      "defentsa": 45,
+      "eraso_berezia": 135,
+      "defentsa_berezia": 95,
+      "abiadura": 120
+    },
+    "mota_id": [
+      14
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 28,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 39,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 98,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      7,
+      8,
+      9,
+      25,
+      29,
+      34,
+      36,
+      38,
+      50,
+      60,
+      63
+    ],
+    "espezie_id": 65,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/65.png"
+  },
+  {
+    "pokedex_id": 66,
+    "izena": "machop",
+    "altuera_m": 0.8,
+    "pisua_kg": 19.5,
+    "oinarrizko_esperientzia": 61,
+    "estatistikak": {
+      "hp": 70,
+      "erasoa": 80,
+      "defentsa": 50,
+      "eraso_berezia": 35,
+      "defentsa_berezia": 35,
+      "abiadura": 35
+    },
+    "mota_id": [
+      2
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 62,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 99,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 80,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      25,
+      27,
+      29,
+      33,
+      34,
+      36
+    ],
+    "espezie_id": 66,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/66.png"
+  },
+  {
+    "pokedex_id": 67,
+    "izena": "machoke",
+    "altuera_m": 1.5,
+    "pisua_kg": 70.5,
+    "oinarrizko_esperientzia": 142,
+    "estatistikak": {
+      "hp": 80,
+      "erasoa": 100,
+      "defentsa": 70,
+      "eraso_berezia": 50,
+      "defentsa_berezia": 60,
+      "abiadura": 45
+    },
+    "mota_id": [
+      2
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 62,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 99,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 80,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      25,
+      29,
+      33,
+      34,
+      36,
+      38
+    ],
+    "espezie_id": 67,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/67.png"
+  },
+  {
+    "pokedex_id": 68,
+    "izena": "machamp",
+    "altuera_m": 1.6,
+    "pisua_kg": 130.0,
+    "oinarrizko_esperientzia": 227,
+    "estatistikak": {
+      "hp": 90,
+      "erasoa": 130,
+      "defentsa": 80,
+      "eraso_berezia": 65,
+      "defentsa_berezia": 85,
+      "abiadura": 55
+    },
+    "mota_id": [
+      2
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 62,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 99,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 80,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      25,
+      29,
+      33,
+      34,
+      36,
+      38
+    ],
+    "espezie_id": 68,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/68.png"
+  },
+  {
+    "pokedex_id": 69,
+    "izena": "bellsprout",
+    "altuera_m": 0.7,
+    "pisua_kg": 4.0,
+    "oinarrizko_esperientzia": 60,
+    "estatistikak": {
+      "hp": 50,
+      "erasoa": 75,
+      "defentsa": 35,
+      "eraso_berezia": 70,
+      "defentsa_berezia": 30,
+      "abiadura": 40
+    },
+    "mota_id": [
+      12,
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 34,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 82,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      14,
+      15,
+      20,
+      21,
+      22,
+      29,
+      35,
+      36,
+      38,
+      51,
+      72,
+      74
+    ],
+    "espezie_id": 69,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/69.png"
+  },
+  {
+    "pokedex_id": 70,
+    "izena": "weepinbell",
+    "altuera_m": 1.0,
+    "pisua_kg": 6.4,
+    "oinarrizko_esperientzia": 137,
+    "estatistikak": {
+      "hp": 65,
+      "erasoa": 90,
+      "defentsa": 50,
+      "eraso_berezia": 85,
+      "defentsa_berezia": 45,
+      "abiadura": 55
+    },
+    "mota_id": [
+      12,
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 34,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 82,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      14,
+      15,
+      20,
+      21,
+      22,
+      29,
+      34,
+      35,
+      36,
+      38,
+      51,
+      72
+    ],
+    "espezie_id": 70,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/70.png"
+  },
+  {
+    "pokedex_id": 71,
+    "izena": "victreebel",
+    "altuera_m": 1.7,
+    "pisua_kg": 15.5,
+    "oinarrizko_esperientzia": 221,
+    "estatistikak": {
+      "hp": 80,
+      "erasoa": 105,
+      "defentsa": 65,
+      "eraso_berezia": 100,
+      "defentsa_berezia": 70,
+      "abiadura": 70
+    },
+    "mota_id": [
+      12,
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 34,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 82,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      14,
+      15,
+      20,
+      21,
+      22,
+      29,
+      34,
+      35,
+      36,
+      38,
+      51,
+      63
+    ],
+    "espezie_id": 71,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/71.png"
+  },
+  {
+    "pokedex_id": 72,
+    "izena": "tentacool",
+    "altuera_m": 0.9,
+    "pisua_kg": 45.5,
+    "oinarrizko_esperientzia": 67,
+    "estatistikak": {
+      "hp": 40,
+      "erasoa": 40,
+      "defentsa": 35,
+      "eraso_berezia": 50,
+      "defentsa_berezia": 100,
+      "abiadura": 70
+    },
+    "mota_id": [
+      11,
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 29,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 64,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 44,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      14,
+      15,
+      20,
+      29,
+      35,
+      36,
+      38,
+      40,
+      48,
+      51,
+      55,
+      56
+    ],
+    "espezie_id": 72,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/72.png"
+  },
+  {
+    "pokedex_id": 73,
+    "izena": "tentacruel",
+    "altuera_m": 1.6,
+    "pisua_kg": 55.0,
+    "oinarrizko_esperientzia": 180,
+    "estatistikak": {
+      "hp": 80,
+      "erasoa": 70,
+      "defentsa": 65,
+      "eraso_berezia": 80,
+      "defentsa_berezia": 120,
+      "abiadura": 100
+    },
+    "mota_id": [
+      11,
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 29,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 64,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 44,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      14,
+      15,
+      20,
+      29,
+      35,
+      36,
+      38,
+      40,
+      48,
+      51,
+      55,
+      56
+    ],
+    "espezie_id": 73,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/73.png"
+  },
+  {
+    "pokedex_id": 74,
+    "izena": "geodude",
+    "altuera_m": 0.4,
+    "pisua_kg": 20.0,
+    "oinarrizko_esperientzia": 60,
+    "estatistikak": {
+      "hp": 40,
+      "erasoa": 80,
+      "defentsa": 100,
+      "eraso_berezia": 30,
+      "defentsa_berezia": 30,
+      "abiadura": 20
+    },
+    "mota_id": [
+      6,
+      5
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 69,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 5,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 8,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      7,
+      9,
+      28,
+      29,
+      33,
+      34,
+      36,
+      38,
+      53,
+      66,
+      68
+    ],
+    "espezie_id": 74,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/74.png"
+  },
+  {
+    "pokedex_id": 75,
+    "izena": "graveler",
+    "altuera_m": 1.0,
+    "pisua_kg": 105.0,
+    "oinarrizko_esperientzia": 137,
+    "estatistikak": {
+      "hp": 55,
+      "erasoa": 95,
+      "defentsa": 115,
+      "eraso_berezia": 45,
+      "defentsa_berezia": 45,
+      "abiadura": 35
+    },
+    "mota_id": [
+      6,
+      5
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 69,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 5,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 8,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      7,
+      9,
+      28,
+      29,
+      33,
+      34,
+      36,
+      38,
+      53,
+      66,
+      68
+    ],
+    "espezie_id": 75,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/75.png"
+  },
+  {
+    "pokedex_id": 76,
+    "izena": "golem",
+    "altuera_m": 1.4,
+    "pisua_kg": 300.0,
+    "oinarrizko_esperientzia": 223,
+    "estatistikak": {
+      "hp": 80,
+      "erasoa": 120,
+      "defentsa": 130,
+      "eraso_berezia": 55,
+      "defentsa_berezia": 65,
+      "abiadura": 45
+    },
+    "mota_id": [
+      6,
+      5
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 69,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 5,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 8,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      7,
+      9,
+      25,
+      28,
+      29,
+      33,
+      34,
+      36,
+      38,
+      46,
+      53
+    ],
+    "espezie_id": 76,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png"
+  },
+  {
+    "pokedex_id": 77,
+    "izena": "ponyta",
+    "altuera_m": 1.0,
+    "pisua_kg": 30.0,
+    "oinarrizko_esperientzia": 82,
+    "estatistikak": {
+      "hp": 50,
+      "erasoa": 85,
+      "defentsa": 55,
+      "eraso_berezia": 65,
+      "defentsa_berezia": 65,
+      "abiadura": 90
+    },
+    "mota_id": [
+      10
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 50,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 18,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 49,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      23,
+      24,
+      29,
+      32,
+      33,
+      34,
+      36,
+      37,
+      38,
+      39,
+      45,
+      52
+    ],
+    "espezie_id": 77,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/77.png"
+  },
+  {
+    "pokedex_id": 78,
+    "izena": "rapidash",
+    "altuera_m": 1.7,
+    "pisua_kg": 95.0,
+    "oinarrizko_esperientzia": 175,
+    "estatistikak": {
+      "hp": 65,
+      "erasoa": 100,
+      "defentsa": 70,
+      "eraso_berezia": 80,
+      "defentsa_berezia": 80,
+      "abiadura": 105
+    },
+    "mota_id": [
+      10
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 50,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 18,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 49,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      6,
+      14,
+      23,
+      24,
+      29,
+      31,
+      32,
+      33,
+      34,
+      36,
+      38,
+      39
+    ],
+    "espezie_id": 78,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/78.png"
+  },
+  {
+    "pokedex_id": 79,
+    "izena": "slowpoke",
+    "altuera_m": 1.2,
+    "pisua_kg": 36.0,
+    "oinarrizko_esperientzia": 63,
+    "estatistikak": {
+      "hp": 90,
+      "erasoa": 65,
+      "defentsa": 65,
+      "eraso_berezia": 40,
+      "defentsa_berezia": 40,
+      "abiadura": 15
+    },
+    "mota_id": [
+      11,
+      14
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 12,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 20,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 144,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      6,
+      23,
+      29,
+      33,
+      34,
+      36,
+      38,
+      45,
+      50,
+      53,
+      55,
+      56
+    ],
+    "espezie_id": 79,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/79.png"
+  },
+  {
+    "pokedex_id": 80,
+    "izena": "slowbro",
+    "altuera_m": 1.6,
+    "pisua_kg": 78.5,
+    "oinarrizko_esperientzia": 172,
+    "estatistikak": {
+      "hp": 95,
+      "erasoa": 75,
+      "defentsa": 110,
+      "eraso_berezia": 100,
+      "defentsa_berezia": 80,
+      "abiadura": 30
+    },
+    "mota_id": [
+      11,
+      14
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 12,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 20,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 144,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      6,
+      8,
+      23,
+      25,
+      29,
+      33,
+      34,
+      36,
+      38,
+      45,
+      50
+    ],
+    "espezie_id": 80,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/80.png"
+  },
+  {
+    "pokedex_id": 81,
+    "izena": "magnemite",
+    "altuera_m": 0.3,
+    "pisua_kg": 6.0,
+    "oinarrizko_esperientzia": 65,
+    "estatistikak": {
+      "hp": 25,
+      "erasoa": 35,
+      "defentsa": 70,
+      "eraso_berezia": 95,
+      "defentsa_berezia": 55,
+      "abiadura": 45
+    },
+    "mota_id": [
+      13,
+      9
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 42,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 5,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 148,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      29,
+      33,
+      36,
+      38,
+      48,
+      49,
+      84,
+      85,
+      86,
+      87,
+      92,
+      99
+    ],
+    "espezie_id": 81,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/81.png"
+  },
+  {
+    "pokedex_id": 82,
+    "izena": "magneton",
+    "altuera_m": 1.0,
+    "pisua_kg": 60.0,
+    "oinarrizko_esperientzia": 163,
+    "estatistikak": {
+      "hp": 50,
+      "erasoa": 60,
+      "defentsa": 95,
+      "eraso_berezia": 120,
+      "defentsa_berezia": 70,
+      "abiadura": 70
+    },
+    "mota_id": [
+      13,
+      9
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 42,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 5,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 148,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      29,
+      33,
+      36,
+      38,
+      48,
+      49,
+      63,
+      84,
+      85,
+      86,
+      87,
+      92
+    ],
+    "espezie_id": 82,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/82.png"
+  },
+  {
+    "pokedex_id": 83,
+    "izena": "farfetchd",
+    "altuera_m": 0.8,
+    "pisua_kg": 15.0,
+    "oinarrizko_esperientzia": 132,
+    "estatistikak": {
+      "hp": 52,
+      "erasoa": 90,
+      "defentsa": 55,
+      "eraso_berezia": 58,
+      "defentsa_berezia": 62,
+      "abiadura": 60
+    },
+    "mota_id": [
+      1,
+      3
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 51,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 39,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 128,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      28,
+      29,
+      31,
+      34,
+      36,
+      38
+    ],
+    "espezie_id": 83,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/83.png"
+  },
+  {
+    "pokedex_id": 84,
+    "izena": "doduo",
+    "altuera_m": 1.4,
+    "pisua_kg": 39.2,
+    "oinarrizko_esperientzia": 62,
+    "estatistikak": {
+      "hp": 35,
+      "erasoa": 85,
+      "defentsa": 45,
+      "eraso_berezia": 35,
+      "defentsa_berezia": 35,
+      "abiadura": 75
+    },
+    "mota_id": [
+      1,
+      3
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 50,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 48,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 77,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      14,
+      17,
+      18,
+      19,
+      26,
+      29,
+      31,
+      34,
+      36,
+      37,
+      38,
+      43
+    ],
+    "espezie_id": 84,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/84.png"
+  },
+  {
+    "pokedex_id": 85,
+    "izena": "dodrio",
+    "altuera_m": 1.8,
+    "pisua_kg": 85.2,
+    "oinarrizko_esperientzia": 165,
+    "estatistikak": {
+      "hp": 60,
+      "erasoa": 110,
+      "defentsa": 70,
+      "eraso_berezia": 60,
+      "defentsa_berezia": 60,
+      "abiadura": 110
+    },
+    "mota_id": [
+      1,
+      3
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 50,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 48,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 77,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      14,
+      17,
+      18,
+      19,
+      26,
+      29,
+      31,
+      34,
+      36,
+      37,
+      38,
+      43
+    ],
+    "espezie_id": 85,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/85.png"
+  },
+  {
+    "pokedex_id": 86,
+    "izena": "seel",
+    "altuera_m": 1.1,
+    "pisua_kg": 90.0,
+    "oinarrizko_esperientzia": 65,
+    "estatistikak": {
+      "hp": 65,
+      "erasoa": 45,
+      "defentsa": 55,
+      "eraso_berezia": 45,
+      "defentsa_berezia": 70,
+      "abiadura": 45
+    },
+    "mota_id": [
+      11
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 47,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 93,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 115,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      6,
+      21,
+      29,
+      32,
+      34,
+      36,
+      38,
+      45,
+      50,
+      55,
+      56,
+      57
+    ],
+    "espezie_id": 86,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/86.png"
+  },
+  {
+    "pokedex_id": 87,
+    "izena": "dewgong",
+    "altuera_m": 1.7,
+    "pisua_kg": 120.0,
+    "oinarrizko_esperientzia": 166,
+    "estatistikak": {
+      "hp": 90,
+      "erasoa": 70,
+      "defentsa": 80,
+      "eraso_berezia": 70,
+      "defentsa_berezia": 95,
+      "abiadura": 70
+    },
+    "mota_id": [
+      11,
+      15
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 47,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 93,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 115,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      6,
+      29,
+      32,
+      34,
+      36,
+      38,
+      45,
+      55,
+      56,
+      57,
+      58,
+      59
+    ],
+    "espezie_id": 87,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/87.png"
+  },
+  {
+    "pokedex_id": 88,
+    "izena": "grimer",
+    "altuera_m": 0.9,
+    "pisua_kg": 30.0,
+    "oinarrizko_esperientzia": 65,
+    "estatistikak": {
+      "hp": 80,
+      "erasoa": 80,
+      "defentsa": 50,
+      "eraso_berezia": 40,
+      "defentsa_berezia": 50,
+      "abiadura": 25
+    },
+    "mota_id": [
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 1,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 60,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 143,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      1,
+      7,
+      8,
+      9,
+      29,
+      34,
+      36,
+      50,
+      53,
+      70,
+      72,
+      85
+    ],
+    "espezie_id": 88,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/88.png"
+  },
+  {
+    "pokedex_id": 89,
+    "izena": "muk",
+    "altuera_m": 1.2,
+    "pisua_kg": 30.0,
+    "oinarrizko_esperientzia": 175,
+    "estatistikak": {
+      "hp": 105,
+      "erasoa": 105,
+      "defentsa": 75,
+      "eraso_berezia": 65,
+      "defentsa_berezia": 100,
+      "abiadura": 50
+    },
+    "mota_id": [
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 1,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 60,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 143,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      1,
+      7,
+      8,
+      9,
+      29,
+      34,
+      36,
+      50,
+      53,
+      63,
+      70,
+      72
+    ],
+    "espezie_id": 89,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/89.png"
+  },
+  {
+    "pokedex_id": 90,
+    "izena": "shellder",
+    "altuera_m": 0.3,
+    "pisua_kg": 4.0,
+    "oinarrizko_esperientzia": 61,
+    "estatistikak": {
+      "hp": 30,
+      "erasoa": 65,
+      "defentsa": 100,
+      "eraso_berezia": 45,
+      "defentsa_berezia": 25,
+      "abiadura": 40
+    },
+    "mota_id": [
+      11
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 75,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 92,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 142,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      29,
+      33,
+      36,
+      38,
+      41,
+      43,
+      48,
+      55,
+      56,
+      57,
+      58,
+      59
+    ],
+    "espezie_id": 90,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/90.png"
+  },
+  {
+    "pokedex_id": 91,
+    "izena": "cloyster",
+    "altuera_m": 1.5,
+    "pisua_kg": 132.5,
+    "oinarrizko_esperientzia": 184,
+    "estatistikak": {
+      "hp": 50,
+      "erasoa": 95,
+      "defentsa": 180,
+      "eraso_berezia": 85,
+      "defentsa_berezia": 45,
+      "abiadura": 70
+    },
+    "mota_id": [
+      11,
+      15
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 75,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 92,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 142,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      29,
+      33,
+      34,
+      36,
+      38,
+      41,
+      42,
+      43,
+      48,
+      55,
+      56,
+      57
+    ],
+    "espezie_id": 91,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/91.png"
+  },
+  {
+    "pokedex_id": 92,
+    "izena": "gastly",
+    "altuera_m": 1.3,
+    "pisua_kg": 0.1,
+    "oinarrizko_esperientzia": 62,
+    "estatistikak": {
+      "hp": 30,
+      "erasoa": 35,
+      "defentsa": 30,
+      "eraso_berezia": 100,
+      "defentsa_berezia": 35,
+      "abiadura": 80
+    },
+    "mota_id": [
+      8,
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 26,
+        "ezkutukoa_da": false
+      }
+    ],
+    "mugimendu_id": [
+      7,
+      8,
+      9,
+      29,
+      50,
+      72,
+      85,
+      87,
+      92,
+      93,
+      94,
+      95
+    ],
+    "espezie_id": 92,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/92.png"
+  },
+  {
+    "pokedex_id": 93,
+    "izena": "haunter",
+    "altuera_m": 1.6,
+    "pisua_kg": 0.1,
+    "oinarrizko_esperientzia": 142,
+    "estatistikak": {
+      "hp": 45,
+      "erasoa": 50,
+      "defentsa": 45,
+      "eraso_berezia": 115,
+      "defentsa_berezia": 55,
+      "abiadura": 95
+    },
+    "mota_id": [
+      8,
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 26,
+        "ezkutukoa_da": false
+      }
+    ],
+    "mugimendu_id": [
+      7,
+      8,
+      9,
+      29,
+      72,
+      85,
+      87,
+      92,
+      93,
+      94,
+      95,
+      99
+    ],
+    "espezie_id": 93,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/93.png"
+  },
+  {
+    "pokedex_id": 94,
+    "izena": "gengar",
+    "altuera_m": 1.5,
+    "pisua_kg": 40.5,
+    "oinarrizko_esperientzia": 225,
+    "estatistikak": {
+      "hp": 60,
+      "erasoa": 65,
+      "defentsa": 60,
+      "eraso_berezia": 130,
+      "defentsa_berezia": 75,
+      "abiadura": 110
+    },
+    "mota_id": [
+      8,
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 130,
+        "ezkutukoa_da": false
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      7,
+      8,
+      9,
+      25,
+      29,
+      34,
+      36,
+      38,
+      50,
+      63,
+      66
+    ],
+    "espezie_id": 94,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png"
+  },
+  {
+    "pokedex_id": 95,
+    "izena": "onix",
+    "altuera_m": 8.8,
+    "pisua_kg": 210.0,
+    "oinarrizko_esperientzia": 77,
+    "estatistikak": {
+      "hp": 35,
+      "erasoa": 45,
+      "defentsa": 160,
+      "eraso_berezia": 30,
+      "defentsa_berezia": 45,
+      "abiadura": 70
+    },
+    "mota_id": [
+      6,
+      5
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 69,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 5,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 133,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      20,
+      21,
+      29,
+      33,
+      34,
+      36,
+      38,
+      46,
+      70,
+      88,
+      89,
+      90
+    ],
+    "espezie_id": 95,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png"
+  },
+  {
+    "pokedex_id": 96,
+    "izena": "drowzee",
+    "altuera_m": 1.0,
+    "pisua_kg": 32.4,
+    "oinarrizko_esperientzia": 66,
+    "estatistikak": {
+      "hp": 60,
+      "erasoa": 48,
+      "defentsa": 45,
+      "eraso_berezia": 43,
+      "defentsa_berezia": 90,
+      "abiadura": 42
+    },
+    "mota_id": [
+      14
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 15,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 108,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 39,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      1,
+      5,
+      7,
+      8,
+      9,
+      25,
+      29,
+      34,
+      36,
+      38,
+      50,
+      60
+    ],
+    "espezie_id": 96,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/96.png"
+  },
+  {
+    "pokedex_id": 97,
+    "izena": "hypno",
+    "altuera_m": 1.6,
+    "pisua_kg": 75.6,
+    "oinarrizko_esperientzia": 169,
+    "estatistikak": {
+      "hp": 85,
+      "erasoa": 73,
+      "defentsa": 70,
+      "eraso_berezia": 73,
+      "defentsa_berezia": 115,
+      "abiadura": 67
+    },
+    "mota_id": [
+      14
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 15,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 108,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 39,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      1,
+      5,
+      7,
+      8,
+      9,
+      25,
+      29,
+      34,
+      36,
+      38,
+      50,
+      60
+    ],
+    "espezie_id": 97,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/97.png"
+  },
+  {
+    "pokedex_id": 98,
+    "izena": "krabby",
+    "altuera_m": 0.4,
+    "pisua_kg": 6.5,
+    "oinarrizko_esperientzia": 65,
+    "estatistikak": {
+      "hp": 30,
+      "erasoa": 105,
+      "defentsa": 90,
+      "eraso_berezia": 25,
+      "defentsa_berezia": 25,
+      "abiadura": 50
+    },
+    "mota_id": [
+      11
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 52,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 75,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 125,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      11,
+      12,
+      14,
+      15,
+      21,
+      23,
+      29,
+      34,
+      36,
+      38,
+      43,
+      55
+    ],
+    "espezie_id": 98,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/98.png"
+  },
+  {
+    "pokedex_id": 99,
+    "izena": "kingler",
+    "altuera_m": 1.3,
+    "pisua_kg": 60.0,
+    "oinarrizko_esperientzia": 166,
+    "estatistikak": {
+      "hp": 55,
+      "erasoa": 130,
+      "defentsa": 115,
+      "eraso_berezia": 50,
+      "defentsa_berezia": 50,
+      "abiadura": 75
+    },
+    "mota_id": [
+      11
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 52,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 75,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 125,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      11,
+      12,
+      14,
+      15,
+      21,
+      23,
+      29,
+      34,
+      36,
+      38,
+      43,
+      55
+    ],
+    "espezie_id": 99,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/99.png"
+  },
+  {
+    "pokedex_id": 100,
+    "izena": "voltorb",
+    "altuera_m": 0.5,
+    "pisua_kg": 10.4,
+    "oinarrizko_esperientzia": 66,
+    "estatistikak": {
+      "hp": 40,
+      "erasoa": 30,
+      "defentsa": 50,
+      "eraso_berezia": 55,
+      "defentsa_berezia": 55,
+      "abiadura": 100
+    },
+    "mota_id": [
+      13
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 43,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 9,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 106,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      29,
+      33,
+      36,
+      38,
+      49,
+      84,
+      85,
+      86,
+      87,
+      92,
+      97,
+      99
+    ],
+    "espezie_id": 100,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/100.png"
+  },
+  {
+    "pokedex_id": 101,
+    "izena": "electrode",
+    "altuera_m": 1.2,
+    "pisua_kg": 66.6,
+    "oinarrizko_esperientzia": 172,
+    "estatistikak": {
+      "hp": 60,
+      "erasoa": 50,
+      "defentsa": 70,
+      "eraso_berezia": 80,
+      "defentsa_berezia": 80,
+      "abiadura": 150
+    },
+    "mota_id": [
+      13
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 43,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 9,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 106,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      29,
+      33,
+      36,
+      38,
+      49,
+      63,
+      84,
+      85,
+      86,
+      87,
+      92,
+      97
+    ],
+    "espezie_id": 101,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/101.png"
+  },
+  {
+    "pokedex_id": 102,
+    "izena": "exeggcute",
+    "altuera_m": 0.4,
+    "pisua_kg": 2.5,
+    "oinarrizko_esperientzia": 65,
+    "estatistikak": {
+      "hp": 60,
+      "erasoa": 40,
+      "defentsa": 80,
+      "eraso_berezia": 60,
+      "defentsa_berezia": 45,
+      "abiadura": 40
+    },
+    "mota_id": [
+      12,
+      14
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 34,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 139,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      14,
+      29,
+      36,
+      38,
+      60,
+      70,
+      71,
+      72,
+      73,
+      76,
+      77,
+      78
+    ],
+    "espezie_id": 102,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/102.png"
+  },
+  {
+    "pokedex_id": 103,
+    "izena": "exeggutor",
+    "altuera_m": 2.0,
+    "pisua_kg": 120.0,
+    "oinarrizko_esperientzia": 186,
+    "estatistikak": {
+      "hp": 95,
+      "erasoa": 95,
+      "defentsa": 85,
+      "eraso_berezia": 125,
+      "defentsa_berezia": 75,
+      "abiadura": 55
+    },
+    "mota_id": [
+      12,
+      14
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 34,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 139,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      14,
+      23,
+      29,
+      34,
+      36,
+      38,
+      60,
+      63,
+      67,
+      70,
+      71,
+      72
+    ],
+    "espezie_id": 103,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/103.png"
+  },
+  {
+    "pokedex_id": 104,
+    "izena": "cubone",
+    "altuera_m": 0.4,
+    "pisua_kg": 6.5,
+    "oinarrizko_esperientzia": 64,
+    "estatistikak": {
+      "hp": 50,
+      "erasoa": 50,
+      "defentsa": 95,
+      "eraso_berezia": 40,
+      "defentsa_berezia": 50,
+      "abiadura": 35
+    },
+    "mota_id": [
+      5
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 69,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 31,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 4,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      7,
+      9,
+      14,
+      24,
+      25,
+      29,
+      33,
+      34,
+      36,
+      37,
+      38
+    ],
+    "espezie_id": 104,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/104.png"
+  },
+  {
+    "pokedex_id": 105,
+    "izena": "marowak",
+    "altuera_m": 1.0,
+    "pisua_kg": 45.0,
+    "oinarrizko_esperientzia": 149,
+    "estatistikak": {
+      "hp": 60,
+      "erasoa": 80,
+      "defentsa": 110,
+      "eraso_berezia": 50,
+      "defentsa_berezia": 80,
+      "abiadura": 45
+    },
+    "mota_id": [
+      5
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 69,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 31,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 4,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      7,
+      9,
+      14,
+      25,
+      29,
+      33,
+      34,
+      36,
+      37,
+      38,
+      39
+    ],
+    "espezie_id": 105,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/105.png"
+  },
+  {
+    "pokedex_id": 106,
+    "izena": "hitmonlee",
+    "altuera_m": 1.5,
+    "pisua_kg": 49.8,
+    "oinarrizko_esperientzia": 159,
+    "estatistikak": {
+      "hp": 50,
+      "erasoa": 120,
+      "defentsa": 53,
+      "eraso_berezia": 35,
+      "defentsa_berezia": 110,
+      "abiadura": 87
+    },
+    "mota_id": [
+      2
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 7,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 120,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 84,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      14,
+      24,
+      25,
+      26,
+      27,
+      29,
+      33,
+      34,
+      36,
+      38,
+      66
+    ],
+    "espezie_id": 106,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/106.png"
+  },
+  {
+    "pokedex_id": 107,
+    "izena": "hitmonchan",
+    "altuera_m": 1.4,
+    "pisua_kg": 50.2,
+    "oinarrizko_esperientzia": 159,
+    "estatistikak": {
+      "hp": 50,
+      "erasoa": 105,
+      "defentsa": 79,
+      "eraso_berezia": 35,
+      "defentsa_berezia": 110,
+      "abiadura": 76
+    },
+    "mota_id": [
+      2
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 51,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 89,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 39,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      4,
+      5,
+      7,
+      8,
+      9,
+      14,
+      25,
+      29,
+      33,
+      34,
+      36,
+      38
+    ],
+    "espezie_id": 107,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/107.png"
+  },
+  {
+    "pokedex_id": 108,
+    "izena": "lickitung",
+    "altuera_m": 1.2,
+    "pisua_kg": 65.5,
+    "oinarrizko_esperientzia": 77,
+    "estatistikak": {
+      "hp": 90,
+      "erasoa": 55,
+      "defentsa": 75,
+      "eraso_berezia": 60,
+      "defentsa_berezia": 75,
+      "abiadura": 30
+    },
+    "mota_id": [
+      1
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 20,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 12,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 13,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      7,
+      8,
+      9,
+      14,
+      15,
+      20,
+      21,
+      23,
+      25,
+      29,
+      33
+    ],
+    "espezie_id": 108,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/108.png"
+  },
+  {
+    "pokedex_id": 109,
+    "izena": "koffing",
+    "altuera_m": 0.6,
+    "pisua_kg": 1.0,
+    "oinarrizko_esperientzia": 68,
+    "estatistikak": {
+      "hp": 40,
+      "erasoa": 65,
+      "defentsa": 95,
+      "eraso_berezia": 60,
+      "defentsa_berezia": 45,
+      "abiadura": 35
+    },
+    "mota_id": [
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 26,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 256,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 1,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      29,
+      33,
+      34,
+      36,
+      53,
+      60,
+      85,
+      87,
+      92,
+      99,
+      102,
+      103
+    ],
+    "espezie_id": 109,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/109.png"
+  },
+  {
+    "pokedex_id": 110,
+    "izena": "weezing",
+    "altuera_m": 1.2,
+    "pisua_kg": 9.5,
+    "oinarrizko_esperientzia": 172,
+    "estatistikak": {
+      "hp": 65,
+      "erasoa": 90,
+      "defentsa": 120,
+      "eraso_berezia": 85,
+      "defentsa_berezia": 70,
+      "abiadura": 60
+    },
+    "mota_id": [
+      4
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 26,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 256,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 1,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      29,
+      33,
+      34,
+      36,
+      53,
+      60,
+      63,
+      85,
+      87,
+      92,
+      99,
+      102
+    ],
+    "espezie_id": 110,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/110.png"
+  },
+  {
+    "pokedex_id": 111,
+    "izena": "rhyhorn",
+    "altuera_m": 1.0,
+    "pisua_kg": 115.0,
+    "oinarrizko_esperientzia": 69,
+    "estatistikak": {
+      "hp": 80,
+      "erasoa": 85,
+      "defentsa": 95,
+      "eraso_berezia": 30,
+      "defentsa_berezia": 30,
+      "abiadura": 25
+    },
+    "mota_id": [
+      5,
+      6
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 31,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 69,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 120,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      14,
+      23,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      36,
+      37,
+      38
+    ],
+    "espezie_id": 111,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/111.png"
+  },
+  {
+    "pokedex_id": 112,
+    "izena": "rhydon",
+    "altuera_m": 1.9,
+    "pisua_kg": 120.0,
+    "oinarrizko_esperientzia": 170,
+    "estatistikak": {
+      "hp": 105,
+      "erasoa": 130,
+      "defentsa": 120,
+      "eraso_berezia": 45,
+      "defentsa_berezia": 45,
+      "abiadura": 40
+    },
+    "mota_id": [
+      5,
+      6
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 31,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 69,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 120,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      14,
+      15,
+      23,
+      25,
+      28,
+      29,
+      30
+    ],
+    "espezie_id": 112,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/112.png"
+  },
+  {
+    "pokedex_id": 113,
+    "izena": "chansey",
+    "altuera_m": 1.1,
+    "pisua_kg": 34.6,
+    "oinarrizko_esperientzia": 395,
+    "estatistikak": {
+      "hp": 250,
+      "erasoa": 5,
+      "defentsa": 5,
+      "eraso_berezia": 35,
+      "defentsa_berezia": 105,
+      "abiadura": 50
+    },
+    "mota_id": [
+      1
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 30,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 32,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 131,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      1,
+      3,
+      5,
+      7,
+      8,
+      9,
+      25,
+      29,
+      33,
+      34,
+      36,
+      38
+    ],
+    "espezie_id": 113,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/113.png"
+  },
+  {
+    "pokedex_id": 114,
+    "izena": "tangela",
+    "altuera_m": 1.0,
+    "pisua_kg": 35.0,
+    "oinarrizko_esperientzia": 87,
+    "estatistikak": {
+      "hp": 65,
+      "erasoa": 55,
+      "defentsa": 115,
+      "eraso_berezia": 100,
+      "defentsa_berezia": 40,
+      "abiadura": 60
+    },
+    "mota_id": [
+      12
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 34,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 102,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 144,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      14,
+      15,
+      20,
+      21,
+      22,
+      29,
+      34,
+      36,
+      38,
+      63,
+      71,
+      72
+    ],
+    "espezie_id": 114,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/114.png"
+  },
+  {
+    "pokedex_id": 115,
+    "izena": "kangaskhan",
+    "altuera_m": 2.2,
+    "pisua_kg": 80.0,
+    "oinarrizko_esperientzia": 172,
+    "estatistikak": {
+      "hp": 105,
+      "erasoa": 95,
+      "defentsa": 80,
+      "eraso_berezia": 40,
+      "defentsa_berezia": 80,
+      "abiadura": 90
+    },
+    "mota_id": [
+      1
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 48,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 113,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 39,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      1,
+      4,
+      5,
+      7,
+      8,
+      9,
+      15,
+      23,
+      25,
+      29,
+      33,
+      34
+    ],
+    "espezie_id": 115,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/115.png"
+  },
+  {
+    "pokedex_id": 116,
+    "izena": "horsea",
+    "altuera_m": 0.4,
+    "pisua_kg": 8.0,
+    "oinarrizko_esperientzia": 59,
+    "estatistikak": {
+      "hp": 30,
+      "erasoa": 40,
+      "defentsa": 70,
+      "eraso_berezia": 70,
+      "defentsa_berezia": 25,
+      "abiadura": 60
+    },
+    "mota_id": [
+      11
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 33,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 97,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 6,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      13,
+      29,
+      36,
+      38,
+      43,
+      50,
+      55,
+      56,
+      57,
+      58,
+      59,
+      61
+    ],
+    "espezie_id": 116,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/116.png"
+  },
+  {
+    "pokedex_id": 117,
+    "izena": "seadra",
+    "altuera_m": 1.2,
+    "pisua_kg": 25.0,
+    "oinarrizko_esperientzia": 154,
+    "estatistikak": {
+      "hp": 55,
+      "erasoa": 65,
+      "defentsa": 95,
+      "eraso_berezia": 95,
+      "defentsa_berezia": 45,
+      "abiadura": 85
+    },
+    "mota_id": [
+      11
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 38,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 97,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 6,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      29,
+      36,
+      38,
+      43,
+      50,
+      55,
+      56,
+      57,
+      58,
+      59,
+      61,
+      63
+    ],
+    "espezie_id": 117,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/117.png"
+  },
+  {
+    "pokedex_id": 118,
+    "izena": "goldeen",
+    "altuera_m": 0.6,
+    "pisua_kg": 15.0,
+    "oinarrizko_esperientzia": 64,
+    "estatistikak": {
+      "hp": 45,
+      "erasoa": 67,
+      "defentsa": 60,
+      "eraso_berezia": 35,
+      "defentsa_berezia": 50,
+      "abiadura": 63
+    },
+    "mota_id": [
+      11
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 33,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 41,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 31,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      14,
+      29,
+      30,
+      31,
+      32,
+      34,
+      36,
+      38,
+      39,
+      48,
+      55,
+      56
+    ],
+    "espezie_id": 118,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/118.png"
+  },
+  {
+    "pokedex_id": 119,
+    "izena": "seaking",
+    "altuera_m": 1.3,
+    "pisua_kg": 39.0,
+    "oinarrizko_esperientzia": 158,
+    "estatistikak": {
+      "hp": 80,
+      "erasoa": 92,
+      "defentsa": 65,
+      "eraso_berezia": 65,
+      "defentsa_berezia": 80,
+      "abiadura": 68
+    },
+    "mota_id": [
+      11
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 33,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 41,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 31,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      14,
+      29,
+      30,
+      31,
+      32,
+      34,
+      36,
+      38,
+      39,
+      48,
+      55,
+      56
+    ],
+    "espezie_id": 119,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/119.png"
+  },
+  {
+    "pokedex_id": 120,
+    "izena": "staryu",
+    "altuera_m": 0.8,
+    "pisua_kg": 34.5,
+    "oinarrizko_esperientzia": 68,
+    "estatistikak": {
+      "hp": 30,
+      "erasoa": 45,
+      "defentsa": 55,
+      "eraso_berezia": 70,
+      "defentsa_berezia": 55,
+      "abiadura": 85
+    },
+    "mota_id": [
+      11
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 35,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 30,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 148,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      29,
+      33,
+      36,
+      38,
+      48,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+    ],
+    "espezie_id": 120,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/120.png"
+  },
+  {
+    "pokedex_id": 121,
+    "izena": "starmie",
+    "altuera_m": 1.1,
+    "pisua_kg": 80.0,
+    "oinarrizko_esperientzia": 182,
+    "estatistikak": {
+      "hp": 60,
+      "erasoa": 75,
+      "defentsa": 85,
+      "eraso_berezia": 100,
+      "defentsa_berezia": 85,
+      "abiadura": 115
+    },
+    "mota_id": [
+      11,
+      14
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 35,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 30,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 148,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      29,
+      33,
+      36,
+      38,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      63
+    ],
+    "espezie_id": 121,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/121.png"
+  },
+  {
+    "pokedex_id": 122,
+    "izena": "mr-mime",
+    "altuera_m": 1.3,
+    "pisua_kg": 54.5,
+    "oinarrizko_esperientzia": 161,
+    "estatistikak": {
+      "hp": 40,
+      "erasoa": 45,
+      "defentsa": 65,
+      "eraso_berezia": 100,
+      "defentsa_berezia": 120,
+      "abiadura": 90
+    },
+    "mota_id": [
+      14,
+      18
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 43,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 111,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 101,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      1,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      25,
+      29,
+      33,
+      34,
+      36
+    ],
+    "espezie_id": 122,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/122.png"
+  },
+  {
+    "pokedex_id": 123,
+    "izena": "scyther",
+    "altuera_m": 1.5,
+    "pisua_kg": 56.0,
+    "oinarrizko_esperientzia": 100,
+    "estatistikak": {
+      "hp": 70,
+      "erasoa": 110,
+      "defentsa": 80,
+      "eraso_berezia": 55,
+      "defentsa_berezia": 80,
+      "abiadura": 105
+    },
+    "mota_id": [
+      7,
+      3
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 68,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 101,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 80,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      13,
+      14,
+      15,
+      17,
+      29,
+      36,
+      38,
+      43,
+      63,
+      68,
+      92,
+      97
+    ],
+    "espezie_id": 123,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/123.png"
+  },
+  {
+    "pokedex_id": 124,
+    "izena": "jynx",
+    "altuera_m": 1.4,
+    "pisua_kg": 40.6,
+    "oinarrizko_esperientzia": 159,
+    "estatistikak": {
+      "hp": 65,
+      "erasoa": 50,
+      "defentsa": 35,
+      "eraso_berezia": 115,
+      "defentsa_berezia": 95,
+      "abiadura": 95
+    },
+    "mota_id": [
+      15,
+      14
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 12,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 108,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 87,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      1,
+      3,
+      5,
+      8,
+      25,
+      29,
+      34,
+      36,
+      37,
+      38,
+      47,
+      55
+    ],
+    "espezie_id": 124,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/124.png"
+  },
+  {
+    "pokedex_id": 125,
+    "izena": "electabuzz",
+    "altuera_m": 1.1,
+    "pisua_kg": 30.0,
+    "oinarrizko_esperientzia": 172,
+    "estatistikak": {
+      "hp": 65,
+      "erasoa": 83,
+      "defentsa": 57,
+      "eraso_berezia": 95,
+      "defentsa_berezia": 85,
+      "abiadura": 105
+    },
+    "mota_id": [
+      13
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 9,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 72,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      7,
+      8,
+      9,
+      25,
+      29,
+      34,
+      36,
+      38,
+      43,
+      63,
+      66
+    ],
+    "espezie_id": 125,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/125.png"
+  },
+  {
+    "pokedex_id": 126,
+    "izena": "magmar",
+    "altuera_m": 1.3,
+    "pisua_kg": 44.5,
+    "oinarrizko_esperientzia": 173,
+    "estatistikak": {
+      "hp": 65,
+      "erasoa": 95,
+      "defentsa": 57,
+      "eraso_berezia": 100,
+      "defentsa_berezia": 85,
+      "abiadura": 93
+    },
+    "mota_id": [
+      10
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 49,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 72,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      7,
+      9,
+      25,
+      29,
+      33,
+      34,
+      36,
+      38,
+      43,
+      46,
+      52
+    ],
+    "espezie_id": 126,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/126.png"
+  },
+  {
+    "pokedex_id": 127,
+    "izena": "pinsir",
+    "altuera_m": 1.5,
+    "pisua_kg": 55.0,
+    "oinarrizko_esperientzia": 175,
+    "estatistikak": {
+      "hp": 65,
+      "erasoa": 125,
+      "defentsa": 100,
+      "eraso_berezia": 55,
+      "defentsa_berezia": 70,
+      "abiadura": 85
+    },
+    "mota_id": [
+      7
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 52,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 104,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 153,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      11,
+      12,
+      14,
+      15,
+      20,
+      29,
+      31,
+      33,
+      34,
+      36,
+      37,
+      38
+    ],
+    "espezie_id": 127,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/127.png"
+  },
+  {
+    "pokedex_id": 128,
+    "izena": "tauros",
+    "altuera_m": 1.4,
+    "pisua_kg": 88.4,
+    "oinarrizko_esperientzia": 172,
+    "estatistikak": {
+      "hp": 75,
+      "erasoa": 100,
+      "defentsa": 95,
+      "eraso_berezia": 40,
+      "defentsa_berezia": 70,
+      "abiadura": 110
+    },
+    "mota_id": [
+      1
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 22,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 83,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 125,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      23,
+      29,
+      30,
+      32,
+      33,
+      34,
+      36,
+      37,
+      38,
+      39,
+      43,
+      53
+    ],
+    "espezie_id": 128,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/128.png"
+  },
+  {
+    "pokedex_id": 129,
+    "izena": "magikarp",
+    "altuera_m": 0.9,
+    "pisua_kg": 10.0,
+    "oinarrizko_esperientzia": 40,
+    "estatistikak": {
+      "hp": 20,
+      "erasoa": 10,
+      "defentsa": 55,
+      "eraso_berezia": 15,
+      "defentsa_berezia": 20,
+      "abiadura": 80
+    },
+    "mota_id": [
+      11
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 33,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 155,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      33,
+      56,
+      150,
+      175,
+      263,
+      340
+    ],
+    "espezie_id": 129,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/129.png"
+  },
+  {
+    "pokedex_id": 130,
+    "izena": "gyarados",
+    "altuera_m": 6.5,
+    "pisua_kg": 235.0,
+    "oinarrizko_esperientzia": 189,
+    "estatistikak": {
+      "hp": 95,
+      "erasoa": 125,
+      "defentsa": 79,
+      "eraso_berezia": 60,
+      "defentsa_berezia": 100,
+      "abiadura": 81
+    },
+    "mota_id": [
+      11,
+      3
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 22,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 153,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      20,
+      29,
+      33,
+      34,
+      36,
+      37,
+      38,
+      43,
+      44,
+      46,
+      53,
+      55
+    ],
+    "espezie_id": 130,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/130.png"
+  },
+  {
+    "pokedex_id": 131,
+    "izena": "lapras",
+    "altuera_m": 2.5,
+    "pisua_kg": 220.0,
+    "oinarrizko_esperientzia": 187,
+    "estatistikak": {
+      "hp": 130,
+      "erasoa": 85,
+      "defentsa": 80,
+      "eraso_berezia": 85,
+      "defentsa_berezia": 95,
+      "abiadura": 60
+    },
+    "mota_id": [
+      11,
+      15
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 11,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 75,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 93,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      29,
+      32,
+      34,
+      36,
+      38,
+      45,
+      46,
+      47,
+      54,
+      55,
+      56,
+      57
+    ],
+    "espezie_id": 131,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/131.png"
+  },
+  {
+    "pokedex_id": 132,
+    "izena": "ditto",
+    "altuera_m": 0.3,
+    "pisua_kg": 4.0,
+    "oinarrizko_esperientzia": 101,
+    "estatistikak": {
+      "hp": 48,
+      "erasoa": 48,
+      "defentsa": 48,
+      "eraso_berezia": 48,
+      "defentsa_berezia": 48,
+      "abiadura": 48
+    },
+    "mota_id": [
+      1
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 7,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 150,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      144
+    ],
+    "espezie_id": 132,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/132.png"
+  },
+  {
+    "pokedex_id": 133,
+    "izena": "eevee",
+    "altuera_m": 0.3,
+    "pisua_kg": 6.5,
+    "oinarrizko_esperientzia": 65,
+    "estatistikak": {
+      "hp": 55,
+      "erasoa": 55,
+      "defentsa": 50,
+      "eraso_berezia": 45,
+      "defentsa_berezia": 65,
+      "abiadura": 55
+    },
+    "mota_id": [
+      1
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 50,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 91,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 107,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      6,
+      24,
+      28,
+      29,
+      33,
+      34,
+      36,
+      38,
+      39,
+      44,
+      45,
+      46
+    ],
+    "espezie_id": 133,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png"
+  },
+  {
+    "pokedex_id": 134,
+    "izena": "vaporeon",
+    "altuera_m": 1.0,
+    "pisua_kg": 29.0,
+    "oinarrizko_esperientzia": 184,
+    "estatistikak": {
+      "hp": 130,
+      "erasoa": 65,
+      "defentsa": 60,
+      "eraso_berezia": 110,
+      "defentsa_berezia": 95,
+      "abiadura": 65
+    },
+    "mota_id": [
+      11
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 11,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 93,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      6,
+      24,
+      28,
+      29,
+      33,
+      34,
+      36,
+      38,
+      39,
+      44,
+      45,
+      46
+    ],
+    "espezie_id": 134,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/134.png"
+  },
+  {
+    "pokedex_id": 135,
+    "izena": "jolteon",
+    "altuera_m": 0.8,
+    "pisua_kg": 24.5,
+    "oinarrizko_esperientzia": 184,
+    "estatistikak": {
+      "hp": 65,
+      "erasoa": 65,
+      "defentsa": 60,
+      "eraso_berezia": 110,
+      "defentsa_berezia": 95,
+      "abiadura": 130
+    },
+    "mota_id": [
+      13
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 10,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 95,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      6,
+      24,
+      28,
+      29,
+      33,
+      34,
+      36,
+      38,
+      39,
+      42,
+      44,
+      45
+    ],
+    "espezie_id": 135,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/135.png"
+  },
+  {
+    "pokedex_id": 136,
+    "izena": "flareon",
+    "altuera_m": 0.9,
+    "pisua_kg": 25.0,
+    "oinarrizko_esperientzia": 184,
+    "estatistikak": {
+      "hp": 65,
+      "erasoa": 130,
+      "defentsa": 60,
+      "eraso_berezia": 95,
+      "defentsa_berezia": 110,
+      "abiadura": 65
+    },
+    "mota_id": [
+      10
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 18,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 62,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      6,
+      14,
+      24,
+      28,
+      29,
+      33,
+      34,
+      36,
+      38,
+      39,
+      43,
+      44
+    ],
+    "espezie_id": 136,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/136.png"
+  },
+  {
+    "pokedex_id": 137,
+    "izena": "porygon",
+    "altuera_m": 0.8,
+    "pisua_kg": 36.5,
+    "oinarrizko_esperientzia": 79,
+    "estatistikak": {
+      "hp": 65,
+      "erasoa": 60,
+      "defentsa": 70,
+      "eraso_berezia": 85,
+      "defentsa_berezia": 75,
+      "abiadura": 40
+    },
+    "mota_id": [
+      1
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 36,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 88,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 148,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      29,
+      33,
+      36,
+      38,
+      58,
+      59,
+      60,
+      63,
+      76,
+      84,
+      85,
+      86
+    ],
+    "espezie_id": 137,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/137.png"
+  },
+  {
+    "pokedex_id": 138,
+    "izena": "omanyte",
+    "altuera_m": 0.4,
+    "pisua_kg": 7.5,
+    "oinarrizko_esperientzia": 71,
+    "estatistikak": {
+      "hp": 35,
+      "erasoa": 40,
+      "defentsa": 100,
+      "eraso_berezia": 90,
+      "defentsa_berezia": 55,
+      "abiadura": 35
+    },
+    "mota_id": [
+      6,
+      11
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 33,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 75,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 133,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      20,
+      21,
+      28,
+      29,
+      30,
+      34,
+      36,
+      38,
+      43,
+      44,
+      48,
+      55
+    ],
+    "espezie_id": 138,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/138.png"
+  },
+  {
+    "pokedex_id": 139,
+    "izena": "omastar",
+    "altuera_m": 1.0,
+    "pisua_kg": 35.0,
+    "oinarrizko_esperientzia": 173,
+    "estatistikak": {
+      "hp": 70,
+      "erasoa": 60,
+      "defentsa": 125,
+      "eraso_berezia": 115,
+      "defentsa_berezia": 70,
+      "abiadura": 55
+    },
+    "mota_id": [
+      6,
+      11
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 33,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 75,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 133,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      20,
+      28,
+      29,
+      30,
+      32,
+      34,
+      36,
+      38,
+      42,
+      43,
+      44,
+      48
+    ],
+    "espezie_id": 139,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/139.png"
+  },
+  {
+    "pokedex_id": 140,
+    "izena": "kabuto",
+    "altuera_m": 0.5,
+    "pisua_kg": 11.5,
+    "oinarrizko_esperientzia": 71,
+    "estatistikak": {
+      "hp": 30,
+      "erasoa": 80,
+      "defentsa": 90,
+      "eraso_berezia": 55,
+      "defentsa_berezia": 45,
+      "abiadura": 55
+    },
+    "mota_id": [
+      6,
+      11
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 33,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 4,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 133,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      10,
+      28,
+      29,
+      34,
+      36,
+      38,
+      43,
+      55,
+      56,
+      57,
+      58,
+      59
+    ],
+    "espezie_id": 140,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/140.png"
+  },
+  {
+    "pokedex_id": 141,
+    "izena": "kabutops",
+    "altuera_m": 1.3,
+    "pisua_kg": 40.5,
+    "oinarrizko_esperientzia": 173,
+    "estatistikak": {
+      "hp": 60,
+      "erasoa": 115,
+      "defentsa": 105,
+      "eraso_berezia": 65,
+      "defentsa_berezia": 70,
+      "abiadura": 80
+    },
+    "mota_id": [
+      6,
+      11
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 33,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 4,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 133,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      10,
+      13,
+      14,
+      15,
+      25,
+      28,
+      29,
+      34,
+      36,
+      38,
+      43,
+      55
+    ],
+    "espezie_id": 141,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/141.png"
+  },
+  {
+    "pokedex_id": 142,
+    "izena": "aerodactyl",
+    "altuera_m": 1.8,
+    "pisua_kg": 59.0,
+    "oinarrizko_esperientzia": 180,
+    "estatistikak": {
+      "hp": 80,
+      "erasoa": 105,
+      "defentsa": 65,
+      "eraso_berezia": 60,
+      "defentsa_berezia": 75,
+      "abiadura": 130
+    },
+    "mota_id": [
+      6,
+      3
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 69,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 46,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 127,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      13,
+      17,
+      18,
+      19,
+      29,
+      36,
+      38,
+      44,
+      46,
+      48,
+      53,
+      63
+    ],
+    "espezie_id": 142,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/142.png"
+  },
+  {
+    "pokedex_id": 143,
+    "izena": "snorlax",
+    "altuera_m": 2.1,
+    "pisua_kg": 460.0,
+    "oinarrizko_esperientzia": 189,
+    "estatistikak": {
+      "hp": 160,
+      "erasoa": 110,
+      "defentsa": 65,
+      "eraso_berezia": 65,
+      "defentsa_berezia": 110,
+      "abiadura": 30
+    },
+    "mota_id": [
+      1
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 17,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 47,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 82,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      18,
+      25,
+      29,
+      33,
+      34,
+      36,
+      38
+    ],
+    "espezie_id": 143,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png"
+  },
+  {
+    "pokedex_id": 144,
+    "izena": "articuno",
+    "altuera_m": 1.7,
+    "pisua_kg": 55.4,
+    "oinarrizko_esperientzia": 261,
+    "estatistikak": {
+      "hp": 90,
+      "erasoa": 85,
+      "defentsa": 100,
+      "eraso_berezia": 95,
+      "defentsa_berezia": 125,
+      "abiadura": 85
+    },
+    "mota_id": [
+      15,
+      3
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 46,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 81,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      13,
+      16,
+      18,
+      19,
+      29,
+      36,
+      38,
+      43,
+      46,
+      54,
+      55,
+      58
+    ],
+    "espezie_id": 144,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/144.png"
+  },
+  {
+    "pokedex_id": 145,
+    "izena": "zapdos",
+    "altuera_m": 1.6,
+    "pisua_kg": 52.6,
+    "oinarrizko_esperientzia": 261,
+    "estatistikak": {
+      "hp": 90,
+      "erasoa": 90,
+      "defentsa": 85,
+      "eraso_berezia": 125,
+      "defentsa_berezia": 90,
+      "abiadura": 100
+    },
+    "mota_id": [
+      13,
+      3
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 46,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 9,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      13,
+      18,
+      19,
+      29,
+      36,
+      38,
+      43,
+      46,
+      63,
+      64,
+      65,
+      84
+    ],
+    "espezie_id": 145,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/145.png"
+  },
+  {
+    "pokedex_id": 146,
+    "izena": "moltres",
+    "altuera_m": 2.0,
+    "pisua_kg": 60.0,
+    "oinarrizko_esperientzia": 261,
+    "estatistikak": {
+      "hp": 90,
+      "erasoa": 100,
+      "defentsa": 90,
+      "eraso_berezia": 125,
+      "defentsa_berezia": 85,
+      "abiadura": 90
+    },
+    "mota_id": [
+      10,
+      3
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 46,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 49,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      13,
+      16,
+      17,
+      18,
+      19,
+      29,
+      36,
+      38,
+      43,
+      46,
+      52,
+      53
+    ],
+    "espezie_id": 146,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/146.png"
+  },
+  {
+    "pokedex_id": 147,
+    "izena": "dratini",
+    "altuera_m": 1.8,
+    "pisua_kg": 3.3,
+    "oinarrizko_esperientzia": 60,
+    "estatistikak": {
+      "hp": 41,
+      "erasoa": 64,
+      "defentsa": 45,
+      "eraso_berezia": 50,
+      "defentsa_berezia": 50,
+      "abiadura": 50
+    },
+    "mota_id": [
+      16
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 61,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 63,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      20,
+      21,
+      29,
+      33,
+      34,
+      35,
+      36,
+      38,
+      43,
+      48,
+      53,
+      54
+    ],
+    "espezie_id": 147,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/147.png"
+  },
+  {
+    "pokedex_id": 148,
+    "izena": "dragonair",
+    "altuera_m": 4.0,
+    "pisua_kg": 16.5,
+    "oinarrizko_esperientzia": 147,
+    "estatistikak": {
+      "hp": 61,
+      "erasoa": 84,
+      "defentsa": 65,
+      "eraso_berezia": 70,
+      "defentsa_berezia": 70,
+      "abiadura": 70
+    },
+    "mota_id": [
+      16
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 61,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 63,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      20,
+      21,
+      29,
+      32,
+      33,
+      34,
+      35,
+      36,
+      38,
+      43,
+      53,
+      55
+    ],
+    "espezie_id": 148,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/148.png"
+  },
+  {
+    "pokedex_id": 149,
+    "izena": "dragonite",
+    "altuera_m": 2.2,
+    "pisua_kg": 210.0,
+    "oinarrizko_esperientzia": 270,
+    "estatistikak": {
+      "hp": 91,
+      "erasoa": 134,
+      "defentsa": 95,
+      "eraso_berezia": 100,
+      "defentsa_berezia": 100,
+      "abiadura": 80
+    },
+    "mota_id": [
+      16,
+      3
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 39,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 136,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      5,
+      7,
+      8,
+      9,
+      13,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      25
+    ],
+    "espezie_id": 149,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/149.png"
+  },
+  {
+    "pokedex_id": 150,
+    "izena": "mewtwo",
+    "altuera_m": 2.0,
+    "pisua_kg": 122.0,
+    "oinarrizko_esperientzia": 306,
+    "estatistikak": {
+      "hp": 106,
+      "erasoa": 110,
+      "defentsa": 90,
+      "eraso_berezia": 154,
+      "defentsa_berezia": 90,
+      "abiadura": 130
+    },
+    "mota_id": [
+      14
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 46,
+        "ezkutukoa_da": false
+      },
+      {
+        "trebetasun_id": 127,
+        "ezkutukoa_da": true
+      }
+    ],
+    "mugimendu_id": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      25,
+      29,
+      34,
+      36,
+      38,
+      50
+    ],
+    "espezie_id": 150,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png"
+  },
+  {
+    "pokedex_id": 151,
+    "izena": "mew",
+    "altuera_m": 0.4,
+    "pisua_kg": 4.0,
+    "oinarrizko_esperientzia": 270,
+    "estatistikak": {
+      "hp": 100,
+      "erasoa": 100,
+      "defentsa": 100,
+      "eraso_berezia": 100,
+      "defentsa_berezia": 100,
+      "abiadura": 100
+    },
+    "mota_id": [
+      14
+    ],
+    "trebetasunak": [
+      {
+        "trebetasun_id": 28,
+        "ezkutukoa_da": false
+      }
+    ],
+    "mugimendu_id": [
+      1,
+      5,
+      6,
+      7,
+      8,
+      9,
+      13,
+      14,
+      15,
+      18,
+      19,
+      20
+    ],
+    "espezie_id": 151,
+    "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/151.png"
+  }
+]

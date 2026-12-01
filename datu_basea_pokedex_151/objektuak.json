@@ -1,0 +1,205 @@
+[
+  {
+    "objektu_id": 1,
+    "izena": "master-ball",
+    "kategoria": "standard-balls",
+    "kostua": 0,
+    "efektua": "La Poké Ball definitiva. Atrapa cualquier Pokémon salvaje y no falla nunca."
+  },
+  {
+    "objektu_id": 2,
+    "izena": "ultra-ball",
+    "kategoria": "standard-balls",
+    "kostua": 0,
+    "efektua": "Poké Ball de rendimiento superior. Tiene un índice de éxito mayor al de la Super Ball."
+  },
+  {
+    "objektu_id": 3,
+    "izena": "great-ball",
+    "kategoria": "standard-balls",
+    "kostua": 0,
+    "efektua": "Poké Ball de alto rendimiento. Tiene un índice de éxito superior al de la Poké Ball."
+  },
+  {
+    "objektu_id": 4,
+    "izena": "poke-ball",
+    "kategoria": "standard-balls",
+    "kostua": 0,
+    "efektua": "Dispositivo con diseño capsular que atrapa Pokémon salvajes. Se lanza como una bola contra el blanco."
+  },
+  {
+    "objektu_id": 5,
+    "izena": "safari-ball",
+    "kategoria": "standard-balls",
+    "kostua": 0,
+    "efektua": "Poké Ball con un diseño de camuflaje que se utiliza únicamente en el Gran Pantano."
+  },
+  {
+    "objektu_id": 6,
+    "izena": "net-ball",
+    "kategoria": "special-balls",
+    "kostua": 0,
+    "efektua": "Es algo distinta a las demás. Funciona especialmente bien con los Pokémon de tipo Agua y Bicho."
+  },
+  {
+    "objektu_id": 7,
+    "izena": "dive-ball",
+    "kategoria": "special-balls",
+    "kostua": 0,
+    "efektua": "Es algo distinta a las demás. Funciona especialmente bien con los Pokémon que viven bajo el agua."
+  },
+  {
+    "objektu_id": 8,
+    "izena": "nest-ball",
+    "kategoria": "special-balls",
+    "kostua": 0,
+    "efektua": "Es algo distinta a las demás. Funciona especialmente bien con los Pokémon salvajes de nivel bajo."
+  },
+  {
+    "objektu_id": 9,
+    "izena": "repeat-ball",
+    "kategoria": "special-balls",
+    "kostua": 0,
+    "efektua": "Es algo distinta a las demás. Funciona especialmente bien con las especies de Pokémon que ya has capturado."
+  },
+  {
+    "objektu_id": 10,
+    "izena": "timer-ball",
+    "kategoria": "special-balls",
+    "kostua": 0,
+    "efektua": "Una Poké Ball algo distinta que va mejorando su rendimiento con cada turno de combate."
+  },
+  {
+    "objektu_id": 11,
+    "izena": "luxury-ball",
+    "kategoria": "special-balls",
+    "kostua": 0,
+    "efektua": "Acogedora Poké Ball que hace más amistosos a los Pokémon salvajes capturados."
+  },
+  {
+    "objektu_id": 12,
+    "izena": "premier-ball",
+    "kategoria": "special-balls",
+    "kostua": 0,
+    "efektua": "Es una Poké Ball algo singular que se creó para conmemorar algún acontecimiento."
+  },
+  {
+    "objektu_id": 13,
+    "izena": "dusk-ball",
+    "kategoria": "special-balls",
+    "kostua": 0,
+    "efektua": "Es algo particular. Hace que sea más fácil capturar a los Pokémon salvajes por la noche o en lugares oscuros."
+  },
+  {
+    "objektu_id": 14,
+    "izena": "heal-ball",
+    "kategoria": "special-balls",
+    "kostua": 0,
+    "efektua": "Poké Ball curativa que restaura los PS y cura todos los problemas de estado de un Pokémon después de capturarlo."
+  },
+  {
+    "objektu_id": 15,
+    "izena": "quick-ball",
+    "kategoria": "special-balls",
+    "kostua": 0,
+    "efektua": "Una Poké Ball algo distinta que potencia el índice de captura si se usa al inicio de un encuentro con Pokémon salvajes."
+  },
+  {
+    "objektu_id": 16,
+    "izena": "cherish-ball",
+    "kategoria": "special-balls",
+    "kostua": 0,
+    "efektua": "Es una Poké Ball bastante singular que se creó para conmemorar alguna ocasión especial."
+  },
+  {
+    "objektu_id": 17,
+    "izena": "potion",
+    "kategoria": "healing",
+    "kostua": 0,
+    "efektua": "Medicina en espray que cura heridas y restaura 20 PS a un Pokémon."
+  },
+  {
+    "objektu_id": 18,
+    "izena": "antidote",
+    "kategoria": "status-cures",
+    "kostua": 0,
+    "efektua": "Medicina en espray que contrarresta los efectos del veneno en un Pokémon."
+  },
+  {
+    "objektu_id": 19,
+    "izena": "burn-heal",
+    "kategoria": "status-cures",
+    "kostua": 0,
+    "efektua": "Medicina en espray que cura las quemaduras a un Pokémon."
+  },
+  {
+    "objektu_id": 20,
+    "izena": "ice-heal",
+    "kategoria": "status-cures",
+    "kostua": 0,
+    "efektua": "Medicina en espray que descongela a un Pokémon."
+  },
+  {
+    "objektu_id": 81,
+    "izena": "moon-stone",
+    "kategoria": "evolution",
+    "kostua": 0,
+    "efektua": "Curiosa piedra que hace evolucionar a determinadas especies de Pokémon. Es negra como el azabache."
+  },
+  {
+    "objektu_id": 82,
+    "izena": "fire-stone",
+    "kategoria": "evolution",
+    "kostua": 0,
+    "efektua": "Curiosa piedra que hace evolucionar a determinadas especies de Pokémon. Es amarilla con una marca naranja."
+  },
+  {
+    "objektu_id": 83,
+    "izena": "thunder-stone",
+    "kategoria": "evolution",
+    "kostua": 0,
+    "efektua": "Curiosa piedra que hace evolucionar a determinadas especies de Pokémon. Tiene grabado un rayo."
+  },
+  {
+    "objektu_id": 84,
+    "izena": "water-stone",
+    "kategoria": "evolution",
+    "kostua": 0,
+    "efektua": "Curiosa piedra que hace evolucionar a determinadas especies de Pokémon. Es de color azul."
+  },
+  {
+    "objektu_id": 85,
+    "izena": "leaf-stone",
+    "kategoria": "evolution",
+    "kostua": 0,
+    "efektua": "Curiosa piedra que hace evolucionar a determinadas especies de Pokémon. Tiene grabada una hoja."
+  },
+  {
+    "objektu_id": 110,
+    "izena": "oval-stone",
+    "kategoria": "evolution",
+    "kostua": 0,
+    "efektua": "Una piedra peculiar que hace evolucionar a algunos Pokémon. Tiene forma de huevo."
+  },
+  {
+    "objektu_id": 885,
+    "izena": "ice-stone",
+    "kategoria": "evolution",
+    "kostua": 0,
+    "efektua": "Una piedra peculiar que hace evolucionar a algunos Pokémon. Presenta motivos que recuerdan a los cristales de hielo."
+  },
+  {
+    "objektu_id": 1633,
+    "izena": "galarica-cuff",
+    "kategoria": "collectibles",
+    "kostua": 0,
+    "efektua": "Un brazalete hecho de Ramas de Galanuez trenzadas. Los Slowpoke de Galar se ponen contentísimos si lo reciben como regalo."
+  },
+  {
+    "objektu_id": 2160,
+    "izena": "linking-cord",
+    "kategoria": "evolution",
+    "kostua": 0,
+    "efektua": "Cordón que emite una singular energía capaz de transmitir una extraña sensación de conexión. Ciertos Pokémon lo adoran."
+  }
+]

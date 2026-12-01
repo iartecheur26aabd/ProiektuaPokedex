@@ -1,0 +1,956 @@
+[
+  {
+    "mugimendu_id": 1,
+    "izena": "pound",
+    "mota_id": 1,
+    "kalte_mota": "physical",
+    "potentzia": 40,
+    "zehaztasuna": 100,
+    "pp": 35
+  },
+  {
+    "mugimendu_id": 2,
+    "izena": "karate-chop",
+    "mota_id": 2,
+    "kalte_mota": "physical",
+    "potentzia": 50,
+    "zehaztasuna": 100,
+    "pp": 25
+  },
+  {
+    "mugimendu_id": 3,
+    "izena": "double-slap",
+    "mota_id": 1,
+    "kalte_mota": "physical",
+    "potentzia": 15,
+    "zehaztasuna": 85,
+    "pp": 10
+  },
+  {
+    "mugimendu_id": 4,
+    "izena": "comet-punch",
+    "mota_id": 1,
+    "kalte_mota": "physical",
+    "potentzia": 18,
+    "zehaztasuna": 85,
+    "pp": 15
+  },
+  {
+    "mugimendu_id": 5,
+    "izena": "mega-punch",
+    "mota_id": 1,
+    "kalte_mota": "physical",
+    "potentzia": 80,
+    "zehaztasuna": 85,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 6,
+    "izena": "pay-day",
+    "mota_id": 1,
+    "kalte_mota": "physical",
+    "potentzia": 40,
+    "zehaztasuna": 100,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 7,
+    "izena": "fire-punch",
+    "mota_id": 10,
+    "kalte_mota": "physical",
+    "potentzia": 75,
+    "zehaztasuna": 100,
+    "pp": 15
+  },
+  {
+    "mugimendu_id": 8,
+    "izena": "ice-punch",
+    "mota_id": 15,
+    "kalte_mota": "physical",
+    "potentzia": 75,
+    "zehaztasuna": 100,
+    "pp": 15
+  },
+  {
+    "mugimendu_id": 9,
+    "izena": "thunder-punch",
+    "mota_id": 13,
+    "kalte_mota": "physical",
+    "potentzia": 75,
+    "zehaztasuna": 100,
+    "pp": 15
+  },
+  {
+    "mugimendu_id": 10,
+    "izena": "scratch",
+    "mota_id": 1,
+    "kalte_mota": "physical",
+    "potentzia": 40,
+    "zehaztasuna": 100,
+    "pp": 35
+  },
+  {
+    "mugimendu_id": 11,
+    "izena": "vice-grip",
+    "mota_id": 1,
+    "kalte_mota": "physical",
+    "potentzia": 55,
+    "zehaztasuna": 100,
+    "pp": 30
+  },
+  {
+    "mugimendu_id": 12,
+    "izena": "guillotine",
+    "mota_id": 1,
+    "kalte_mota": "physical",
+    "potentzia": null,
+    "zehaztasuna": 30,
+    "pp": 5
+  },
+  {
+    "mugimendu_id": 13,
+    "izena": "razor-wind",
+    "mota_id": 1,
+    "kalte_mota": "special",
+    "potentzia": 80,
+    "zehaztasuna": 100,
+    "pp": 10
+  },
+  {
+    "mugimendu_id": 14,
+    "izena": "swords-dance",
+    "mota_id": 1,
+    "kalte_mota": "status",
+    "potentzia": null,
+    "zehaztasuna": null,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 15,
+    "izena": "cut",
+    "mota_id": 1,
+    "kalte_mota": "physical",
+    "potentzia": 50,
+    "zehaztasuna": 95,
+    "pp": 30
+  },
+  {
+    "mugimendu_id": 16,
+    "izena": "gust",
+    "mota_id": 3,
+    "kalte_mota": "special",
+    "potentzia": 40,
+    "zehaztasuna": 100,
+    "pp": 35
+  },
+  {
+    "mugimendu_id": 17,
+    "izena": "wing-attack",
+    "mota_id": 3,
+    "kalte_mota": "physical",
+    "potentzia": 60,
+    "zehaztasuna": 100,
+    "pp": 35
+  },
+  {
+    "mugimendu_id": 18,
+    "izena": "whirlwind",
+    "mota_id": 1,
+    "kalte_mota": "status",
+    "potentzia": null,
+    "zehaztasuna": null,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 19,
+    "izena": "fly",
+    "mota_id": 3,
+    "kalte_mota": "physical",
+    "potentzia": 90,
+    "zehaztasuna": 95,
+    "pp": 15
+  },
+  {
+    "mugimendu_id": 20,
+    "izena": "bind",
+    "mota_id": 1,
+    "kalte_mota": "physical",
+    "potentzia": 15,
+    "zehaztasuna": 85,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 21,
+    "izena": "slam",
+    "mota_id": 1,
+    "kalte_mota": "physical",
+    "potentzia": 80,
+    "zehaztasuna": 75,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 22,
+    "izena": "vine-whip",
+    "mota_id": 12,
+    "kalte_mota": "physical",
+    "potentzia": 45,
+    "zehaztasuna": 100,
+    "pp": 25
+  },
+  {
+    "mugimendu_id": 23,
+    "izena": "stomp",
+    "mota_id": 1,
+    "kalte_mota": "physical",
+    "potentzia": 65,
+    "zehaztasuna": 100,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 24,
+    "izena": "double-kick",
+    "mota_id": 2,
+    "kalte_mota": "physical",
+    "potentzia": 30,
+    "zehaztasuna": 100,
+    "pp": 30
+  },
+  {
+    "mugimendu_id": 25,
+    "izena": "mega-kick",
+    "mota_id": 1,
+    "kalte_mota": "physical",
+    "potentzia": 120,
+    "zehaztasuna": 75,
+    "pp": 5
+  },
+  {
+    "mugimendu_id": 26,
+    "izena": "jump-kick",
+    "mota_id": 2,
+    "kalte_mota": "physical",
+    "potentzia": 100,
+    "zehaztasuna": 95,
+    "pp": 10
+  },
+  {
+    "mugimendu_id": 27,
+    "izena": "rolling-kick",
+    "mota_id": 2,
+    "kalte_mota": "physical",
+    "potentzia": 60,
+    "zehaztasuna": 85,
+    "pp": 15
+  },
+  {
+    "mugimendu_id": 28,
+    "izena": "sand-attack",
+    "mota_id": 5,
+    "kalte_mota": "status",
+    "potentzia": null,
+    "zehaztasuna": 100,
+    "pp": 15
+  },
+  {
+    "mugimendu_id": 29,
+    "izena": "headbutt",
+    "mota_id": 1,
+    "kalte_mota": "physical",
+    "potentzia": 70,
+    "zehaztasuna": 100,
+    "pp": 15
+  },
+  {
+    "mugimendu_id": 30,
+    "izena": "horn-attack",
+    "mota_id": 1,
+    "kalte_mota": "physical",
+    "potentzia": 65,
+    "zehaztasuna": 100,
+    "pp": 25
+  },
+  {
+    "mugimendu_id": 31,
+    "izena": "fury-attack",
+    "mota_id": 1,
+    "kalte_mota": "physical",
+    "potentzia": 15,
+    "zehaztasuna": 85,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 32,
+    "izena": "horn-drill",
+    "mota_id": 1,
+    "kalte_mota": "physical",
+    "potentzia": null,
+    "zehaztasuna": 30,
+    "pp": 5
+  },
+  {
+    "mugimendu_id": 33,
+    "izena": "tackle",
+    "mota_id": 1,
+    "kalte_mota": "physical",
+    "potentzia": 40,
+    "zehaztasuna": 100,
+    "pp": 35
+  },
+  {
+    "mugimendu_id": 34,
+    "izena": "body-slam",
+    "mota_id": 1,
+    "kalte_mota": "physical",
+    "potentzia": 85,
+    "zehaztasuna": 100,
+    "pp": 15
+  },
+  {
+    "mugimendu_id": 35,
+    "izena": "wrap",
+    "mota_id": 1,
+    "kalte_mota": "physical",
+    "potentzia": 15,
+    "zehaztasuna": 90,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 36,
+    "izena": "take-down",
+    "mota_id": 1,
+    "kalte_mota": "physical",
+    "potentzia": 90,
+    "zehaztasuna": 85,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 37,
+    "izena": "thrash",
+    "mota_id": 1,
+    "kalte_mota": "physical",
+    "potentzia": 120,
+    "zehaztasuna": 100,
+    "pp": 10
+  },
+  {
+    "mugimendu_id": 38,
+    "izena": "double-edge",
+    "mota_id": 1,
+    "kalte_mota": "physical",
+    "potentzia": 120,
+    "zehaztasuna": 100,
+    "pp": 15
+  },
+  {
+    "mugimendu_id": 39,
+    "izena": "tail-whip",
+    "mota_id": 1,
+    "kalte_mota": "status",
+    "potentzia": null,
+    "zehaztasuna": 100,
+    "pp": 30
+  },
+  {
+    "mugimendu_id": 40,
+    "izena": "poison-sting",
+    "mota_id": 4,
+    "kalte_mota": "physical",
+    "potentzia": 15,
+    "zehaztasuna": 100,
+    "pp": 35
+  },
+  {
+    "mugimendu_id": 41,
+    "izena": "twineedle",
+    "mota_id": 7,
+    "kalte_mota": "physical",
+    "potentzia": 25,
+    "zehaztasuna": 100,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 42,
+    "izena": "pin-missile",
+    "mota_id": 7,
+    "kalte_mota": "physical",
+    "potentzia": 25,
+    "zehaztasuna": 95,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 43,
+    "izena": "leer",
+    "mota_id": 1,
+    "kalte_mota": "status",
+    "potentzia": null,
+    "zehaztasuna": 100,
+    "pp": 30
+  },
+  {
+    "mugimendu_id": 44,
+    "izena": "bite",
+    "mota_id": 17,
+    "kalte_mota": "physical",
+    "potentzia": 60,
+    "zehaztasuna": 100,
+    "pp": 25
+  },
+  {
+    "mugimendu_id": 45,
+    "izena": "growl",
+    "mota_id": 1,
+    "kalte_mota": "status",
+    "potentzia": null,
+    "zehaztasuna": 100,
+    "pp": 40
+  },
+  {
+    "mugimendu_id": 46,
+    "izena": "roar",
+    "mota_id": 1,
+    "kalte_mota": "status",
+    "potentzia": null,
+    "zehaztasuna": null,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 47,
+    "izena": "sing",
+    "mota_id": 1,
+    "kalte_mota": "status",
+    "potentzia": null,
+    "zehaztasuna": 55,
+    "pp": 15
+  },
+  {
+    "mugimendu_id": 48,
+    "izena": "supersonic",
+    "mota_id": 1,
+    "kalte_mota": "status",
+    "potentzia": null,
+    "zehaztasuna": 55,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 49,
+    "izena": "sonic-boom",
+    "mota_id": 1,
+    "kalte_mota": "special",
+    "potentzia": null,
+    "zehaztasuna": 90,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 50,
+    "izena": "disable",
+    "mota_id": 1,
+    "kalte_mota": "status",
+    "potentzia": null,
+    "zehaztasuna": 100,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 51,
+    "izena": "acid",
+    "mota_id": 4,
+    "kalte_mota": "special",
+    "potentzia": 40,
+    "zehaztasuna": 100,
+    "pp": 30
+  },
+  {
+    "mugimendu_id": 52,
+    "izena": "ember",
+    "mota_id": 10,
+    "kalte_mota": "special",
+    "potentzia": 40,
+    "zehaztasuna": 100,
+    "pp": 25
+  },
+  {
+    "mugimendu_id": 53,
+    "izena": "flamethrower",
+    "mota_id": 10,
+    "kalte_mota": "special",
+    "potentzia": 90,
+    "zehaztasuna": 100,
+    "pp": 15
+  },
+  {
+    "mugimendu_id": 54,
+    "izena": "mist",
+    "mota_id": 15,
+    "kalte_mota": "status",
+    "potentzia": null,
+    "zehaztasuna": null,
+    "pp": 30
+  },
+  {
+    "mugimendu_id": 55,
+    "izena": "water-gun",
+    "mota_id": 11,
+    "kalte_mota": "special",
+    "potentzia": 40,
+    "zehaztasuna": 100,
+    "pp": 25
+  },
+  {
+    "mugimendu_id": 56,
+    "izena": "hydro-pump",
+    "mota_id": 11,
+    "kalte_mota": "special",
+    "potentzia": 110,
+    "zehaztasuna": 80,
+    "pp": 5
+  },
+  {
+    "mugimendu_id": 57,
+    "izena": "surf",
+    "mota_id": 11,
+    "kalte_mota": "special",
+    "potentzia": 90,
+    "zehaztasuna": 100,
+    "pp": 15
+  },
+  {
+    "mugimendu_id": 58,
+    "izena": "ice-beam",
+    "mota_id": 15,
+    "kalte_mota": "special",
+    "potentzia": 90,
+    "zehaztasuna": 100,
+    "pp": 10
+  },
+  {
+    "mugimendu_id": 59,
+    "izena": "blizzard",
+    "mota_id": 15,
+    "kalte_mota": "special",
+    "potentzia": 110,
+    "zehaztasuna": 70,
+    "pp": 5
+  },
+  {
+    "mugimendu_id": 60,
+    "izena": "psybeam",
+    "mota_id": 14,
+    "kalte_mota": "special",
+    "potentzia": 65,
+    "zehaztasuna": 100,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 61,
+    "izena": "bubble-beam",
+    "mota_id": 11,
+    "kalte_mota": "special",
+    "potentzia": 65,
+    "zehaztasuna": 100,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 63,
+    "izena": "hyper-beam",
+    "mota_id": 1,
+    "kalte_mota": "special",
+    "potentzia": 150,
+    "zehaztasuna": 90,
+    "pp": 5
+  },
+  {
+    "mugimendu_id": 64,
+    "izena": "peck",
+    "mota_id": 3,
+    "kalte_mota": "physical",
+    "potentzia": 35,
+    "zehaztasuna": 100,
+    "pp": 35
+  },
+  {
+    "mugimendu_id": 65,
+    "izena": "drill-peck",
+    "mota_id": 3,
+    "kalte_mota": "physical",
+    "potentzia": 80,
+    "zehaztasuna": 100,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 66,
+    "izena": "submission",
+    "mota_id": 2,
+    "kalte_mota": "physical",
+    "potentzia": 80,
+    "zehaztasuna": 80,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 67,
+    "izena": "low-kick",
+    "mota_id": 2,
+    "kalte_mota": "physical",
+    "potentzia": null,
+    "zehaztasuna": 100,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 68,
+    "izena": "counter",
+    "mota_id": 2,
+    "kalte_mota": "physical",
+    "potentzia": null,
+    "zehaztasuna": 100,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 69,
+    "izena": "seismic-toss",
+    "mota_id": 2,
+    "kalte_mota": "physical",
+    "potentzia": null,
+    "zehaztasuna": 100,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 70,
+    "izena": "strength",
+    "mota_id": 1,
+    "kalte_mota": "physical",
+    "potentzia": 80,
+    "zehaztasuna": 100,
+    "pp": 15
+  },
+  {
+    "mugimendu_id": 71,
+    "izena": "absorb",
+    "mota_id": 12,
+    "kalte_mota": "special",
+    "potentzia": 20,
+    "zehaztasuna": 100,
+    "pp": 25
+  },
+  {
+    "mugimendu_id": 72,
+    "izena": "mega-drain",
+    "mota_id": 12,
+    "kalte_mota": "special",
+    "potentzia": 40,
+    "zehaztasuna": 100,
+    "pp": 15
+  },
+  {
+    "mugimendu_id": 73,
+    "izena": "leech-seed",
+    "mota_id": 12,
+    "kalte_mota": "status",
+    "potentzia": null,
+    "zehaztasuna": 90,
+    "pp": 10
+  },
+  {
+    "mugimendu_id": 74,
+    "izena": "growth",
+    "mota_id": 1,
+    "kalte_mota": "status",
+    "potentzia": null,
+    "zehaztasuna": null,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 75,
+    "izena": "razor-leaf",
+    "mota_id": 12,
+    "kalte_mota": "physical",
+    "potentzia": 55,
+    "zehaztasuna": 95,
+    "pp": 25
+  },
+  {
+    "mugimendu_id": 76,
+    "izena": "solar-beam",
+    "mota_id": 12,
+    "kalte_mota": "special",
+    "potentzia": 120,
+    "zehaztasuna": 100,
+    "pp": 10
+  },
+  {
+    "mugimendu_id": 77,
+    "izena": "poison-powder",
+    "mota_id": 4,
+    "kalte_mota": "status",
+    "potentzia": null,
+    "zehaztasuna": 75,
+    "pp": 35
+  },
+  {
+    "mugimendu_id": 78,
+    "izena": "stun-spore",
+    "mota_id": 12,
+    "kalte_mota": "status",
+    "potentzia": null,
+    "zehaztasuna": 75,
+    "pp": 30
+  },
+  {
+    "mugimendu_id": 79,
+    "izena": "sleep-powder",
+    "mota_id": 12,
+    "kalte_mota": "status",
+    "potentzia": null,
+    "zehaztasuna": 75,
+    "pp": 15
+  },
+  {
+    "mugimendu_id": 81,
+    "izena": "string-shot",
+    "mota_id": 7,
+    "kalte_mota": "status",
+    "potentzia": null,
+    "zehaztasuna": 95,
+    "pp": 40
+  },
+  {
+    "mugimendu_id": 83,
+    "izena": "fire-spin",
+    "mota_id": 10,
+    "kalte_mota": "special",
+    "potentzia": 35,
+    "zehaztasuna": 85,
+    "pp": 15
+  },
+  {
+    "mugimendu_id": 84,
+    "izena": "thunder-shock",
+    "mota_id": 13,
+    "kalte_mota": "special",
+    "potentzia": 40,
+    "zehaztasuna": 100,
+    "pp": 30
+  },
+  {
+    "mugimendu_id": 85,
+    "izena": "thunderbolt",
+    "mota_id": 13,
+    "kalte_mota": "special",
+    "potentzia": 90,
+    "zehaztasuna": 100,
+    "pp": 15
+  },
+  {
+    "mugimendu_id": 86,
+    "izena": "thunder-wave",
+    "mota_id": 13,
+    "kalte_mota": "status",
+    "potentzia": null,
+    "zehaztasuna": 90,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 87,
+    "izena": "thunder",
+    "mota_id": 13,
+    "kalte_mota": "special",
+    "potentzia": 110,
+    "zehaztasuna": 70,
+    "pp": 10
+  },
+  {
+    "mugimendu_id": 88,
+    "izena": "rock-throw",
+    "mota_id": 6,
+    "kalte_mota": "physical",
+    "potentzia": 50,
+    "zehaztasuna": 90,
+    "pp": 15
+  },
+  {
+    "mugimendu_id": 89,
+    "izena": "earthquake",
+    "mota_id": 5,
+    "kalte_mota": "physical",
+    "potentzia": 100,
+    "zehaztasuna": 100,
+    "pp": 10
+  },
+  {
+    "mugimendu_id": 90,
+    "izena": "fissure",
+    "mota_id": 5,
+    "kalte_mota": "physical",
+    "potentzia": null,
+    "zehaztasuna": 30,
+    "pp": 5
+  },
+  {
+    "mugimendu_id": 91,
+    "izena": "dig",
+    "mota_id": 5,
+    "kalte_mota": "physical",
+    "potentzia": 80,
+    "zehaztasuna": 100,
+    "pp": 10
+  },
+  {
+    "mugimendu_id": 92,
+    "izena": "toxic",
+    "mota_id": 4,
+    "kalte_mota": "status",
+    "potentzia": null,
+    "zehaztasuna": 90,
+    "pp": 10
+  },
+  {
+    "mugimendu_id": 93,
+    "izena": "confusion",
+    "mota_id": 14,
+    "kalte_mota": "special",
+    "potentzia": 50,
+    "zehaztasuna": 100,
+    "pp": 25
+  },
+  {
+    "mugimendu_id": 94,
+    "izena": "psychic",
+    "mota_id": 14,
+    "kalte_mota": "special",
+    "potentzia": 90,
+    "zehaztasuna": 100,
+    "pp": 10
+  },
+  {
+    "mugimendu_id": 95,
+    "izena": "hypnosis",
+    "mota_id": 14,
+    "kalte_mota": "status",
+    "potentzia": null,
+    "zehaztasuna": 60,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 97,
+    "izena": "agility",
+    "mota_id": 14,
+    "kalte_mota": "status",
+    "potentzia": null,
+    "zehaztasuna": null,
+    "pp": 30
+  },
+  {
+    "mugimendu_id": 99,
+    "izena": "rage",
+    "mota_id": 1,
+    "kalte_mota": "physical",
+    "potentzia": 20,
+    "zehaztasuna": 100,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 102,
+    "izena": "mimic",
+    "mota_id": 1,
+    "kalte_mota": "status",
+    "potentzia": null,
+    "zehaztasuna": null,
+    "pp": 10
+  },
+  {
+    "mugimendu_id": 103,
+    "izena": "screech",
+    "mota_id": 1,
+    "kalte_mota": "status",
+    "potentzia": null,
+    "zehaztasuna": 85,
+    "pp": 40
+  },
+  {
+    "mugimendu_id": 106,
+    "izena": "harden",
+    "mota_id": 1,
+    "kalte_mota": "status",
+    "potentzia": null,
+    "zehaztasuna": null,
+    "pp": 30
+  },
+  {
+    "mugimendu_id": 144,
+    "izena": "transform",
+    "mota_id": 1,
+    "kalte_mota": "status",
+    "potentzia": null,
+    "zehaztasuna": null,
+    "pp": 10
+  },
+  {
+    "mugimendu_id": 150,
+    "izena": "splash",
+    "mota_id": 1,
+    "kalte_mota": "status",
+    "potentzia": null,
+    "zehaztasuna": null,
+    "pp": 40
+  },
+  {
+    "mugimendu_id": 173,
+    "izena": "snore",
+    "mota_id": 1,
+    "kalte_mota": "special",
+    "potentzia": 50,
+    "zehaztasuna": 100,
+    "pp": 15
+  },
+  {
+    "mugimendu_id": 175,
+    "izena": "flail",
+    "mota_id": 1,
+    "kalte_mota": "physical",
+    "potentzia": null,
+    "zehaztasuna": 100,
+    "pp": 15
+  },
+  {
+    "mugimendu_id": 263,
+    "izena": "facade",
+    "mota_id": 1,
+    "kalte_mota": "physical",
+    "potentzia": 70,
+    "zehaztasuna": 100,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 334,
+    "izena": "iron-defense",
+    "mota_id": 9,
+    "kalte_mota": "status",
+    "potentzia": null,
+    "zehaztasuna": null,
+    "pp": 15
+  },
+  {
+    "mugimendu_id": 340,
+    "izena": "bounce",
+    "mota_id": 3,
+    "kalte_mota": "physical",
+    "potentzia": 85,
+    "zehaztasuna": 85,
+    "pp": 5
+  },
+  {
+    "mugimendu_id": 450,
+    "izena": "bug-bite",
+    "mota_id": 7,
+    "kalte_mota": "physical",
+    "potentzia": 60,
+    "zehaztasuna": 100,
+    "pp": 20
+  },
+  {
+    "mugimendu_id": 527,
+    "izena": "electroweb",
+    "mota_id": 13,
+    "kalte_mota": "special",
+    "potentzia": 55,
+    "zehaztasuna": 95,
+    "pp": 15
+  }
+]

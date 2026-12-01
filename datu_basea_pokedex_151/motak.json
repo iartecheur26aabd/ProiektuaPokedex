@@ -1,0 +1,327 @@
+[
+  {
+    "mota_id": 1,
+    "izena": "normal",
+    "kalte_erlazioak": {
+      "kalte_bikoitza_id": [],
+      "kalte_erdia_id": [
+        6,
+        9
+      ],
+      "kalterik_ez_id": [
+        8
+      ]
+    }
+  },
+  {
+    "mota_id": 2,
+    "izena": "fighting",
+    "kalte_erlazioak": {
+      "kalte_bikoitza_id": [
+        1,
+        6,
+        9,
+        15,
+        17
+      ],
+      "kalte_erdia_id": [
+        3,
+        4,
+        7,
+        14,
+        18
+      ],
+      "kalterik_ez_id": [
+        8
+      ]
+    }
+  },
+  {
+    "mota_id": 3,
+    "izena": "flying",
+    "kalte_erlazioak": {
+      "kalte_bikoitza_id": [
+        2,
+        7,
+        12
+      ],
+      "kalte_erdia_id": [
+        6,
+        9,
+        13
+      ],
+      "kalterik_ez_id": []
+    }
+  },
+  {
+    "mota_id": 4,
+    "izena": "poison",
+    "kalte_erlazioak": {
+      "kalte_bikoitza_id": [
+        12,
+        18
+      ],
+      "kalte_erdia_id": [
+        4,
+        5,
+        6,
+        8
+      ],
+      "kalterik_ez_id": [
+        9
+      ]
+    }
+  },
+  {
+    "mota_id": 5,
+    "izena": "ground",
+    "kalte_erlazioak": {
+      "kalte_bikoitza_id": [
+        4,
+        6,
+        9,
+        10,
+        13
+      ],
+      "kalte_erdia_id": [
+        7,
+        12
+      ],
+      "kalterik_ez_id": [
+        3
+      ]
+    }
+  },
+  {
+    "mota_id": 6,
+    "izena": "rock",
+    "kalte_erlazioak": {
+      "kalte_bikoitza_id": [
+        3,
+        7,
+        10,
+        15
+      ],
+      "kalte_erdia_id": [
+        2,
+        5,
+        9
+      ],
+      "kalterik_ez_id": []
+    }
+  },
+  {
+    "mota_id": 7,
+    "izena": "bug",
+    "kalte_erlazioak": {
+      "kalte_bikoitza_id": [
+        12,
+        14,
+        17
+      ],
+      "kalte_erdia_id": [
+        2,
+        3,
+        4,
+        8,
+        9,
+        10,
+        18
+      ],
+      "kalterik_ez_id": []
+    }
+  },
+  {
+    "mota_id": 8,
+    "izena": "ghost",
+    "kalte_erlazioak": {
+      "kalte_bikoitza_id": [
+        8,
+        14
+      ],
+      "kalte_erdia_id": [
+        17
+      ],
+      "kalterik_ez_id": [
+        1
+      ]
+    }
+  },
+  {
+    "mota_id": 9,
+    "izena": "steel",
+    "kalte_erlazioak": {
+      "kalte_bikoitza_id": [
+        6,
+        15,
+        18
+      ],
+      "kalte_erdia_id": [
+        9,
+        10,
+        11,
+        13
+      ],
+      "kalterik_ez_id": []
+    }
+  },
+  {
+    "mota_id": 10,
+    "izena": "fire",
+    "kalte_erlazioak": {
+      "kalte_bikoitza_id": [
+        7,
+        9,
+        12,
+        15
+      ],
+      "kalte_erdia_id": [
+        6,
+        10,
+        11,
+        16
+      ],
+      "kalterik_ez_id": []
+    }
+  },
+  {
+    "mota_id": 11,
+    "izena": "water",
+    "kalte_erlazioak": {
+      "kalte_bikoitza_id": [
+        5,
+        6,
+        10
+      ],
+      "kalte_erdia_id": [
+        11,
+        12,
+        16
+      ],
+      "kalterik_ez_id": []
+    }
+  },
+  {
+    "mota_id": 12,
+    "izena": "grass",
+    "kalte_erlazioak": {
+      "kalte_bikoitza_id": [
+        5,
+        6,
+        11
+      ],
+      "kalte_erdia_id": [
+        3,
+        4,
+        7,
+        9,
+        10,
+        12,
+        16
+      ],
+      "kalterik_ez_id": []
+    }
+  },
+  {
+    "mota_id": 13,
+    "izena": "electric",
+    "kalte_erlazioak": {
+      "kalte_bikoitza_id": [
+        3,
+        11
+      ],
+      "kalte_erdia_id": [
+        12,
+        13,
+        16
+      ],
+      "kalterik_ez_id": [
+        5
+      ]
+    }
+  },
+  {
+    "mota_id": 14,
+    "izena": "psychic",
+    "kalte_erlazioak": {
+      "kalte_bikoitza_id": [
+        2,
+        4
+      ],
+      "kalte_erdia_id": [
+        9,
+        14
+      ],
+      "kalterik_ez_id": [
+        17
+      ]
+    }
+  },
+  {
+    "mota_id": 15,
+    "izena": "ice",
+    "kalte_erlazioak": {
+      "kalte_bikoitza_id": [
+        3,
+        5,
+        12,
+        16
+      ],
+      "kalte_erdia_id": [
+        9,
+        10,
+        11,
+        15
+      ],
+      "kalterik_ez_id": []
+    }
+  },
+  {
+    "mota_id": 16,
+    "izena": "dragon",
+    "kalte_erlazioak": {
+      "kalte_bikoitza_id": [
+        16
+      ],
+      "kalte_erdia_id": [
+        9
+      ],
+      "kalterik_ez_id": [
+        18
+      ]
+    }
+  },
+  {
+    "mota_id": 17,
+    "izena": "dark",
+    "kalte_erlazioak": {
+      "kalte_bikoitza_id": [
+        8,
+        14
+      ],
+      "kalte_erdia_id": [
+        2,
+        17,
+        18
+      ],
+      "kalterik_ez_id": []
+    }
+  },
+  {
+    "mota_id": 18,
+    "izena": "fairy",
+    "kalte_erlazioak": {
+      "kalte_bikoitza_id": [
+        2,
+        16,
+        17
+      ],
+      "kalte_erdia_id": [
+        4,
+        9,
+        10
+      ],
+      "kalterik_ez_id": []
+    }
+  }
+]

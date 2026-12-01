@@ -1,0 +1,686 @@
+[
+  {
+    "trebetasun_id": 1,
+    "izena": "stench",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Es posible que el rival retroceda por el mal olor."
+  },
+  {
+    "trebetasun_id": 4,
+    "izena": "battle-armor",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Bloquea golpes críticos."
+  },
+  {
+    "trebetasun_id": 5,
+    "izena": "sturdy",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Evita que el rival pueda debilitarle de un solo golpe."
+  },
+  {
+    "trebetasun_id": 6,
+    "izena": "damp",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Evita que un Pokémon pueda autodestruirse."
+  },
+  {
+    "trebetasun_id": 7,
+    "izena": "limber",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Evita ser paralizado."
+  },
+  {
+    "trebetasun_id": 8,
+    "izena": "sand-veil",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Aumenta la Evasión en las tormentas de arena."
+  },
+  {
+    "trebetasun_id": 9,
+    "izena": "static",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Puede paralizar al mínimo contacto."
+  },
+  {
+    "trebetasun_id": 10,
+    "izena": "volt-absorb",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Recupera PS al recibir ataques de tipo Eléctrico."
+  },
+  {
+    "trebetasun_id": 11,
+    "izena": "water-absorb",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Recupera PS al recibir ataques de tipo Agua."
+  },
+  {
+    "trebetasun_id": 12,
+    "izena": "oblivious",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Evita que el Pokémon sea atraído o provocado."
+  },
+  {
+    "trebetasun_id": 13,
+    "izena": "cloud-nine",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Anula los efectos del tiempo atmosférico."
+  },
+  {
+    "trebetasun_id": 14,
+    "izena": "compound-eyes",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Aumenta la Precisión del Pokémon."
+  },
+  {
+    "trebetasun_id": 15,
+    "izena": "insomnia",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Evita el quedarse dormido."
+  },
+  {
+    "trebetasun_id": 17,
+    "izena": "immunity",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Evita el envenenamiento."
+  },
+  {
+    "trebetasun_id": 18,
+    "izena": "flash-fire",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Potencia movimientos de tipo Fuego si ha sufrido antes alguno."
+  },
+  {
+    "trebetasun_id": 19,
+    "izena": "shield-dust",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Anula el efecto secundario del ataque sufrido."
+  },
+  {
+    "trebetasun_id": 20,
+    "izena": "own-tempo",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Evita ser confundido."
+  },
+  {
+    "trebetasun_id": 22,
+    "izena": "intimidate",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Baja el Ataque del rival."
+  },
+  {
+    "trebetasun_id": 26,
+    "izena": "levitate",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Proporciona inmunidad frente a los ataques de tipo Tierra."
+  },
+  {
+    "trebetasun_id": 27,
+    "izena": "effect-spore",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Puede dormir, envenenar o paralizar al contacto."
+  },
+  {
+    "trebetasun_id": 28,
+    "izena": "synchronize",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Contagia envenenamiento, parálisis o quemaduras."
+  },
+  {
+    "trebetasun_id": 29,
+    "izena": "clear-body",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Evita que bajen las características."
+  },
+  {
+    "trebetasun_id": 30,
+    "izena": "natural-cure",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Cura problemas de estado al cambiar de Pokémon."
+  },
+  {
+    "trebetasun_id": 31,
+    "izena": "lightning-rod",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Atrae y neutraliza movimientos de tipo Eléctrico y sube el At. Esp."
+  },
+  {
+    "trebetasun_id": 32,
+    "izena": "serene-grace",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Aumenta la probabilidad de que haya efectos secundarios."
+  },
+  {
+    "trebetasun_id": 33,
+    "izena": "swift-swim",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Sube la Velocidad cuando hay lluvia."
+  },
+  {
+    "trebetasun_id": 34,
+    "izena": "chlorophyll",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Sube la Velocidad cuando hay sol."
+  },
+  {
+    "trebetasun_id": 35,
+    "izena": "illuminate",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Aumenta la probabilidad de encontrar Pokémon."
+  },
+  {
+    "trebetasun_id": 36,
+    "izena": "trace",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Copia la habilidad del rival."
+  },
+  {
+    "trebetasun_id": 38,
+    "izena": "poison-point",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Puede envenenar al mínimo contacto."
+  },
+  {
+    "trebetasun_id": 39,
+    "izena": "inner-focus",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Evita el retroceso."
+  },
+  {
+    "trebetasun_id": 41,
+    "izena": "water-veil",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Evita las quemaduras."
+  },
+  {
+    "trebetasun_id": 42,
+    "izena": "magnet-pull",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Impide huir a los Pokémon de tipo Acero."
+  },
+  {
+    "trebetasun_id": 43,
+    "izena": "soundproof",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Evita ataques de sonido."
+  },
+  {
+    "trebetasun_id": 44,
+    "izena": "rain-dish",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Recupera PS de forma gradual cuando llueve."
+  },
+  {
+    "trebetasun_id": 46,
+    "izena": "pressure",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Hace que los PP del rival se acaben antes."
+  },
+  {
+    "trebetasun_id": 47,
+    "izena": "thick-fat",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Atenúa los ataques de tipo Fuego y Hielo."
+  },
+  {
+    "trebetasun_id": 48,
+    "izena": "early-bird",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "El Pokémon se despierta rápidamente."
+  },
+  {
+    "trebetasun_id": 49,
+    "izena": "flame-body",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Puede quemar al mínimo contacto."
+  },
+  {
+    "trebetasun_id": 50,
+    "izena": "run-away",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Permite escapar de todos los Pokémon salvajes."
+  },
+  {
+    "trebetasun_id": 51,
+    "izena": "keen-eye",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Evita que disminuya la Precisión."
+  },
+  {
+    "trebetasun_id": 52,
+    "izena": "hyper-cutter",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Evita que disminuya el Ataque."
+  },
+  {
+    "trebetasun_id": 53,
+    "izena": "pickup",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "El Pokémon puede encontrar objetos."
+  },
+  {
+    "trebetasun_id": 55,
+    "izena": "hustle",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Aumenta el Ataque, pero reduce la Precisión."
+  },
+  {
+    "trebetasun_id": 56,
+    "izena": "cute-charm",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Tocar al Pokémon puede causar enamoramiento."
+  },
+  {
+    "trebetasun_id": 60,
+    "izena": "sticky-hold",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Protege al Pokémon del robo de objetos."
+  },
+  {
+    "trebetasun_id": 61,
+    "izena": "shed-skin",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Cura los problemas de estado mudando la piel."
+  },
+  {
+    "trebetasun_id": 62,
+    "izena": "guts",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Sube el Ataque si sufre un problema de estado."
+  },
+  {
+    "trebetasun_id": 63,
+    "izena": "marvel-scale",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Sube la Defensa si sufre un problema de estado."
+  },
+  {
+    "trebetasun_id": 64,
+    "izena": "liquid-ooze",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Hiere a los Pokémon que drenan PS."
+  },
+  {
+    "trebetasun_id": 65,
+    "izena": "overgrow",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Potencia los ataques de tipo Planta en un apuro."
+  },
+  {
+    "trebetasun_id": 66,
+    "izena": "blaze",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Potencia los ataques de tipo Fuego en un apuro."
+  },
+  {
+    "trebetasun_id": 67,
+    "izena": "torrent",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Potencia los ataques de tipo Agua en un apuro."
+  },
+  {
+    "trebetasun_id": 68,
+    "izena": "swarm",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Potencia los ataques de tipo Bicho en un apuro."
+  },
+  {
+    "trebetasun_id": 69,
+    "izena": "rock-head",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Impide que el Pokémon se dañe con sus movimientos."
+  },
+  {
+    "trebetasun_id": 70,
+    "izena": "drought",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "El sol sale si el Pokémon entra en combate."
+  },
+  {
+    "trebetasun_id": 71,
+    "izena": "arena-trap",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Evita que el rival huya."
+  },
+  {
+    "trebetasun_id": 72,
+    "izena": "vital-spirit",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Evita el quedarse dormido."
+  },
+  {
+    "trebetasun_id": 75,
+    "izena": "shell-armor",
+    "jatorrizko_belaunaldia": "generation-iii",
+    "efektua": "Bloquea los golpes críticos."
+  },
+  {
+    "trebetasun_id": 77,
+    "izena": "tangled-feet",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Sube la Evasión si el Pokémon está confuso."
+  },
+  {
+    "trebetasun_id": 79,
+    "izena": "rivalry",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Si el objetivo es del mismo sexo, inflige más daño."
+  },
+  {
+    "trebetasun_id": 80,
+    "izena": "steadfast",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Cada vez que retrocede sube su Velocidad."
+  },
+  {
+    "trebetasun_id": 81,
+    "izena": "snow-cloak",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Sube la Evasión durante una tormenta de granizo."
+  },
+  {
+    "trebetasun_id": 82,
+    "izena": "gluttony",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Fomenta el uso rápido de la baya que porte."
+  },
+  {
+    "trebetasun_id": 83,
+    "izena": "anger-point",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Sube el Ataque al máximo tras un golpe crítico."
+  },
+  {
+    "trebetasun_id": 84,
+    "izena": "unburden",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Sube la Velocidad si usa o pierde el objeto que lleve."
+  },
+  {
+    "trebetasun_id": 87,
+    "izena": "dry-skin",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Pierde PS si hace calor. Los recupera con agua."
+  },
+  {
+    "trebetasun_id": 88,
+    "izena": "download",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Adapta su fuerza para cada rival."
+  },
+  {
+    "trebetasun_id": 89,
+    "izena": "iron-fist",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Aumenta la fuerza de los puñetazos."
+  },
+  {
+    "trebetasun_id": 91,
+    "izena": "adaptability",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Potencia los movimientos del mismo tipo del Pokémon."
+  },
+  {
+    "trebetasun_id": 92,
+    "izena": "skill-link",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Aumenta la frecuencia de los movimientos múltiples."
+  },
+  {
+    "trebetasun_id": 93,
+    "izena": "hydration",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Cura los problemas de estado si está lloviendo."
+  },
+  {
+    "trebetasun_id": 94,
+    "izena": "solar-power",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Si hace sol, baja los PS, pero potencia el At. Esp."
+  },
+  {
+    "trebetasun_id": 95,
+    "izena": "quick-feet",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Potencia la Velocidad si hay problemas de estado."
+  },
+  {
+    "trebetasun_id": 97,
+    "izena": "sniper",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Potencia los movimientos si se vuelven críticos."
+  },
+  {
+    "trebetasun_id": 98,
+    "izena": "magic-guard",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Solo dañan al Pokémon los ataques directos."
+  },
+  {
+    "trebetasun_id": 99,
+    "izena": "no-guard",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "El movimiento del Pokémon y el del rival acertarán."
+  },
+  {
+    "trebetasun_id": 101,
+    "izena": "technician",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Potencia los movimientos más débiles del Pokémon."
+  },
+  {
+    "trebetasun_id": 102,
+    "izena": "leaf-guard",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Evita los problemas de estado si hace sol."
+  },
+  {
+    "trebetasun_id": 104,
+    "izena": "mold-breaker",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Usa movimientos sin que importen las habilidades del objetivo."
+  },
+  {
+    "trebetasun_id": 106,
+    "izena": "aftermath",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Daña al agresor que le ha dado el golpe de gracia."
+  },
+  {
+    "trebetasun_id": 107,
+    "izena": "anticipation",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Prevé los movimientos peligrosos del rival."
+  },
+  {
+    "trebetasun_id": 108,
+    "izena": "forewarn",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Determina el movimiento más potente del rival."
+  },
+  {
+    "trebetasun_id": 109,
+    "izena": "unaware",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "No tiene en cuenta las mejoras en las características del rival."
+  },
+  {
+    "trebetasun_id": 110,
+    "izena": "tinted-lens",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Potencia los movimientos que no son muy eficaces."
+  },
+  {
+    "trebetasun_id": 111,
+    "izena": "filter",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Mitiga los movimientos supereficaces."
+  },
+  {
+    "trebetasun_id": 113,
+    "izena": "scrappy",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Movimientos tipo Normal y Lucha golpean a Pokémon Fantasma."
+  },
+  {
+    "trebetasun_id": 115,
+    "izena": "ice-body",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Recupera algunos PS cuando hay tormentas de granizo."
+  },
+  {
+    "trebetasun_id": 119,
+    "izena": "frisk",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "El Pokémon puede ver el objeto que lleva el rival."
+  },
+  {
+    "trebetasun_id": 120,
+    "izena": "reckless",
+    "jatorrizko_belaunaldia": "generation-iv",
+    "efektua": "Potencia los movimientos que dañan al usuario."
+  },
+  {
+    "trebetasun_id": 125,
+    "izena": "sheer-force",
+    "jatorrizko_belaunaldia": "generation-v",
+    "efektua": "Sube la potencia y anula los efectos secundarios."
+  },
+  {
+    "trebetasun_id": 127,
+    "izena": "unnerve",
+    "jatorrizko_belaunaldia": "generation-v",
+    "efektua": "Pone nervioso al rival y le impide usar bayas."
+  },
+  {
+    "trebetasun_id": 128,
+    "izena": "defiant",
+    "jatorrizko_belaunaldia": "generation-v",
+    "efektua": "Sube el Ataque cuando el rival le baja las características."
+  },
+  {
+    "trebetasun_id": 130,
+    "izena": "cursed-body",
+    "jatorrizko_belaunaldia": "generation-v",
+    "efektua": "Puede anular el movimiento usado en su contra."
+  },
+  {
+    "trebetasun_id": 131,
+    "izena": "healer",
+    "jatorrizko_belaunaldia": "generation-v",
+    "efektua": "A veces cura los cambios de estado de un aliado."
+  },
+  {
+    "trebetasun_id": 132,
+    "izena": "friend-guard",
+    "jatorrizko_belaunaldia": "generation-v",
+    "efektua": "Reduce el daño que sufren los aliados."
+  },
+  {
+    "trebetasun_id": 133,
+    "izena": "weak-armor",
+    "jatorrizko_belaunaldia": "generation-v",
+    "efektua": "Un ataque físico baja la Defensa y sube la Velocidad."
+  },
+  {
+    "trebetasun_id": 136,
+    "izena": "multiscale",
+    "jatorrizko_belaunaldia": "generation-v",
+    "efektua": "Reduce el daño sufrido si los PS están al máximo."
+  },
+  {
+    "trebetasun_id": 139,
+    "izena": "harvest",
+    "jatorrizko_belaunaldia": "generation-v",
+    "efektua": "Permite reutilizar varias veces una misma baya."
+  },
+  {
+    "trebetasun_id": 142,
+    "izena": "overcoat",
+    "jatorrizko_belaunaldia": "generation-v",
+    "efektua": "Protege del polvo, la arena y el granizo."
+  },
+  {
+    "trebetasun_id": 143,
+    "izena": "poison-touch",
+    "jatorrizko_belaunaldia": "generation-v",
+    "efektua": "Puede envenenar al objetivo con solo tocarlo."
+  },
+  {
+    "trebetasun_id": 144,
+    "izena": "regenerator",
+    "jatorrizko_belaunaldia": "generation-v",
+    "efektua": "Recupera unos pocos PS al cambiar de Pokémon."
+  },
+  {
+    "trebetasun_id": 145,
+    "izena": "big-pecks",
+    "jatorrizko_belaunaldia": "generation-v",
+    "efektua": "Protege de los ataques que bajan la Defensa."
+  },
+  {
+    "trebetasun_id": 146,
+    "izena": "sand-rush",
+    "jatorrizko_belaunaldia": "generation-v",
+    "efektua": "Aumenta la Velocidad durante las tormentas de arena."
+  },
+  {
+    "trebetasun_id": 147,
+    "izena": "wonder-skin",
+    "jatorrizko_belaunaldia": "generation-v",
+    "efektua": "Dificulta que le afecten los ataques de estado."
+  },
+  {
+    "trebetasun_id": 148,
+    "izena": "analytic",
+    "jatorrizko_belaunaldia": "generation-v",
+    "efektua": "Potencia el movimiento si es el último en atacar."
+  },
+  {
+    "trebetasun_id": 150,
+    "izena": "imposter",
+    "jatorrizko_belaunaldia": "generation-v",
+    "efektua": "Se transforma en el Pokémon que tiene enfrente."
+  },
+  {
+    "trebetasun_id": 151,
+    "izena": "infiltrator",
+    "jatorrizko_belaunaldia": "generation-v",
+    "efektua": "Ataca rodeando la barrera del rival."
+  },
+  {
+    "trebetasun_id": 153,
+    "izena": "moxie",
+    "jatorrizko_belaunaldia": "generation-v",
+    "efektua": "Potencia el Ataque al debilitar a un objetivo."
+  },
+  {
+    "trebetasun_id": 154,
+    "izena": "justified",
+    "jatorrizko_belaunaldia": "generation-v",
+    "efektua": "Sube el Ataque al recibir uno de tipo Siniestro."
+  },
+  {
+    "trebetasun_id": 155,
+    "izena": "rattled",
+    "jatorrizko_belaunaldia": "generation-v",
+    "efektua": "El miedo a algunos ataques sube su Velocidad."
+  },
+  {
+    "trebetasun_id": 159,
+    "izena": "sand-force",
+    "jatorrizko_belaunaldia": "generation-v",
+    "efektua": "Potencia algunos movimientos durante las tormentas de arena."
+  },
+  {
+    "trebetasun_id": 172,
+    "izena": "competitive",
+    "jatorrizko_belaunaldia": "generation-vi",
+    "efektua": "Aumenta su At. Esp. cuando disminuyen otras características."
+  },
+  {
+    "trebetasun_id": 256,
+    "izena": "neutralizing-gas",
+    "jatorrizko_belaunaldia": "generation-viii",
+    "efektua": "Anula los efectos de las habilidades de los demás Pokémon presentes mientras esté en el terreno de combate."
+  }
+]
