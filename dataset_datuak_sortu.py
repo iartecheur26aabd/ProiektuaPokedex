@@ -4,7 +4,7 @@ import time
 import requests
 
 POKEMON_KOPURUA = 151
-IRTEERA_KARPETA = "datu_basea_pokedex_151"
+IRTEERA_KARPETA = "datuak"
 BASE_URL = "https://pokeapi.co/api/v2"
 
 saioa = requests.Session()
@@ -51,7 +51,6 @@ def main():
     os.makedirs(IRTEERA_KARPETA, exist_ok=True)
 
     bilduma_pokemon = []
-    bilduma_espezieak = []
     bilduma_motak = []
     bilduma_trebetasunak = []
     bilduma_mugimenduak = []
@@ -63,7 +62,7 @@ def main():
     objektu_id_multzoa = set()
     kateen_cachea = {}
 
-    print(f"=== 1. URRATSA: Lehen {POKEMON_KOPURUA} Pokémonak eta Espezieak deskargatzen ===")
+    print(f"=== 1. URRATSA: Lehen {POKEMON_KOPURUA} Pokémonak (espeziea barne) deskargatzen ===")
     for pid in range(1, POKEMON_KOPURUA + 1):
         p_gordina = lortu_json(f"{BASE_URL}/pokemon/{pid}")
         e_gordina = lortu_json(f"{BASE_URL}/pokemon-species/{pid}")
@@ -106,21 +105,8 @@ def main():
             "abiadura": stats_mapa.get("speed", 0)
         }
 
-        bilduma_pokemon.append({
-            "pokedex_id": p_gordina["id"],
-            "izena": p_gordina["name"],
-            "altuera_m": round(p_gordina["height"] / 10, 2),
-            "pisua_kg": round(p_gordina["weight"] / 10, 2),
-            "oinarrizko_esperientzia": p_gordina["base_experience"] or 0,
-            "estatistikak": estatistikak,
-            "mota_id": p_mota_id_ak,
-            "trebetasunak": p_trebetasunak,
-            "mugimendu_id": p_mugimendu_id,
-            "espezie_id": e_gordina["id"],
-            "irudia": p_gordina["sprites"]["other"]["official-artwork"]["front_default"]
-        })
-
-        # 5. Espezieak (151 barruko erreferentzia-osotasuna mantenduz)
+        # 5. Espeziea (Pokémonaren barruan azpidokumentu gisa; 1:1 erlazioa da)
+        #    aurreko_eboluzio_id -> beste pokemon baten pokedex_id (151 barruan)
         ebol_id = atera_id_urltik(
             e_gordina["evolves_from_species"]["url"]
         ) if e_gordina.get("evolves_from_species") else None
@@ -149,16 +135,26 @@ def main():
         if eboluzio_objektu_id:
             objektu_id_multzoa.add(eboluzio_objektu_id)
 
-        bilduma_espezieak.append({
-            "espezie_id": e_gordina["id"],
-            "izena": e_gordina["name"],
-            "habitata": e_gordina["habitat"]["name"] if e_gordina.get("habitat") else None,
-            "kolorea": e_gordina["color"]["name"] if e_gordina.get("color") else None,
-            "harrapaketa_tasa": e_gordina["capture_rate"],
-            "kondairazkoa": e_gordina["is_legendary"],
-            "mitikoa": e_gordina["is_mythical"],
-            "aurreko_eboluzio_id": aurreko_eboluzio_id,
-            "eboluzio_objektu_id": eboluzio_objektu_id
+        bilduma_pokemon.append({
+            "pokedex_id": p_gordina["id"],
+            "izena": p_gordina["name"],
+            "altuera_m": round(p_gordina["height"] / 10, 2),
+            "pisua_kg": round(p_gordina["weight"] / 10, 2),
+            "oinarrizko_esperientzia": p_gordina["base_experience"] or 0,
+            "estatistikak": estatistikak,
+            "mota_id": p_mota_id_ak,
+            "trebetasunak": p_trebetasunak,
+            "mugimendu_id": p_mugimendu_id,
+            "espeziea": {
+                "habitata": e_gordina["habitat"]["name"] if e_gordina.get("habitat") else None,
+                "kolorea": e_gordina["color"]["name"] if e_gordina.get("color") else None,
+                "harrapaketa_tasa": e_gordina["capture_rate"],
+                "kondairazkoa": e_gordina["is_legendary"],
+                "mitikoa": e_gordina["is_mythical"],
+                "aurreko_eboluzio_id": aurreko_eboluzio_id,
+                "eboluzio_objektu_id": eboluzio_objektu_id
+            },
+            "irudia": p_gordina["sprites"]["other"]["official-artwork"]["front_default"]
         })
 
         if pid % 25 == 0 or pid == POKEMON_KOPURUA:
@@ -227,9 +223,8 @@ def main():
             "efektua": lortu_testua_hizkuntzan(obj_gordina.get("flavor_text_entries", []), "text")
         })
 
-    print("\n=== 6. URRATSA: 6 bildumak JSON fitxategietan gordetzen ===")
+    print("\n=== 6. URRATSA: 5 bildumak JSON fitxategietan gordetzen (kokalekuak: kokalekuak_sortu.py) ===")
     gorde_json("pokemon.json", bilduma_pokemon)
-    gorde_json("espezieak.json", bilduma_espezieak)
     gorde_json("motak.json", bilduma_motak)
     gorde_json("trebetasunak.json", bilduma_trebetasunak)
     gorde_json("mugimenduak.json", bilduma_mugimenduak)

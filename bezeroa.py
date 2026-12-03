@@ -7,7 +7,6 @@ bezeroa = MongoClient(MONGO_URI)
 pokemonDB = bezeroa["pokedex"]
 
 # bildumak aukeratu
-espezieak = pokemonDB["espezieak"]
 motak = pokemonDB["motak"]
 mugimenduak = pokemonDB["mugimenduak"]
 objektuak = pokemonDB["objektuak"]
@@ -15,12 +14,12 @@ pokemon = pokemonDB["pokemon"]
 trebetasunak = pokemonDB["trebetasunak"]
 
 bildumen_fitxategiak = {
-    "espezieak" : "datuak/espezieak.json",
     "motak" : "datuak/motak.json",
     "mugimenduak" : "datuak/mugimenduak.json",
     "objektuak" : "datuak/objektuak.json",
     "pokemon" : "datuak/pokemon.json",
-    "trebetasunak" : "datuak/trebetasunak.json"
+    "trebetasunak" : "datuak/trebetasunak.json",
+    "kokalekuak" : "datuak/kokalekuak.json"
 }
 
 for bilduma_izena, fitxategi_bidea in bildumen_fitxategiak.items():
@@ -28,6 +27,7 @@ for bilduma_izena, fitxategi_bidea in bildumen_fitxategiak.items():
         datuak = json.load(fitxategia)
 
     bilduma = pokemonDB[bilduma_izena]
+    bilduma.drop()
 
     if isinstance(datuak, list) and  len(datuak) > 0:
         bilduma.insert_many(datuak)

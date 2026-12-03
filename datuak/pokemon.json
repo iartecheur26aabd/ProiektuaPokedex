@@ -41,7 +41,15 @@
       45,
       70
     ],
-    "espezie_id": 1,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "green",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png"
   },
   {
@@ -86,7 +94,15 @@
       46,
       70
     ],
-    "espezie_id": 2,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "green",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 1,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/2.png"
   },
   {
@@ -131,7 +147,15 @@
       46,
       63
     ],
-    "espezie_id": 3,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "green",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 2,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png"
   },
   {
@@ -175,7 +199,15 @@
       34,
       36
     ],
-    "espezie_id": 4,
+    "espeziea": {
+      "habitata": "mountain",
+      "kolorea": "red",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png"
   },
   {
@@ -219,7 +251,15 @@
       36,
       38
     ],
-    "espezie_id": 5,
+    "espeziea": {
+      "habitata": "mountain",
+      "kolorea": "red",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 4,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/5.png"
   },
   {
@@ -264,7 +304,15 @@
       33,
       34
     ],
-    "espezie_id": 6,
+    "espeziea": {
+      "habitata": "mountain",
+      "kolorea": "red",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 5,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png"
   },
   {
@@ -308,7 +356,15 @@
       54,
       55
     ],
-    "espezie_id": 7,
+    "espeziea": {
+      "habitata": "waters-edge",
+      "kolorea": "blue",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png"
   },
   {
@@ -352,7 +408,15 @@
       55,
       56
     ],
-    "espezie_id": 8,
+    "espeziea": {
+      "habitata": "waters-edge",
+      "kolorea": "blue",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 7,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/8.png"
   },
   {
@@ -396,7 +460,15 @@
       46,
       55
     ],
-    "espezie_id": 9,
+    "espeziea": {
+      "habitata": "waters-edge",
+      "kolorea": "blue",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 8,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png"
   },
   {
@@ -433,7 +505,15 @@
       450,
       527
     ],
-    "espezie_id": 10,
+    "espeziea": {
+      "habitata": "forest",
+      "kolorea": "green",
+      "harrapaketa_tasa": 255,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10.png"
   },
   {
@@ -466,7 +546,15 @@
       450,
       527
     ],
-    "espezie_id": 11,
+    "espeziea": {
+      "habitata": "forest",
+      "kolorea": "green",
+      "harrapaketa_tasa": 120,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 10,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/11.png"
   },
   {
@@ -511,7 +599,15 @@
       72,
       76
     ],
-    "espezie_id": 12,
+    "espeziea": {
+      "habitata": "forest",
+      "kolorea": "white",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 11,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png"
   },
   {
@@ -549,7 +645,15 @@
       450,
       527
     ],
-    "espezie_id": 13,
+    "espeziea": {
+      "habitata": "forest",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 255,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/13.png"
   },
   {
@@ -585,7 +689,15 @@
       450,
       527
     ],
-    "espezie_id": 14,
+    "espeziea": {
+      "habitata": "forest",
+      "kolorea": "yellow",
+      "harrapaketa_tasa": 120,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 13,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/14.png"
   },
   {
@@ -630,7 +742,15 @@
       64,
       72
     ],
-    "espezie_id": 15,
+    "espeziea": {
+      "habitata": "forest",
+      "kolorea": "yellow",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 14,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/15.png"
   },
   {
@@ -679,7 +799,15 @@
       45,
       92
     ],
-    "espezie_id": 16,
+    "espeziea": {
+      "habitata": "forest",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 255,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/16.png"
   },
   {
@@ -728,7 +856,15 @@
       45,
       92
     ],
-    "espezie_id": 17,
+    "espeziea": {
+      "habitata": "forest",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 120,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 16,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/17.png"
   },
   {
@@ -777,7 +913,15 @@
       45,
       63
     ],
-    "espezie_id": 18,
+    "espeziea": {
+      "habitata": "forest",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 17,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/18.png"
   },
   {
@@ -825,7 +969,15 @@
       59,
       61
     ],
-    "espezie_id": 19,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "purple",
+      "harrapaketa_tasa": 255,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/19.png"
   },
   {
@@ -873,7 +1025,15 @@
       55,
       58
     ],
-    "espezie_id": 20,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 127,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 19,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/20.png"
   },
   {
@@ -918,7 +1078,15 @@
       64,
       65
     ],
-    "espezie_id": 21,
+    "espeziea": {
+      "habitata": "rough-terrain",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 255,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/21.png"
   },
   {
@@ -963,7 +1131,15 @@
       63,
       64
     ],
-    "espezie_id": 22,
+    "espeziea": {
+      "habitata": "rough-terrain",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 90,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 21,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/22.png"
   },
   {
@@ -1011,7 +1187,15 @@
       44,
       50
     ],
-    "espezie_id": 23,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "purple",
+      "harrapaketa_tasa": 255,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/23.png"
   },
   {
@@ -1059,7 +1243,15 @@
       44,
       51
     ],
-    "espezie_id": 24,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "purple",
+      "harrapaketa_tasa": 90,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 23,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/24.png"
   },
   {
@@ -1103,7 +1295,15 @@
       39,
       45
     ],
-    "espezie_id": 25,
+    "espeziea": {
+      "habitata": "forest",
+      "kolorea": "yellow",
+      "harrapaketa_tasa": 190,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png"
   },
   {
@@ -1147,7 +1347,15 @@
       45,
       57
     ],
-    "espezie_id": 26,
+    "espeziea": {
+      "habitata": "forest",
+      "kolorea": "yellow",
+      "harrapaketa_tasa": 75,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 25,
+      "eboluzio_objektu_id": 83
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/26.png"
   },
   {
@@ -1191,7 +1399,15 @@
       67,
       68
     ],
-    "espezie_id": 27,
+    "espeziea": {
+      "habitata": "rough-terrain",
+      "kolorea": "yellow",
+      "harrapaketa_tasa": 255,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/27.png"
   },
   {
@@ -1235,7 +1451,15 @@
       63,
       66
     ],
-    "espezie_id": 28,
+    "espeziea": {
+      "habitata": "rough-terrain",
+      "kolorea": "yellow",
+      "harrapaketa_tasa": 90,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 27,
+      "eboluzio_objektu_id": 885
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/28.png"
   },
   {
@@ -1283,7 +1507,15 @@
       44,
       45
     ],
-    "espezie_id": 29,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "blue",
+      "harrapaketa_tasa": 235,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/29.png"
   },
   {
@@ -1331,7 +1563,15 @@
       40,
       44
     ],
-    "espezie_id": 30,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "blue",
+      "harrapaketa_tasa": 120,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 29,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/30.png"
   },
   {
@@ -1380,7 +1620,15 @@
       32,
       33
     ],
-    "espezie_id": 31,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "blue",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 30,
+      "eboluzio_objektu_id": 81
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/31.png"
   },
   {
@@ -1428,7 +1676,15 @@
       38,
       40
     ],
-    "espezie_id": 32,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "purple",
+      "harrapaketa_tasa": 235,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/32.png"
   },
   {
@@ -1476,7 +1732,15 @@
       40,
       43
     ],
-    "espezie_id": 33,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "purple",
+      "harrapaketa_tasa": 120,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 32,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/33.png"
   },
   {
@@ -1525,7 +1789,15 @@
       31,
       32
     ],
-    "espezie_id": 34,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "purple",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 33,
+      "eboluzio_objektu_id": 81
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/34.png"
   },
   {
@@ -1573,7 +1845,15 @@
       36,
       38
     ],
-    "espezie_id": 35,
+    "espeziea": {
+      "habitata": "mountain",
+      "kolorea": "pink",
+      "harrapaketa_tasa": 150,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/35.png"
   },
   {
@@ -1621,7 +1901,15 @@
       36,
       38
     ],
-    "espezie_id": 36,
+    "espeziea": {
+      "habitata": "mountain",
+      "kolorea": "pink",
+      "harrapaketa_tasa": 25,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 35,
+      "eboluzio_objektu_id": 81
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/36.png"
   },
   {
@@ -1665,7 +1953,15 @@
       83,
       91
     ],
-    "espezie_id": 37,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 190,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/37.png"
   },
   {
@@ -1709,7 +2005,15 @@
       63,
       76
     ],
-    "espezie_id": 38,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "yellow",
+      "harrapaketa_tasa": 75,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 37,
+      "eboluzio_objektu_id": 82
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/38.png"
   },
   {
@@ -1758,7 +2062,15 @@
       36,
       38
     ],
-    "espezie_id": 39,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "pink",
+      "harrapaketa_tasa": 170,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/39.png"
   },
   {
@@ -1807,7 +2119,15 @@
       36,
       38
     ],
-    "espezie_id": 40,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "pink",
+      "harrapaketa_tasa": 50,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 39,
+      "eboluzio_objektu_id": 81
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/40.png"
   },
   {
@@ -1852,7 +2172,15 @@
       71,
       72
     ],
-    "espezie_id": 41,
+    "espeziea": {
+      "habitata": "cave",
+      "kolorea": "purple",
+      "harrapaketa_tasa": 255,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/41.png"
   },
   {
@@ -1897,7 +2225,15 @@
       63,
       71
     ],
-    "espezie_id": 42,
+    "espeziea": {
+      "habitata": "cave",
+      "kolorea": "purple",
+      "harrapaketa_tasa": 90,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 41,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/42.png"
   },
   {
@@ -1942,7 +2278,15 @@
       75,
       76
     ],
-    "espezie_id": 43,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "blue",
+      "harrapaketa_tasa": 255,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/43.png"
   },
   {
@@ -1987,7 +2331,15 @@
       76,
       77
     ],
-    "espezie_id": 44,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "blue",
+      "harrapaketa_tasa": 120,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 43,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/44.png"
   },
   {
@@ -2032,7 +2384,15 @@
       73,
       74
     ],
-    "espezie_id": 45,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "red",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 44,
+      "eboluzio_objektu_id": 85
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/45.png"
   },
   {
@@ -2081,7 +2441,15 @@
       72,
       73
     ],
-    "espezie_id": 46,
+    "espeziea": {
+      "habitata": "forest",
+      "kolorea": "red",
+      "harrapaketa_tasa": 190,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/46.png"
   },
   {
@@ -2130,7 +2498,15 @@
       72,
       73
     ],
-    "espezie_id": 47,
+    "espeziea": {
+      "habitata": "forest",
+      "kolorea": "red",
+      "harrapaketa_tasa": 75,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 46,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/47.png"
   },
   {
@@ -2179,7 +2555,15 @@
       78,
       79
     ],
-    "espezie_id": 48,
+    "espeziea": {
+      "habitata": "forest",
+      "kolorea": "purple",
+      "harrapaketa_tasa": 190,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/48.png"
   },
   {
@@ -2228,7 +2612,15 @@
       63,
       72
     ],
-    "espezie_id": 49,
+    "espeziea": {
+      "habitata": "forest",
+      "kolorea": "purple",
+      "harrapaketa_tasa": 75,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 48,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/49.png"
   },
   {
@@ -2276,7 +2668,15 @@
       90,
       91
     ],
-    "espezie_id": 50,
+    "espeziea": {
+      "habitata": "cave",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 255,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/50.png"
   },
   {
@@ -2324,7 +2724,15 @@
       89,
       90
     ],
-    "espezie_id": 51,
+    "espeziea": {
+      "habitata": "cave",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 50,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 50,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/51.png"
   },
   {
@@ -2372,7 +2780,15 @@
       47,
       55
     ],
-    "espezie_id": 52,
+    "espeziea": {
+      "habitata": "urban",
+      "kolorea": "yellow",
+      "harrapaketa_tasa": 255,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/52.png"
   },
   {
@@ -2420,7 +2836,15 @@
       46,
       55
     ],
-    "espezie_id": 53,
+    "espeziea": {
+      "habitata": "urban",
+      "kolorea": "yellow",
+      "harrapaketa_tasa": 90,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 52,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/53.png"
   },
   {
@@ -2468,7 +2892,15 @@
       50,
       55
     ],
-    "espezie_id": 54,
+    "espeziea": {
+      "habitata": "waters-edge",
+      "kolorea": "yellow",
+      "harrapaketa_tasa": 190,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/54.png"
   },
   {
@@ -2516,7 +2948,15 @@
       50,
       55
     ],
-    "espezie_id": 55,
+    "espeziea": {
+      "habitata": "waters-edge",
+      "kolorea": "blue",
+      "harrapaketa_tasa": 75,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 54,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/55.png"
   },
   {
@@ -2564,7 +3004,15 @@
       33,
       34
     ],
-    "espezie_id": 56,
+    "espeziea": {
+      "habitata": "mountain",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 190,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/56.png"
   },
   {
@@ -2612,7 +3060,15 @@
       33,
       34
     ],
-    "espezie_id": 57,
+    "espeziea": {
+      "habitata": "mountain",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 75,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 56,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/57.png"
   },
   {
@@ -2660,7 +3116,15 @@
       53,
       70
     ],
-    "espezie_id": 58,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 190,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/58.png"
   },
   {
@@ -2708,7 +3172,15 @@
       63,
       70
     ],
-    "espezie_id": 59,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 75,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 58,
+      "eboluzio_objektu_id": 82
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/59.png"
   },
   {
@@ -2756,7 +3228,15 @@
       58,
       59
     ],
-    "espezie_id": 60,
+    "espeziea": {
+      "habitata": "waters-edge",
+      "kolorea": "blue",
+      "harrapaketa_tasa": 255,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/60.png"
   },
   {
@@ -2804,7 +3284,15 @@
       56,
       57
     ],
-    "espezie_id": 61,
+    "espeziea": {
+      "habitata": "waters-edge",
+      "kolorea": "blue",
+      "harrapaketa_tasa": 120,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 60,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/61.png"
   },
   {
@@ -2853,7 +3341,15 @@
       55,
       56
     ],
-    "espezie_id": 62,
+    "espeziea": {
+      "habitata": "waters-edge",
+      "kolorea": "blue",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 61,
+      "eboluzio_objektu_id": 84
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/62.png"
   },
   {
@@ -2901,7 +3397,15 @@
       68,
       69
     ],
-    "espezie_id": 63,
+    "espeziea": {
+      "habitata": "urban",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 200,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/63.png"
   },
   {
@@ -2949,7 +3453,15 @@
       60,
       66
     ],
-    "espezie_id": 64,
+    "espeziea": {
+      "habitata": "urban",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 100,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 63,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/64.png"
   },
   {
@@ -2997,7 +3509,15 @@
       60,
       63
     ],
-    "espezie_id": 65,
+    "espeziea": {
+      "habitata": "urban",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 50,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 64,
+      "eboluzio_objektu_id": 2160
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/65.png"
   },
   {
@@ -3045,7 +3565,15 @@
       34,
       36
     ],
-    "espezie_id": 66,
+    "espeziea": {
+      "habitata": "mountain",
+      "kolorea": "gray",
+      "harrapaketa_tasa": 180,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/66.png"
   },
   {
@@ -3093,7 +3621,15 @@
       36,
       38
     ],
-    "espezie_id": 67,
+    "espeziea": {
+      "habitata": "mountain",
+      "kolorea": "gray",
+      "harrapaketa_tasa": 90,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 66,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/67.png"
   },
   {
@@ -3141,7 +3677,15 @@
       36,
       38
     ],
-    "espezie_id": 68,
+    "espeziea": {
+      "habitata": "mountain",
+      "kolorea": "gray",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 67,
+      "eboluzio_objektu_id": 2160
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/68.png"
   },
   {
@@ -3186,7 +3730,15 @@
       72,
       74
     ],
-    "espezie_id": 69,
+    "espeziea": {
+      "habitata": "forest",
+      "kolorea": "green",
+      "harrapaketa_tasa": 255,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/69.png"
   },
   {
@@ -3231,7 +3783,15 @@
       51,
       72
     ],
-    "espezie_id": 70,
+    "espeziea": {
+      "habitata": "forest",
+      "kolorea": "green",
+      "harrapaketa_tasa": 120,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 69,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/70.png"
   },
   {
@@ -3276,7 +3836,15 @@
       51,
       63
     ],
-    "espezie_id": 71,
+    "espeziea": {
+      "habitata": "forest",
+      "kolorea": "green",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 70,
+      "eboluzio_objektu_id": 85
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/71.png"
   },
   {
@@ -3325,7 +3893,15 @@
       55,
       56
     ],
-    "espezie_id": 72,
+    "espeziea": {
+      "habitata": "sea",
+      "kolorea": "blue",
+      "harrapaketa_tasa": 190,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/72.png"
   },
   {
@@ -3374,7 +3950,15 @@
       55,
       56
     ],
-    "espezie_id": 73,
+    "espeziea": {
+      "habitata": "sea",
+      "kolorea": "blue",
+      "harrapaketa_tasa": 60,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 72,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/73.png"
   },
   {
@@ -3423,7 +4007,15 @@
       66,
       68
     ],
-    "espezie_id": 74,
+    "espeziea": {
+      "habitata": "mountain",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 255,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/74.png"
   },
   {
@@ -3472,7 +4064,15 @@
       66,
       68
     ],
-    "espezie_id": 75,
+    "espeziea": {
+      "habitata": "mountain",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 120,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 74,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/75.png"
   },
   {
@@ -3521,7 +4121,15 @@
       46,
       53
     ],
-    "espezie_id": 76,
+    "espeziea": {
+      "habitata": "mountain",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 75,
+      "eboluzio_objektu_id": 2160
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png"
   },
   {
@@ -3569,7 +4177,15 @@
       45,
       52
     ],
-    "espezie_id": 77,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "yellow",
+      "harrapaketa_tasa": 190,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/77.png"
   },
   {
@@ -3617,7 +4233,15 @@
       38,
       39
     ],
-    "espezie_id": 78,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "yellow",
+      "harrapaketa_tasa": 60,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 77,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/78.png"
   },
   {
@@ -3666,7 +4290,15 @@
       55,
       56
     ],
-    "espezie_id": 79,
+    "espeziea": {
+      "habitata": "waters-edge",
+      "kolorea": "pink",
+      "harrapaketa_tasa": 190,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/79.png"
   },
   {
@@ -3715,7 +4347,15 @@
       45,
       50
     ],
-    "espezie_id": 80,
+    "espeziea": {
+      "habitata": "waters-edge",
+      "kolorea": "pink",
+      "harrapaketa_tasa": 75,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 79,
+      "eboluzio_objektu_id": 1633
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/80.png"
   },
   {
@@ -3764,7 +4404,15 @@
       92,
       99
     ],
-    "espezie_id": 81,
+    "espeziea": {
+      "habitata": "rough-terrain",
+      "kolorea": "gray",
+      "harrapaketa_tasa": 190,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/81.png"
   },
   {
@@ -3813,7 +4461,15 @@
       87,
       92
     ],
-    "espezie_id": 82,
+    "espeziea": {
+      "habitata": "rough-terrain",
+      "kolorea": "gray",
+      "harrapaketa_tasa": 60,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 81,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/82.png"
   },
   {
@@ -3862,7 +4518,15 @@
       36,
       38
     ],
-    "espezie_id": 83,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/83.png"
   },
   {
@@ -3911,7 +4575,15 @@
       38,
       43
     ],
-    "espezie_id": 84,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 190,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/84.png"
   },
   {
@@ -3960,7 +4632,15 @@
       38,
       43
     ],
-    "espezie_id": 85,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 84,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/85.png"
   },
   {
@@ -4008,7 +4688,15 @@
       56,
       57
     ],
-    "espezie_id": 86,
+    "espeziea": {
+      "habitata": "sea",
+      "kolorea": "white",
+      "harrapaketa_tasa": 190,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/86.png"
   },
   {
@@ -4057,7 +4745,15 @@
       58,
       59
     ],
-    "espezie_id": 87,
+    "espeziea": {
+      "habitata": "sea",
+      "kolorea": "white",
+      "harrapaketa_tasa": 75,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 86,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/87.png"
   },
   {
@@ -4105,7 +4801,15 @@
       72,
       85
     ],
-    "espezie_id": 88,
+    "espeziea": {
+      "habitata": "urban",
+      "kolorea": "purple",
+      "harrapaketa_tasa": 190,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/88.png"
   },
   {
@@ -4153,7 +4857,15 @@
       70,
       72
     ],
-    "espezie_id": 89,
+    "espeziea": {
+      "habitata": "urban",
+      "kolorea": "purple",
+      "harrapaketa_tasa": 75,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 88,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/89.png"
   },
   {
@@ -4201,7 +4913,15 @@
       58,
       59
     ],
-    "espezie_id": 90,
+    "espeziea": {
+      "habitata": "sea",
+      "kolorea": "purple",
+      "harrapaketa_tasa": 190,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/90.png"
   },
   {
@@ -4250,7 +4970,15 @@
       56,
       57
     ],
-    "espezie_id": 91,
+    "espeziea": {
+      "habitata": "sea",
+      "kolorea": "purple",
+      "harrapaketa_tasa": 60,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 90,
+      "eboluzio_objektu_id": 84
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/91.png"
   },
   {
@@ -4291,7 +5019,15 @@
       94,
       95
     ],
-    "espezie_id": 92,
+    "espeziea": {
+      "habitata": "cave",
+      "kolorea": "purple",
+      "harrapaketa_tasa": 190,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/92.png"
   },
   {
@@ -4332,7 +5068,15 @@
       95,
       99
     ],
-    "espezie_id": 93,
+    "espeziea": {
+      "habitata": "cave",
+      "kolorea": "purple",
+      "harrapaketa_tasa": 90,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 92,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/93.png"
   },
   {
@@ -4373,7 +5117,15 @@
       63,
       66
     ],
-    "espezie_id": 94,
+    "espeziea": {
+      "habitata": "cave",
+      "kolorea": "purple",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 93,
+      "eboluzio_objektu_id": 2160
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png"
   },
   {
@@ -4422,7 +5174,15 @@
       89,
       90
     ],
-    "espezie_id": 95,
+    "espeziea": {
+      "habitata": "cave",
+      "kolorea": "gray",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png"
   },
   {
@@ -4470,7 +5230,15 @@
       50,
       60
     ],
-    "espezie_id": 96,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "yellow",
+      "harrapaketa_tasa": 190,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/96.png"
   },
   {
@@ -4518,7 +5286,15 @@
       50,
       60
     ],
-    "espezie_id": 97,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "yellow",
+      "harrapaketa_tasa": 75,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 96,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/97.png"
   },
   {
@@ -4566,7 +5342,15 @@
       43,
       55
     ],
-    "espezie_id": 98,
+    "espeziea": {
+      "habitata": "waters-edge",
+      "kolorea": "red",
+      "harrapaketa_tasa": 225,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/98.png"
   },
   {
@@ -4614,7 +5398,15 @@
       43,
       55
     ],
-    "espezie_id": 99,
+    "espeziea": {
+      "habitata": "waters-edge",
+      "kolorea": "red",
+      "harrapaketa_tasa": 60,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 98,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/99.png"
   },
   {
@@ -4662,7 +5454,15 @@
       97,
       99
     ],
-    "espezie_id": 100,
+    "espeziea": {
+      "habitata": "urban",
+      "kolorea": "red",
+      "harrapaketa_tasa": 190,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/100.png"
   },
   {
@@ -4710,7 +5510,15 @@
       92,
       97
     ],
-    "espezie_id": 101,
+    "espeziea": {
+      "habitata": "urban",
+      "kolorea": "red",
+      "harrapaketa_tasa": 60,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 100,
+      "eboluzio_objektu_id": 85
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/101.png"
   },
   {
@@ -4755,7 +5563,15 @@
       77,
       78
     ],
-    "espezie_id": 102,
+    "espeziea": {
+      "habitata": "forest",
+      "kolorea": "pink",
+      "harrapaketa_tasa": 90,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/102.png"
   },
   {
@@ -4800,7 +5616,15 @@
       71,
       72
     ],
-    "espezie_id": 103,
+    "espeziea": {
+      "habitata": "forest",
+      "kolorea": "yellow",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 102,
+      "eboluzio_objektu_id": 85
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/103.png"
   },
   {
@@ -4848,7 +5672,15 @@
       37,
       38
     ],
-    "espezie_id": 104,
+    "espeziea": {
+      "habitata": "mountain",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 190,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/104.png"
   },
   {
@@ -4896,7 +5728,15 @@
       38,
       39
     ],
-    "espezie_id": 105,
+    "espeziea": {
+      "habitata": "mountain",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 75,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 104,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/105.png"
   },
   {
@@ -4944,7 +5784,15 @@
       38,
       66
     ],
-    "espezie_id": 106,
+    "espeziea": {
+      "habitata": "urban",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/106.png"
   },
   {
@@ -4992,7 +5840,15 @@
       36,
       38
     ],
-    "espezie_id": 107,
+    "espeziea": {
+      "habitata": "urban",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/107.png"
   },
   {
@@ -5040,7 +5896,15 @@
       29,
       33
     ],
-    "espezie_id": 108,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "pink",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/108.png"
   },
   {
@@ -5088,7 +5952,15 @@
       102,
       103
     ],
-    "espezie_id": 109,
+    "espeziea": {
+      "habitata": "urban",
+      "kolorea": "purple",
+      "harrapaketa_tasa": 190,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/109.png"
   },
   {
@@ -5136,7 +6008,15 @@
       99,
       102
     ],
-    "espezie_id": 110,
+    "espeziea": {
+      "habitata": "urban",
+      "kolorea": "purple",
+      "harrapaketa_tasa": 60,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 109,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/110.png"
   },
   {
@@ -5185,7 +6065,15 @@
       37,
       38
     ],
-    "espezie_id": 111,
+    "espeziea": {
+      "habitata": "rough-terrain",
+      "kolorea": "gray",
+      "harrapaketa_tasa": 120,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/111.png"
   },
   {
@@ -5234,7 +6122,15 @@
       29,
       30
     ],
-    "espezie_id": 112,
+    "espeziea": {
+      "habitata": "rough-terrain",
+      "kolorea": "gray",
+      "harrapaketa_tasa": 60,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 111,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/112.png"
   },
   {
@@ -5282,7 +6178,15 @@
       36,
       38
     ],
-    "espezie_id": 113,
+    "espeziea": {
+      "habitata": "urban",
+      "kolorea": "pink",
+      "harrapaketa_tasa": 30,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": 110
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/113.png"
   },
   {
@@ -5330,7 +6234,15 @@
       71,
       72
     ],
-    "espezie_id": 114,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "blue",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/114.png"
   },
   {
@@ -5378,7 +6290,15 @@
       33,
       34
     ],
-    "espezie_id": 115,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/115.png"
   },
   {
@@ -5426,7 +6346,15 @@
       59,
       61
     ],
-    "espezie_id": 116,
+    "espeziea": {
+      "habitata": "sea",
+      "kolorea": "blue",
+      "harrapaketa_tasa": 225,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/116.png"
   },
   {
@@ -5474,7 +6402,15 @@
       61,
       63
     ],
-    "espezie_id": 117,
+    "espeziea": {
+      "habitata": "sea",
+      "kolorea": "blue",
+      "harrapaketa_tasa": 75,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 116,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/117.png"
   },
   {
@@ -5522,7 +6458,15 @@
       55,
       56
     ],
-    "espezie_id": 118,
+    "espeziea": {
+      "habitata": "waters-edge",
+      "kolorea": "red",
+      "harrapaketa_tasa": 225,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/118.png"
   },
   {
@@ -5570,7 +6514,15 @@
       55,
       56
     ],
-    "espezie_id": 119,
+    "espeziea": {
+      "habitata": "waters-edge",
+      "kolorea": "red",
+      "harrapaketa_tasa": 60,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 118,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/119.png"
   },
   {
@@ -5618,7 +6570,15 @@
       60,
       61
     ],
-    "espezie_id": 120,
+    "espeziea": {
+      "habitata": "sea",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 225,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/120.png"
   },
   {
@@ -5667,7 +6627,15 @@
       61,
       63
     ],
-    "espezie_id": 121,
+    "espeziea": {
+      "habitata": "sea",
+      "kolorea": "purple",
+      "harrapaketa_tasa": 60,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 120,
+      "eboluzio_objektu_id": 84
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/121.png"
   },
   {
@@ -5716,7 +6684,15 @@
       34,
       36
     ],
-    "espezie_id": 122,
+    "espeziea": {
+      "habitata": "urban",
+      "kolorea": "pink",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/122.png"
   },
   {
@@ -5765,7 +6741,15 @@
       92,
       97
     ],
-    "espezie_id": 123,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "green",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/123.png"
   },
   {
@@ -5814,7 +6798,15 @@
       47,
       55
     ],
-    "espezie_id": 124,
+    "espeziea": {
+      "habitata": "urban",
+      "kolorea": "red",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/124.png"
   },
   {
@@ -5858,7 +6850,15 @@
       63,
       66
     ],
-    "espezie_id": 125,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "yellow",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/125.png"
   },
   {
@@ -5902,7 +6902,15 @@
       46,
       52
     ],
-    "espezie_id": 126,
+    "espeziea": {
+      "habitata": "mountain",
+      "kolorea": "red",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/126.png"
   },
   {
@@ -5950,7 +6958,15 @@
       37,
       38
     ],
-    "espezie_id": 127,
+    "espeziea": {
+      "habitata": "forest",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/127.png"
   },
   {
@@ -5998,7 +7014,15 @@
       43,
       53
     ],
-    "espezie_id": 128,
+    "espeziea": {
+      "habitata": "grassland",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/128.png"
   },
   {
@@ -6036,7 +7060,15 @@
       263,
       340
     ],
-    "espezie_id": 129,
+    "espeziea": {
+      "habitata": "waters-edge",
+      "kolorea": "red",
+      "harrapaketa_tasa": 255,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/129.png"
   },
   {
@@ -6081,7 +7113,15 @@
       53,
       55
     ],
-    "espezie_id": 130,
+    "espeziea": {
+      "habitata": "waters-edge",
+      "kolorea": "blue",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 129,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/130.png"
   },
   {
@@ -6130,7 +7170,15 @@
       56,
       57
     ],
-    "espezie_id": 131,
+    "espeziea": {
+      "habitata": "sea",
+      "kolorea": "blue",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/131.png"
   },
   {
@@ -6163,7 +7211,15 @@
     "mugimendu_id": [
       144
     ],
-    "espezie_id": 132,
+    "espeziea": {
+      "habitata": "urban",
+      "kolorea": "purple",
+      "harrapaketa_tasa": 35,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/132.png"
   },
   {
@@ -6211,7 +7267,15 @@
       45,
       46
     ],
-    "espezie_id": 133,
+    "espeziea": {
+      "habitata": "urban",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png"
   },
   {
@@ -6255,7 +7319,15 @@
       45,
       46
     ],
-    "espezie_id": 134,
+    "espeziea": {
+      "habitata": "urban",
+      "kolorea": "blue",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 133,
+      "eboluzio_objektu_id": 84
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/134.png"
   },
   {
@@ -6299,7 +7371,15 @@
       44,
       45
     ],
-    "espezie_id": 135,
+    "espeziea": {
+      "habitata": "urban",
+      "kolorea": "yellow",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 133,
+      "eboluzio_objektu_id": 83
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/135.png"
   },
   {
@@ -6343,7 +7423,15 @@
       43,
       44
     ],
-    "espezie_id": 136,
+    "espeziea": {
+      "habitata": "urban",
+      "kolorea": "red",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 133,
+      "eboluzio_objektu_id": 82
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/136.png"
   },
   {
@@ -6391,7 +7479,15 @@
       85,
       86
     ],
-    "espezie_id": 137,
+    "espeziea": {
+      "habitata": "urban",
+      "kolorea": "pink",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/137.png"
   },
   {
@@ -6440,7 +7536,15 @@
       48,
       55
     ],
-    "espezie_id": 138,
+    "espeziea": {
+      "habitata": "sea",
+      "kolorea": "blue",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/138.png"
   },
   {
@@ -6489,7 +7593,15 @@
       44,
       48
     ],
-    "espezie_id": 139,
+    "espeziea": {
+      "habitata": "sea",
+      "kolorea": "blue",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 138,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/139.png"
   },
   {
@@ -6538,7 +7650,15 @@
       58,
       59
     ],
-    "espezie_id": 140,
+    "espeziea": {
+      "habitata": "sea",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/140.png"
   },
   {
@@ -6587,7 +7707,15 @@
       43,
       55
     ],
-    "espezie_id": 141,
+    "espeziea": {
+      "habitata": "sea",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 140,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/141.png"
   },
   {
@@ -6636,7 +7764,15 @@
       53,
       63
     ],
-    "espezie_id": 142,
+    "espeziea": {
+      "habitata": "mountain",
+      "kolorea": "purple",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/142.png"
   },
   {
@@ -6684,7 +7820,15 @@
       36,
       38
     ],
-    "espezie_id": 143,
+    "espeziea": {
+      "habitata": "mountain",
+      "kolorea": "black",
+      "harrapaketa_tasa": 25,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png"
   },
   {
@@ -6729,7 +7873,15 @@
       55,
       58
     ],
-    "espezie_id": 144,
+    "espeziea": {
+      "habitata": "rare",
+      "kolorea": "blue",
+      "harrapaketa_tasa": 3,
+      "kondairazkoa": true,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/144.png"
   },
   {
@@ -6774,7 +7926,15 @@
       65,
       84
     ],
-    "espezie_id": 145,
+    "espeziea": {
+      "habitata": "rare",
+      "kolorea": "yellow",
+      "harrapaketa_tasa": 3,
+      "kondairazkoa": true,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/145.png"
   },
   {
@@ -6819,7 +7979,15 @@
       52,
       53
     ],
-    "espezie_id": 146,
+    "espeziea": {
+      "habitata": "rare",
+      "kolorea": "yellow",
+      "harrapaketa_tasa": 3,
+      "kondairazkoa": true,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/146.png"
   },
   {
@@ -6863,7 +8031,15 @@
       53,
       54
     ],
-    "espezie_id": 147,
+    "espeziea": {
+      "habitata": "waters-edge",
+      "kolorea": "blue",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/147.png"
   },
   {
@@ -6907,7 +8083,15 @@
       53,
       55
     ],
-    "espezie_id": 148,
+    "espeziea": {
+      "habitata": "waters-edge",
+      "kolorea": "blue",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 147,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/148.png"
   },
   {
@@ -6952,7 +8136,15 @@
       21,
       25
     ],
-    "espezie_id": 149,
+    "espeziea": {
+      "habitata": "waters-edge",
+      "kolorea": "brown",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": 148,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/149.png"
   },
   {
@@ -6996,7 +8188,15 @@
       38,
       50
     ],
-    "espezie_id": 150,
+    "espeziea": {
+      "habitata": "rare",
+      "kolorea": "purple",
+      "harrapaketa_tasa": 3,
+      "kondairazkoa": true,
+      "mitikoa": false,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png"
   },
   {
@@ -7036,7 +8236,15 @@
       19,
       20
     ],
-    "espezie_id": 151,
+    "espeziea": {
+      "habitata": "rare",
+      "kolorea": "pink",
+      "harrapaketa_tasa": 45,
+      "kondairazkoa": false,
+      "mitikoa": true,
+      "aurreko_eboluzio_id": null,
+      "eboluzio_objektu_id": null
+    },
     "irudia": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/151.png"
   }
 ]
