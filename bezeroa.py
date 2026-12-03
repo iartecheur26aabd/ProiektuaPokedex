@@ -1,17 +1,17 @@
 from pymongo import MongoClient
 import json
 
+from eskemak import ESKEMAK
+
 MONGO_URI = "mongodb://localhost:27017/" # URI erreala jarri beharko deu
+DB_IZENA = "pokedex"
+
 bezeroa = MongoClient(MONGO_URI)
 
-pokemonDB = bezeroa["pokedex"]
-
-# bildumak aukeratu
-motak = pokemonDB["motak"]
-mugimenduak = pokemonDB["mugimenduak"]
-objektuak = pokemonDB["objektuak"]
-pokemon = pokemonDB["pokemon"]
-trebetasunak = pokemonDB["trebetasunak"]
+# Datu-basea hutsetik sortu: aurretik zegoen guztia ezabatzen da
+# (adib. beste PC batean geratutako 'espezieak' bilduma zaharra)
+bezeroa.drop_database(DB_IZENA)
+pokemonDB = bezeroa[DB_IZENA]
 
 bildumen_fitxategiak = {
     "motak" : "datuak/motak.json",
@@ -26,10 +26,17 @@ for bilduma_izena, fitxategi_bidea in bildumen_fitxategiak.items():
     with open(fitxategi_bidea, "r", encoding="utf-8") as fitxategia:
         datuak = json.load(fitxategia)
 
-    bilduma = pokemonDB[bilduma_izena]
-    bilduma.drop()
+    # 1. Bilduma sortu eskema-baliozkotzearekin (datuak sartu AURRETIK)
+    eskema = ESKEMAK.get(bilduma_izena)
+    if eskema:
+        pokemonDB.create_collection(bilduma_izena, validator=eskema)
 
-    if isinstance(datuak, list) and  len(datuak) > 0:
+    # 2. Datuak sartu (eskemarekin bat ez badatoz, errorea ematen du)
+    bilduma = pokemonDB[bilduma_izena]
+    if isinstance(datuak, list) and len(datuak) > 0:
         bilduma.insert_many(datuak)
     elif isinstance(datuak, dict):
         bilduma.insert_one(datuak)
+
+    print(f"{bilduma_izena}: {bilduma.count_documents({})} dokumentu"
+          f"{' (eskemarekin)' if eskema else ''}")
