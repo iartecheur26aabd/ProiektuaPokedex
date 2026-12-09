@@ -2,6 +2,7 @@ from pymongo import MongoClient
 import json
 
 from eskemak import ESKEMAK
+from indizeak import INDIZEAK, sortu_indizeak
 
 MONGO_URI = "mongodb://localhost:27017/" # URI erreala jarri beharko deu
 DB_IZENA = "pokedex"
@@ -38,5 +39,9 @@ for bilduma_izena, fitxategi_bidea in bildumen_fitxategiak.items():
     elif isinstance(datuak, dict):
         bilduma.insert_one(datuak)
 
+    # 3. Indizeak sortu (datuak sartu ONDOREN)
+    indize_izenak = sortu_indizeak(bilduma, INDIZEAK.get(bilduma_izena, []))
+
     print(f"{bilduma_izena}: {bilduma.count_documents({})} dokumentu"
-          f"{' (eskemarekin)' if eskema else ''}")
+          f"{' (eskemarekin)' if eskema else ''}"
+          f", {len(indize_izenak)} indize: {', '.join(indize_izenak)}")
