@@ -37,7 +37,10 @@ function scrollAbajo() {
 function setBusy(busy, error = false) {
   document.body.classList.toggle("busy", busy);
   status.classList.toggle("err", error);
-  status.querySelector(".status-text").textContent = busy ? "Pensando" : error ? "Error" : "Lista";
+  // El texto del estado es opcional: si se quita del HTML, solo queda el punto de color
+  const statusText = status.querySelector(".status-text");
+  if (statusText) statusText.textContent = busy ? "Pensando" : error ? "Error" : "Lista";
+  status.title = busy ? "Pensando" : error ? "Error" : "Lista";
   input.disabled = busy;
   btn.disabled = busy;
   if (!busy) input.focus();

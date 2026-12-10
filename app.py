@@ -6,6 +6,7 @@
 
 import os
 
+import httpx  # ollama liburutegiak erabiltzen du; bere erroreak harrapatzeko
 from flask import Flask, jsonify, render_template, request
 
 from laguntzailea import galdetu
@@ -35,9 +36,15 @@ def api_galdetu():
         return jsonify({"errorea": "Galdera hutsik dago"}), 400
     try:
         return jsonify(galdetu(galdera))
+    except httpx.TimeoutException:
+        # Ollama blokeatuta edo oso motel: denbora-muga gainditu da
+        return jsonify({"errorea": "El modelo (Ollama) no responde. Prueba a reiniciarlo con: "
+                                   "sudo systemctl restart ollama"}), 504
+    except httpx.ConnectError:
+        return jsonify({"errorea": "No se puede conectar con Ollama. ¿Está en marcha?"}), 503
     except Exception as e:
-        # Ollama edo MongoDB martxan ez badaude, adibidez
-        return jsonify({"errorea": f"Errore bat egon da: {e}"}), 500
+        # MongoDB martxan ez badago, adibidez
+        return jsonify({"errorea": f"Ha ocurrido un error: {e}"}), 500
 
 
 if __name__ == "__main__":
