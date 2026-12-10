@@ -1,0 +1,45 @@
+# app.py
+#
+# Web interfazea (Flask). Abiarazteko:
+#     python3 app.py
+# eta nabigatzailean ireki: http://127.0.0.1:5001
+
+import os
+
+from flask import Flask, jsonify, render_template, request
+
+from laguntzailea import galdetu
+
+app = Flask(__name__)
+
+# Webeko orri nagusian erakusten diren galdera-adibideak
+ADIBIDE_GALDERAK = [
+    "non aurki dezaket pikachu?",
+    "¿Qué pokémon son de tipo fuego?",
+    "zein dira eraso handiena duten 5 pokemonak?",
+    "¿Qué pokémon evolucionan con la piedra trueno?",
+    "¿Qué habilidades tiene gengar?",
+    "¿Cuál es el pokémon más pesado?",
+]
+
+
+@app.get("/")
+def hasiera():
+    return render_template("index.html", adibideak=ADIBIDE_GALDERAK)
+
+
+@app.post("/api/galdetu")
+def api_galdetu():
+    galdera = (request.get_json(silent=True) or {}).get("galdera", "").strip()
+    if not galdera:
+        return jsonify({"errorea": "Galdera hutsik dago"}), 400
+    try:
+        return jsonify(galdetu(galdera))
+    except Exception as e:
+        # Ollama edo MongoDB martxan ez badaude, adibidez
+        return jsonify({"errorea": f"Errore bat egon da: {e}"}), 500
+
+
+if __name__ == "__main__":
+    # 5001: 5000 portua beste proiektu batek erabiltzen du
+    app.run(host="127.0.0.1", port=int(os.environ.get("PORT", 5001)), debug=True)
