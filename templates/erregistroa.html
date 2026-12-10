@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="eu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eskaeren erregistroa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg: #0b1020; --panel: #121a36; --line: rgba(255,255,255,.10); --text: #e8ecff;
+            --muted: #9aa5c9; --ok: #3ddc84; --warn: #ffcb05; --bad: #ff6b6b; --accent: #4fd1ff; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Inter", system-ui, sans-serif; background: var(--bg); color: var(--text); padding: 24px 16px; }
+    main { max-width: 1200px; margin: 0 auto; }
+    h1 { font-size: 22px; margin: 0 0 6px; }
+    p.lead { color: var(--muted); margin: 0 0 20px; line-height: 1.5; }
+    .legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--muted); margin-bottom: 16px; }
+    .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; margin-bottom: 12px; }
+    .row { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+    .q { font-weight: 700; font-size: 15px; flex: 1; min-width: 240px; }
+    .meta { font: 12px "JetBrains Mono", monospace; color: var(--muted); }
+    .tag { font: 600 11px "JetBrains Mono", monospace; padding: 3px 8px; border-radius: 6px; background: rgba(79,209,255,.12); color: var(--accent); }
+    .tag.ok { background: rgba(61,220,132,.14); color: var(--ok); }
+    .tag.warn { background: rgba(255,203,5,.14); color: var(--warn); }
+    .tag.bad { background: rgba(255,107,107,.14); color: var(--bad); }
+    .answer { margin: 8px 0 0; color: var(--muted); font-size: 14px; }
+    details { margin-top: 8px; }
+    summary { cursor: pointer; color: var(--accent); font-size: 13px; font-weight: 600; }
+    pre { margin: 8px 0 0; padding: 10px 12px; background: rgba(0,0,0,.3); border-radius: 10px; overflow: auto;
+          font: 12px/1.5 "JetBrains Mono", monospace; color: #cfe3ff; max-height: 320px; }
+    a { color: var(--accent); }
+    .empty { color: var(--muted); }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Eskaeren erregistroa</h1>
+  <p class="lead">
+    Eskaera bakoitza, LLMak sortutako agregazioarekin eta haren eraginkortasunarekin
+    (<code>explain("executionStats")</code>). Azken {{ eskaerak|length }} eskaerak.
+    <a href="/">← Pokédexera itzuli</a>
+  </p>
+  <div class="legend">
+    <span><span class="tag ok">IXSCAN</span> indizea erabili du</span>
+    <span><span class="tag bad">COLLSCAN</span> bilduma osoa irakurri du</span>
+    <span>aztertuak / itzuliak: zenbat eta antzekoagoak, orduan eta eraginkorragoa</span>
+  </div>
+
+  {% for e in eskaerak %}
+    {% set er = e.eraginkortasuna %}
+    <div class="card">
+      <div class="row">
+        <span class="q">{{ e.galdera }}</span>
+        <span class="meta">{{ e.data[:19].replace("T", " ") }} UTC · {{ e.iturria }} · {{ e.iraupena_ms }} ms</span>
+      </div>
+      <div class="row" style="margin-top:6px">
+        {% for s in e.skillak %}<span class="tag">skill: {{ s }}</span>{% endfor %}
+        {% if e.kontsulta %}<span class="tag">db.{{ e.kontsulta.bilduma }}.aggregate()</span>{% endif %}
+        <span class="tag">{{ e.dokumentu_kopurua }} dok.</span>
+        {% if er and not er.errorea %}
+          {% if er.collscan %}<span class="tag bad">COLLSCAN</span>{% else %}<span class="tag ok">IXSCAN</span>{% endif %}
+          {% for i in er.indizeak %}<span class="tag ok">{{ i }}</span>{% endfor %}
+          <span class="tag {{ 'warn' if er.aztertutako_dokumentuak > 3 * (er.itzulitakoak or 1) else 'ok' }}">
+            aztertuak {{ er.aztertutako_dokumentuak }} / itzuliak {{ er.itzulitakoak }}</span>
+        {% endif %}
+        {% if e.baieztapena %}
+          <span class="tag {{ 'ok' if e.baieztapena.egoera == 'baieztatuta' else 'warn' }}">
+            {{ e.baieztapena.mota }}: {{ e.baieztapena.egoera or 'zain' }}</span>
+        {% endif %}
+        {% if e.errorea %}<span class="tag bad">errorea</span>{% endif %}
+      </div>
+      {% if e.erantzuna %}<p class="answer">{{ e.erantzuna[:300] }}</p>{% endif %}
+      <details>
+        <summary>Tool-deiak eta agregazioa ({{ e.tresna_deiak|length }})</summary>
+        <pre>{{ e.tresna_deiak|tojson(indent=2) }}</pre>
+        {% if er %}<pre>{{ er|tojson(indent=2) }}</pre>{% endif %}
+      </details>
+    </div>
+  {% else %}
+    <p class="empty">Oraindik ez dago eskaerarik.</p>
+  {% endfor %}
+</main>
+</body>
+</html>

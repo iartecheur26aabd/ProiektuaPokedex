@@ -9,7 +9,6 @@
 import json
 
 # Moten hiztegia: mota_id -> (ingelesezko izena, galderan bilatzeko erro/hitzak)
-# Ereduak (7B) ez du euskara ondo ulertzen, eta motak 18 hitzeko zerrenda itxia dira:
 # Python-ek detektatzen ditu (regex) eta pista gisa ematen dio LLMari.
 # Erroak hitz-hasieran bilatzen dira: "su" -> sua, suzko, su motako...
 MOTA_HITZAK = {
@@ -56,6 +55,28 @@ HABITAT_EREDUAK = {
 # Galderak hauetako bat izan behar du habitatak bilatzeko: "bizi", "viven", "hábitat"...
 # (bestela "mendi" edo "hiri" leku-izen bat izan daiteke: Mt. Moon, Cerulean City...)
 HABITAT_TESTUINGURUA = ["bizi", "viv", "habit", "hábitat"]
+
+# Estatistiken hiztegia: eremua -> (izena gaztelaniaz, galderan bilatzeko ereduak).
+# ORDENA GARRANTZITSUA: "berezi" / "especial" dutenak lehenago, eta aurkitutakoa testutik
+# kentzen da; bestela "eraso berezi" galderak "eraso" ere aurkituko luke (erasoa).
+ESTATISTIKA_EREDUAK = [
+    ("estatistikak.eraso_berezia", "ataque especial",
+     [r"\beraso[a-z]*[ -]berezi\w*", r"\bataques? especial(es)?\b"]),
+    ("estatistikak.defentsa_berezia", "defensa especial",
+     [r"\bdefentsa[a-z]*[ -]berezi\w*", r"\bdefensas? especial(es)?\b"]),
+    ("estatistikak.erasoa", "ataque", [r"\beraso\w*", r"\bataques?\b"]),
+    ("estatistikak.defentsa", "defensa", [r"\bdefentsa\w*", r"\bdefensas?\b"]),
+    ("estatistikak.abiadura", "velocidad",
+     [r"\babiadura\w*", r"\bazkar\w*", r"\bmotel\w*", r"\bvelocidad\w*", r"\br[aá]pid\w*", r"\blent[oa]s?\b"]),
+    ("estatistikak.hp", "puntos de salud",
+     [r"\bhp\b", r"\bps\b", r"\bpuntos de salud\b", r"\bosasun\w*", r"\bbizitza\w*"]),
+    ("pisua_kg", "peso",
+     [r"\bpis[au]\w*", r"\bastun\w*", r"\barin\w*", r"\bkg\b", r"\bkilo\w*",
+      r"\bpes(a|an|o|os|ado|ados|ada|adas)\b", r"\bliger[oa]s?\b"]),
+    ("altuera_m", "altura",
+     [r"\baltuer\w*", r"\baltu\w*", r"\bgarai\w*", r"\baltur\w*", r"\balt[oa]s?\b",
+      r"\bmid(e|en)\b", r"\bmetro\w*", r"\bneur\w*"]),
+]
 
 BILDUMAK =["pokemon", "motak", "mugimenduak", "trebetasunak", "objektuak", "kokalekuak"]
 
@@ -152,418 +173,48 @@ GLOSARIO (palabra -> campo):
    difícil / fácil de capturar, harrapatzen zaila -> espeziea.harrapaketa_tasa (difícil = valor bajo)
    caro, barato, precio, garesti, merke -> objektuak.kostua
    DÓNDE está / dónde encontrar / dónde capturar / non dago / non aurki dezaket / non harrapatu -> LUGARES:
-       empieza en "pokemon", $match por izena y $lookup a "kokalekuak" (ver ejemplo "non dago charmander?")
+       empieza en "pokemon", $match por izena y $lookup a "kokalekuak" (ver la skill kokalekuak)
        ¡"aurki" = ENCONTRAR, no aprender! (ikasi = aprender)
    evoluciona EN / zertan eboluzionatzen du -> los siguientes (pokémon cuyo aurreko_eboluzio_id es este)
    evoluciona DE / nondik eboluzionatzen du -> los anteriores (aurreko_eboluzio_id de este)
 """
 
-# -------------------------------------------------------------- adibideak
-# (galdera, erantzun zuzena). JSON bihurtzen dira prompt-ean, komatxo akatsik ez egiteko.
-ADIBIDEAK = [
-    (
-        "non dago charmander?",
-        {
-            "galdera_es": "¿Dónde está charmander?",
-            "bilduma": "pokemon",
-            "pipeline": [
-                {"$match": {"izena": "charmander"}},
-                {"$lookup": {"from": "kokalekuak", "localField": "pokedex_id",
-                             "foreignField": "pokemonak.pokedex_id", "as": "lekuak"}},
-                {"$project": {"_id": 0, "izena": 1, "lekuak.izen_ofiziala": 1}},
-            ],
-        },
-    ),
-    (
-        "non aurki dezaket psyduck?",
-        {
-            "galdera_es": "¿Dónde puedo encontrar a psyduck?",
-            "bilduma": "pokemon",
-            "pipeline": [
-                {"$match": {"izena": "psyduck"}},
-                {"$lookup": {"from": "kokalekuak", "localField": "pokedex_id",
-                             "foreignField": "pokemonak.pokedex_id", "as": "lekuak"}},
-                {"$project": {"_id": 0, "izena": 1, "lekuak.izen_ofiziala": 1}},
-            ],
-        },
-    ),
-    (
-        "¿Qué pokémon son de tipo agua?",
-        {
-            "galdera_es": "¿Qué pokémon son de tipo agua?",
-            "bilduma": "pokemon",
-            "pipeline": [
-                {"$match": {"mota_id": 11}},
-                {"$project": {"_id": 0, "izena": 1}},
-            ],
-        },
-    ),
-    (
-        "izotz motako pokemonak zeintzuk dira?",
-        {
-            "galdera_es": "¿Qué pokémon son de tipo hielo?",
-            "bilduma": "pokemon",
-            "pipeline": [
-                {"$match": {"mota_id": 15}},
-                {"$project": {"_id": 0, "izena": 1}},
-            ],
-        },
-    ),
-    (
-        "zein dira abiadura handiena duten 3 pokemonak?",
-        {
-            "galdera_es": "¿Cuáles son los 3 pokémon más rápidos?",
-            "bilduma": "pokemon",
-            "pipeline": [
-                {"$sort": {"estatistikak.abiadura": -1}},
-                {"$limit": 3},
-                {"$project": {"_id": 0, "izena": 1, "estatistikak.abiadura": 1}},
-            ],
-        },
-    ),
-    (
-        "¿De qué tipo es gengar?",
-        {
-            "galdera_es": "¿De qué tipo es gengar?",
-            "bilduma": "pokemon",
-            "pipeline": [
-                {"$match": {"izena": "gengar"}},
-                {"$lookup": {"from": "motak", "localField": "mota_id",
-                             "foreignField": "mota_id", "as": "motak"}},
-                {"$project": {"_id": 0, "izena": 1, "motak.izena": 1}},
-            ],
-        },
-    ),
-    (
-        "zein trebetasun ditu bulbasaurrek?",
-        {
-            "galdera_es": "¿Qué habilidades tiene bulbasaur?",
-            "bilduma": "pokemon",
-            "pipeline": [
-                {"$match": {"izena": "bulbasaur"}},
-                {"$lookup": {"from": "trebetasunak", "localField": "trebetasunak.trebetasun_id",
-                             "foreignField": "trebetasun_id", "as": "treb"}},
-                {"$project": {"_id": 0, "izena": 1, "treb.izena": 1, "treb.efektua": 1}},
-            ],
-        },
-    ),
-    (
-        "zein mugimendu ikas ditzake meowth-ek?",
-        {
-            "galdera_es": "¿Qué movimientos puede aprender meowth?",
-            "bilduma": "pokemon",
-            "pipeline": [
-                {"$match": {"izena": "meowth"}},
-                {"$lookup": {"from": "mugimenduak", "localField": "mugimendu_id",
-                             "foreignField": "mugimendu_id", "as": "mugimenduak"}},
-                {"$project": {"_id": 0, "izena": 1, "mugimenduak.izena": 1}},
-            ],
-        },
-    ),
-    (
-        "¿Qué pokémon evolucionan con la piedra hoja?",
-        {
-            "galdera_es": "¿Qué pokémon evolucionan con la piedra hoja?",
-            "bilduma": "objektuak",
-            "pipeline": [
-                {"$match": {"izena": "leaf-stone"}},
-                {"$lookup": {"from": "pokemon", "localField": "objektu_id",
-                             "foreignField": "espeziea.eboluzio_objektu_id", "as": "pokemonak"}},
-                {"$project": {"_id": 0, "izena": 1, "pokemonak.izena": 1}},
-            ],
-        },
-    ),
-    (
-        "¿De quién evoluciona venusaur?",
-        {
-            "galdera_es": "¿De quién evoluciona venusaur?",
-            "bilduma": "pokemon",
-            "pipeline": [
-                {"$match": {"izena": "venusaur"}},
-                {"$graphLookup": {"from": "pokemon", "startWith": "$espeziea.aurreko_eboluzio_id",
-                                  "connectFromField": "espeziea.aurreko_eboluzio_id",
-                                  "connectToField": "pokedex_id", "as": "aurrekoak"}},
-                {"$project": {"_id": 0, "izena": 1, "aurrekoak.izena": 1}},
-            ],
-        },
-    ),
-    (
-        "zertan eboluzionatzen du bulbasaurrek?",
-        {
-            "galdera_es": "¿En qué evoluciona bulbasaur? (zertan = en qué: los SIGUIENTES)",
-            "bilduma": "pokemon",
-            "pipeline": [
-                {"$match": {"izena": "bulbasaur"}},
-                {"$graphLookup": {"from": "pokemon", "startWith": "$pokedex_id",
-                                  "connectFromField": "pokedex_id",
-                                  "connectToField": "espeziea.aurreko_eboluzio_id",
-                                  "as": "hurrengoak"}},
-                {"$project": {"_id": 0, "izena": 1, "hurrengoak.izena": 1}},
-            ],
-        },
-    ),
-    (
-        "zein pokemon daude Mt. Moon-en?",
-        {
-            "galdera_es": "¿Qué pokémon hay en Mt. Moon?",
-            "bilduma": "kokalekuak",
-            "pipeline": [
-                {"$match": {"izen_ofiziala": {"$regex": "^mt. moon$", "$options": "i"}}},
-                {"$unwind": "$pokemonak"},
-                {"$lookup": {"from": "pokemon", "localField": "pokemonak.pokedex_id",
-                             "foreignField": "pokedex_id", "as": "p"}},
-                {"$unwind": "$p"},
-                {"$group": {"_id": "$p.izena"}},
-                {"$project": {"_id": 0, "izena": "$_id"}},
-            ],
-        },
-    ),
-    (
-        "¿Qué pokémon se pueden conseguir haciendo surf?",
-        {
-            "galdera_es": "¿Qué pokémon se pueden conseguir haciendo surf?",
-            "bilduma": "kokalekuak",
-            "pipeline": [
-                {"$unwind": "$pokemonak"},
-                {"$match": {"pokemonak.metodoak": "surf"}},
-                {"$group": {"_id": "$pokemonak.pokedex_id"}},
-                {"$lookup": {"from": "pokemon", "localField": "_id",
-                             "foreignField": "pokedex_id", "as": "p"}},
-                {"$unwind": "$p"},
-                {"$project": {"_id": 0, "izena": "$p.izena"}},
-            ],
-        },
-    ),
-    (
-        "belarra zeren aurka da eraginkorra?",
-        {
-            "galdera_es": "¿Contra qué tipos es fuerte el tipo planta?",
-            "bilduma": "motak",
-            "pipeline": [
-                {"$match": {"mota_id": 12}},
-                {"$lookup": {"from": "motak", "localField": "kalte_erlazioak.kalte_bikoitza_id",
-                             "foreignField": "mota_id", "as": "ahulak"}},
-                {"$project": {"_id": 0, "izena": 1, "ahulak.izena": 1}},
-            ],
-        },
-    ),
-    (
-        "¿Cuál es la habilidad oculta de psyduck?",
-        {
-            "galdera_es": "¿Cuál es la habilidad oculta de psyduck?",
-            "bilduma": "pokemon",
-            "pipeline": [
-                {"$match": {"izena": "psyduck"}},
-                {"$unwind": "$trebetasunak"},
-                {"$match": {"trebetasunak.ezkutukoa_da": True}},
-                {"$lookup": {"from": "trebetasunak", "localField": "trebetasunak.trebetasun_id",
-                             "foreignField": "trebetasun_id", "as": "t"}},
-                {"$project": {"_id": 0, "izena": 1, "t.izena": 1, "t.efektua": 1}},
-            ],
-        },
-    ),
-    (
-        "zein pokemonek dute mota bakarra?",
-        {
-            "galdera_es": "¿Qué pokémon tienen un solo tipo?",
-            "bilduma": "pokemon",
-            "pipeline": [
-                {"$match": {"mota_id": {"$size": 1}}},
-                {"$project": {"_id": 0, "izena": 1}},
-            ],
-        },
-    ),
-    (
-        "zein da pokemonik altuena?",
-        {
-            "galdera_es": "¿Cuál es el pokémon más alto?",
-            "bilduma": "pokemon",
-            "pipeline": [
-                {"$sort": {"altuera_m": -1}},
-                {"$limit": 1},
-                {"$project": {"_id": 0, "izena": 1, "altuera_m": 1}},
-            ],
-        },
-    ),
-    (
-        "zein mugimendu dira ur motakoak?\n[TIPOS DETECTADOS: water = mota_id 11]",
-        {
-            "galdera_es": "¿Qué movimientos son de tipo agua?",
-            "bilduma": "mugimenduak",
-            "pipeline": [
-                {"$match": {"mota_id": 11}},
-                {"$project": {"_id": 0, "izena": 1}},
-            ],
-        },
-    ),
-    (
-        "zein da pokemonik astunena?",
-        {
-            "galdera_es": "¿Cuál es el pokémon más pesado?",
-            "bilduma": "pokemon",
-            "pipeline": [
-                {"$sort": {"pisua_kg": -1}},
-                {"$limit": 1},
-                {"$project": {"_id": 0, "izena": 1, "pisua_kg": 1}},
-            ],
-        },
-    ),
-    (
-        "zenbat pokemon kondairazko daude?",
-        {
-            "galdera_es": "¿Cuántos pokémon legendarios hay?",
-            "bilduma": "pokemon",
-            "pipeline": [
-                {"$match": {"espeziea.kondairazkoa": True}},
-                {"$count": "kopurua"},
-            ],
-        },
-    ),
-    (
-        "¿Qué pokémon de tipo fuego tienen más de 90 de ataque especial?\n"
-        "[TIPOS DETECTADOS: fire = mota_id 10]",
-        {
-            "galdera_es": "¿Qué pokémon de tipo fuego tienen más de 90 de ataque especial?",
-            "bilduma": "pokemon",
-            "pipeline": [
-                {"$match": {"mota_id": 10, "estatistikak.eraso_berezia": {"$gt": 90}}},
-                {"$project": {"_id": 0, "izena": 1, "estatistikak.eraso_berezia": 1}},
-            ],
-        },
-    ),
-    (
-        "zein pokemonek dute abiadura erasoa baino handiagoa?",
-        {
-            "galdera_es": "¿Qué pokémon tienen más velocidad que ataque?",
-            "bilduma": "pokemon",
-            "pipeline": [
-                {"$match": {"$expr": {"$gt": ["$estatistikak.abiadura", "$estatistikak.erasoa"]}}},
-                {"$project": {"_id": 0, "izena": 1, "estatistikak.abiadura": 1, "estatistikak.erasoa": 1}},
-            ],
-        },
-    ),
-    (
-        "¿Qué pokémon de tipo agua hay en Seafoam Islands?\n[TIPOS DETECTADOS: water = mota_id 11]",
-        {
-            "galdera_es": "¿Qué pokémon de tipo agua hay en Seafoam Islands?",
-            "bilduma": "kokalekuak",
-            "pipeline": [
-                {"$match": {"izen_ofiziala": {"$regex": "^seafoam islands$", "$options": "i"}}},
-                {"$unwind": "$pokemonak"},
-                {"$lookup": {"from": "pokemon", "localField": "pokemonak.pokedex_id",
-                             "foreignField": "pokedex_id", "as": "p"}},
-                {"$unwind": "$p"},
-                {"$match": {"p.mota_id": 11}},
-                {"$group": {"_id": "$p.izena"}},
-                {"$project": {"_id": 0, "izena": "$_id"}},
-            ],
-        },
-    ),
-    (
-        "mendian bizi diren pokemonak zeintzuk dira?\n[HÁBITAT DETECTADO: mountain]",
-        {
-            "galdera_es": "¿Qué pokémon viven en la montaña?",
-            "bilduma": "pokemon",
-            "pipeline": [
-                {"$match": {"espeziea.habitata": "mountain"}},
-                {"$project": {"_id": 0, "izena": 1}},
-            ],
-        },
-    ),
-    (
-        "¿Qué pokémon tienen la habilidad swift-swim?",
-        {
-            "galdera_es": "¿Qué pokémon tienen la habilidad swift-swim?",
-            "bilduma": "trebetasunak",
-            "pipeline": [
-                {"$match": {"izena": "swift-swim"}},
-                {"$lookup": {"from": "pokemon", "localField": "trebetasun_id",
-                             "foreignField": "trebetasunak.trebetasun_id", "as": "pokemonak"}},
-                {"$project": {"_id": 0, "izena": 1, "pokemonak.izena": 1}},
-            ],
-        },
-    ),
-    (
-        "zenbat mugimendu daude mota bakoitzeko?",
-        {
-            "galdera_es": "¿Cuántos movimientos hay de cada tipo?",
-            "bilduma": "mugimenduak",
-            "pipeline": [
-                {"$group": {"_id": "$mota_id", "kopurua": {"$sum": 1}}},
-                {"$lookup": {"from": "motak", "localField": "_id",
-                             "foreignField": "mota_id", "as": "mota"}},
-                {"$unwind": "$mota"},
-                {"$project": {"_id": 0, "mota": "$mota.izena", "kopurua": 1}},
-                {"$sort": {"kopurua": -1}},
-            ],
-        },
-    ),
-    (
-        "zein objektu dira eboluziorako?",
-        {
-            "galdera_es": "¿Qué objetos son de evolución?",
-            "bilduma": "objektuak",
-            "pipeline": [
-                {"$match": {"kategoria": "evolution"}},
-                {"$project": {"_id": 0, "izena": 1, "efektua": 1}},
-            ],
-        },
-    ),
-    (
-        "¿Qué hace la habilidad overgrow?",
-        {
-            "galdera_es": "¿Qué hace la habilidad overgrow?",
-            "bilduma": "trebetasunak",
-            "pipeline": [
-                {"$match": {"izena": "overgrow"}},
-                {"$project": {"_id": 0, "izena": 1, "efektua": 1}},
-            ],
-        },
-    ),
-]
-
-
-def _adibideak_testua() -> str:
-    lerroak = []
-    for galdera, erantzuna in ADIBIDEAK:
-        lerroak.append(f'Pregunta: "{galdera}"\nJSON: {json.dumps(erantzuna, ensure_ascii=False)}')
-    return "\n\n".join(lerroak)
-
+# ---------------------------------------------------------------- skill-ak
+# Adibideak eta gai bakoitzeko argibideak skills/*/SKILL.md fitxategietan daude (6. saioa).
+# Hemen katalogoa bakarrik sartzen da (izena + deskribapena); ereduak aktibatu_skill
+# tool-arekin kargatzen du behar duen skill-a (pixkanakako kargatzea).
+from skill_kargatzailea import katalogoa  # noqa: E402
 
 # ------------------------------------------------- 1. galdera -> kontsulta
-KONTSULTA_SISTEMA = f"""Eres un traductor de preguntas a consultas de MongoDB. La pregunta puede estar en euskera o en español.
+KONTSULTA_SISTEMA = f"""Eres el asistente de una Pokédex. La pregunta puede estar en euskera o en español.
 
-Responde SOLO con un JSON con tres campos:
-- "galdera_es": la pregunta traducida al español
-- "bilduma": la colección donde empieza la agregación (una de: {", ".join(BILDUMAK)})
-- "pipeline": lista de etapas de agregación de MongoDB
+PROCESO (síguelo siempre, en este orden):
+1. Elige del catálogo la skill que corresponde a la pregunta y llama a aktibatu_skill con su nombre.
+   La skill te da los pasos y ejemplos de consultas de ese tema.
+2. Llama a kontsulta_exekutatu siguiendo los pasos y ejemplos de la skill, con:
+   - "galdera_es": la pregunta traducida al español
+   - "bilduma": la colección donde empieza la agregación (una de: {", ".join(BILDUMAK)})
+   - "pipeline": lista de etapas de agregación de MongoDB
+   Si la tool devuelve un ERROR, corrige la consulta y llámala otra vez.
+3. Con los datos que devuelva, escribe la respuesta final.
 
-Reglas:
+{katalogoa()}
+
+Reglas generales para construir la consulta:
 - Usa SOLO las colecciones y campos del esquema. No inventes campos.
 - Usa SIEMPRE los nombres de la pregunta, nunca los de los ejemplos.
 - Los nombres van en minúscula y en inglés.
-- Para filtrar por tipo usa SIEMPRE {{"$match": {{"mota_id": NÚMERO}}}}. Nunca busques por motak.izena.
-- Si el mensaje trae "[TIPOS DETECTADOS: ...]", usa EXACTAMENTE esos mota_id: son correctos.
-  "X motako pokemonak/mugimenduak" = los que SON de ese tipo ({{"$match": {{"mota_id": N}}}}).
-  Usa kalte_erlazioak SOLO si la pregunta habla de fuerte / débil / eficaz / eraginkorra / contra / aurka.
-- Termina con un $project DENTRO de "pipeline" que muestre solo los campos necesarios y con "_id": 0.
-- El $project debe incluir el campo por el que ordenas o filtras (ej.: si ordenas por pisua_kg, muestra pisua_kg).
-- Usa SOLO las 6 colecciones del esquema en "from". kalte_erlazioak, estatistikak y espeziea son campos, no colecciones.
-- Si el mensaje trae "[HÁBITAT DETECTADO: ...]", empieza en la colección "pokemon" y filtra con
-  {{"espeziea.habitata": VALOR}}. El hábitat NO es un lugar de kokalekuak.
-- $expr SOLO sirve para comparar DOS campos del mismo documento:
-  {{"$match": {{"$expr": {{"$gt": ["$estatistikak.erasoa", "$estatistikak.defentsa"]}}}}}}
-  Para comparar con un valor fijo NO uses $expr: {{"pokemonak.metodoak": "old-rod"}}, {{"p.mota_id": 11}}.
-  (En arrays, {{"campo": valor}} ya significa "el array contiene ese valor").
-- Para filtrar por un campo de OTRA colección (ej.: el tipo de los pokémon de un lugar):
-  primero $lookup + $unwind, y DESPUÉS $match sobre el alias ({{"p.mota_id": 11}}).
-  Nunca pongas un $match dentro de otro $match.
+- Si el mensaje trae "[TIPOS DETECTADOS: ...]", usa EXACTAMENTE esos mota_id: {{"mota_id": N}}.
+- Si el mensaje trae "[HÁBITAT DETECTADO: ...]", filtra en "pokemon" con {{"espeziea.habitata": VALOR}}.
+- Si el mensaje trae "[ESTADÍSTICA DETECTADA: ...]", ese es el campo correcto. Úsalo como pida la
+  pregunta: "los N con más X" = $sort -1 + $limit N; "más de N de X" = $match $gt.
+- Termina con un $project ("_id": 0) que incluya los campos por los que filtras u ordenas.
+- Usa SOLO las 6 colecciones del esquema en "from". kalte_erlazioak, estatistikak y espeziea son campos.
+- $expr SOLO para comparar DOS campos. En arrays, {{"campo": valor}} ya significa "contiene ese valor".
+- Para filtrar por un campo de OTRA colección: primero $lookup + $unwind, DESPUÉS $match sobre el alias.
 - Nunca uses $out ni $merge.
-{ESKEMA}
-EJEMPLOS:
+{ESKEMA}"""
 
-{_adibideak_testua()}
-"""
 
 # ------------------------------------------------ 3. datuak -> erantzuna
 ERANTZUN_SISTEMA = (
@@ -574,4 +225,14 @@ ERANTZUN_SISTEMA = (
     "ellos, ni uses lo que sepas de Pokémon. "
     "Si hay una lista, nómbralos todos. El número 0 también es un dato válido. "
     "Si los datos están vacíos ([]), di que no hay información en la base de datos."
+)
+
+
+# ------------------------------------------- sistema-mezu osoa (tool-ekin)
+# Begizta bakarrean, LLMak kontsulta egiten du (tool-a) eta gero erantzuna idazten du;
+# horregatik bi zatiak sistema-mezu berean doaz.
+SISTEMA = (
+    KONTSULTA_SISTEMA
+    + "\nCUANDO TENGAS LOS DATOS DE LA TOOL, ESCRIBE LA RESPUESTA FINAL ASÍ:\n"
+    + ERANTZUN_SISTEMA
 )

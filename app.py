@@ -9,7 +9,8 @@ import os
 import httpx  # ollama liburutegiak erabiltzen du; bere erroreak harrapatzeko
 from flask import Flask, jsonify, render_template, request
 
-from laguntzailea import galdetu
+from erregistroa import azkenak
+from laguntzailea import baieztatu, galdetu
 
 app = Flask(__name__)
 
@@ -35,7 +36,7 @@ def api_galdetu():
     if not galdera:
         return jsonify({"errorea": "Galdera hutsik dago"}), 400
     try:
-        return jsonify(galdetu(galdera))
+        return jsonify(galdetu(galdera, iturria="web"))
     except httpx.TimeoutException:
         # Ollama blokeatuta edo oso motel: denbora-muga gainditu da
         return jsonify({"errorea": "El modelo (Ollama) no responde. Prueba a reiniciarlo con: "
@@ -45,6 +46,26 @@ def api_galdetu():
     except Exception as e:
         # MongoDB martxan ez badago, adibidez
         return jsonify({"errorea": f"Ha ocurrido un error: {e}"}), 500
+
+
+@app.post("/api/baieztatu")
+def api_baieztatu():
+    """Pertsonaren erabakia aldaketa baten gainean: {"id": ..., "onartua": true/false}."""
+    datuak = request.get_json(silent=True) or {}
+    if not datuak.get("id"):
+        return jsonify({"ondo": False, "mezua": "id falta da"}), 400
+    return jsonify(baieztatu(datuak["id"], bool(datuak.get("onartua")), datuak.get("erregistro_id")))
+
+
+@app.get("/erregistroa")
+def erregistroa_orria():
+    """Eskaeren erregistroa: galdera, agregazioa eta eraginkortasuna (eskuz egiaztatzeko)."""
+    return render_template("erregistroa.html", eskaerak=azkenak(100))
+
+
+@app.get("/api/erregistroa")
+def api_erregistroa():
+    return jsonify(azkenak(int(request.args.get("kopurua", 50))))
 
 
 if __name__ == "__main__":

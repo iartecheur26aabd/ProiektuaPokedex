@@ -131,8 +131,41 @@ function detalle(titulo, etiqueta, datos) {
   return d;
 }
 
+// ---------- confirmación de cambios (modificar / borrar) ----------
+// El asistente NO cambia nada: la persona decide aquí (Bai / Ez).
+function cajaConfirmacion(answer, data) {
+  const b = data.baieztapena;
+  const caja = el("div", "confirm " + (b.mota === "ezabatu" ? "danger" : ""));
+  const botones = el("div", "confirm-buttons");
+  const si = el("button", "btn-confirm yes", b.mota === "ezabatu" ? "Bai, ezabatu" : "Bai, aldatu");
+  const no = el("button", "btn-confirm no", "Ez, utzi");
+  botones.append(si, no);
+  caja.appendChild(botones);
+  answer.appendChild(caja);
+
+  async function decidir(onartua) {
+    si.disabled = no.disabled = true;
+    try {
+      const res = await fetch("/api/baieztatu", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ id: b.id, onartua, erregistro_id: data.erregistro_id }),
+      });
+      const r = await res.json();
+      botones.replaceWith(el("p", "confirm-result " + (r.ondo ? "ok" : "err"), r.mezua));
+    } catch (e) {
+      botones.replaceWith(el("p", "confirm-result err", "No se ha podido contactar con el servidor."));
+    }
+    scrollAbajo();
+  }
+  si.addEventListener("click", () => decidir(true));
+  no.addEventListener("click", () => decidir(false));
+}
+
 function pintarRespuesta(answer, data) {
   answer.appendChild(el("p", "answer-text", data.erantzuna || data.errorea || "Sin respuesta"));
+
+  if (data.baieztapena) cajaConfirmacion(answer, data);
 
   if (data.pokemonak && data.pokemonak.length) {
     const cards = el("div", "cards");
@@ -144,7 +177,9 @@ function pintarRespuesta(answer, data) {
   if (data.kontsulta) {
     det.appendChild(detalle("Consulta MongoDB generada", `db.${data.kontsulta.bilduma}.aggregate()`, data.kontsulta.pipeline));
   }
-  if (data.emaitza) {
+  if (data.baieztapena) {
+    det.appendChild(detalle("Cambio propuesto", `${data.baieztapena.mota} · ${data.baieztapena.kopurua} doc.`, data.baieztapena));
+  } else if (data.emaitza) {
     det.appendChild(detalle("Datos devueltos", `${data.emaitza.length} doc.`, data.emaitza));
   }
   if (data.errorea && data.erantzuna) {
