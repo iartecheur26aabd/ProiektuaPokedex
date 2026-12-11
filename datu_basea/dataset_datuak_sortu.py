@@ -4,7 +4,7 @@ import time
 import requests
 
 POKEMON_KOPURUA = 151
-IRTEERA_KARPETA = "datuak"
+IRTEERA_KARPETA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "datuak")
 BASE_URL = "https://pokeapi.co/api/v2"
 
 saioa = requests.Session()

@@ -1,8 +1,12 @@
 from pymongo import MongoClient
 import json
 
-from eskemak import ESKEMAK
-from indizeak import INDIZEAK, sortu_indizeak
+from pathlib import Path
+
+from datu_basea.eskemak import ESKEMAK
+from datu_basea.indizeak import INDIZEAK, sortu_indizeak
+
+DATU_KARPETA = Path(__file__).parent / "datuak"
 
 MONGO_URI = "mongodb://localhost:27017/" # URI erreala jarri beharko deu
 DB_IZENA = "pokedex"
@@ -15,12 +19,12 @@ bezeroa.drop_database(DB_IZENA)
 pokemonDB = bezeroa[DB_IZENA]
 
 bildumen_fitxategiak = {
-    "motak" : "datuak/motak.json",
-    "mugimenduak" : "datuak/mugimenduak.json",
-    "objektuak" : "datuak/objektuak.json",
-    "pokemon" : "datuak/pokemon.json",
-    "trebetasunak" : "datuak/trebetasunak.json",
-    "kokalekuak" : "datuak/kokalekuak.json"
+    "motak" : DATU_KARPETA / "motak.json",
+    "mugimenduak" : DATU_KARPETA / "mugimenduak.json",
+    "objektuak" : DATU_KARPETA / "objektuak.json",
+    "pokemon" : DATU_KARPETA / "pokemon.json",
+    "trebetasunak" : DATU_KARPETA / "trebetasunak.json",
+    "kokalekuak" : DATU_KARPETA / "kokalekuak.json"
 }
 
 for bilduma_izena, fitxategi_bidea in bildumen_fitxategiak.items():

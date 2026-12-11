@@ -9,16 +9,16 @@ import os
 import httpx  # ollama liburutegiak erabiltzen du; bere erroreak harrapatzeko
 from flask import Flask, jsonify, render_template, request
 
-from erregistroa import azkenak
+from laguntzailea.erregistroa import azkenak
 from laguntzailea import baieztatu, galdetu
 
 app = Flask(__name__)
 
 # Webeko orri nagusian erakusten diren galdera-adibideak
 ADIBIDE_GALDERAK = [
-    "non aurki dezaket pikachu?",
+    "Non aurki dezaket pikachu?",
     "¿Qué pokémon son de tipo fuego?",
-    "zein dira eraso handiena duten 5 pokemonak?",
+    "Zein dira eraso handiena duten 5 pokemonak?",
     "¿Qué pokémon evolucionan con la piedra trueno?",
     "¿Qué habilidades tiene gengar?",
     "¿Cuál es el pokémon más pesado?",
@@ -71,3 +71,6 @@ def api_erregistroa():
 if __name__ == "__main__":
     # 5001: 5000 portua beste proiektu batek erabiltzen du
     app.run(host="127.0.0.1", port=int(os.environ.get("PORT", 5001)), debug=True)
+
+
+#app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 5001)), debug=False)

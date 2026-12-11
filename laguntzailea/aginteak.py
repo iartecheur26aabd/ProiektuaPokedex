@@ -183,7 +183,7 @@ GLOSARIO (palabra -> campo):
 # Adibideak eta gai bakoitzeko argibideak skills/*/SKILL.md fitxategietan daude (6. saioa).
 # Hemen katalogoa bakarrik sartzen da (izena + deskribapena); ereduak aktibatu_skill
 # tool-arekin kargatzen du behar duen skill-a (pixkanakako kargatzea).
-from skill_kargatzailea import katalogoa  # noqa: E402
+from .skill_kargatzailea import katalogoa  # noqa: E402
 
 # ------------------------------------------------- 1. galdera -> kontsulta
 KONTSULTA_SISTEMA = f"""Eres el asistente de una Pokédex. La pregunta puede estar en euskera o en español.
@@ -197,6 +197,13 @@ PROCESO (síguelo siempre, en este orden):
    - "pipeline": lista de etapas de agregación de MongoDB
    Si la tool devuelve un ERROR, corrige la consulta y llámala otra vez.
 3. Con los datos que devuelva, escribe la respuesta final.
+
+FORMATO DE LAS LLAMADAS A TOOLS (OBLIGATORIO). Escribe cada llamada EXACTAMENTE así, en JSON:
+<tool_call>
+{{"name": "aktibatu_skill", "arguments": {{"izena": "pokemon-datuak"}}}}
+</tool_call>
+Nunca escribas las llamadas como código (aktibatu_skill("...")) ni pongas variables: los
+argumentos van dentro de "arguments" con sus valores reales.
 
 {katalogoa()}
 

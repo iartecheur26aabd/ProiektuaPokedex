@@ -67,7 +67,7 @@ def erregistratu(galdera: str, emaitza: dict, iraupena_s: float, eredua: str,
     kontsulta = emaitza.get("kontsulta")
     sarrera = {
         "data": datetime.now(timezone.utc),
-        "iturria": iturria,  # web / terminala / proba
+        "iturria": iturria,  # adib. "web"
         "eredua": eredua,
         "galdera": galdera,
         "skillak": emaitza.get("skillak", []),

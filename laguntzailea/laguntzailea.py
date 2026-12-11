@@ -8,7 +8,7 @@
 #   5. LLMak azken erantzuna sortzen du, datu errealekin.
 # Begizta bat da: errore bat badago, LLMak berriz saia daiteke (gehienez GEHIENEZKO_URRATSAK).
 #
-# Terminaletik (proba_ollama.py) eta webetik (app.py) erabiltzen da.
+# Webetik erabiltzen da (app.py).
 
 import json
 import os
@@ -17,15 +17,14 @@ import time
 
 import ollama
 
-from aginteak import (ERANTZUN_SISTEMA, ESTATISTIKA_EREDUAK, HABITAT_EREDUAK, HABITAT_TESTUINGURUA,
+from .aginteak import (ERANTZUN_SISTEMA, ESTATISTIKA_EREDUAK, HABITAT_EREDUAK, HABITAT_TESTUINGURUA,
                       MOTA_HITZAK, MOTA_TESTUINGURUA, SISTEMA)
-from skill_kargatzailea import aktibatu_skill, aukeratu_skillak, prestatu_galdera
-from erregistroa import erregistratu, erregistratu_erabakia
-from tresnak import (EREMUAK, MAX_EMAITZAK, TRESNAK, baieztatu_aldaketa, db,  # noqa: F401
-                     egiaztatu, exekutatu_tresna)
+from .skill_kargatzailea import adibide_kopia, aktibatu_skill, aukeratu_skillak, prestatu_galdera
+from .erregistroa import erregistratu, erregistratu_erabakia
+from .tresnak import MAX_EMAITZAK, TRESNAK, baieztatu_aldaketa, db, exekutatu_tresna
 
 # Eredua aldagai batekin aukera daiteke, kodea aldatu gabe:
-#     POKEDEX_MODELOA=qwen2.5:14b python3 probak.py
+#     POKEDEX_MODELOA=qwen2.5:14b python3 app.py
 MODELOA = os.environ.get("POKEDEX_MODELOA", "qwen2.5:7b")
 
 # num_ctx: prompt-a (~6000 token) + tool-emaitzak sartzeko lekua.
@@ -40,7 +39,10 @@ ollama_bezeroa = ollama.Client(timeout=OLLAMA_DENBORA_MUGA)
 
 # Begizta amaigabeak saihesteko (skills saioa, 26. diap.). Ohiko kasua: skill-a aktibatu (1)
 # + kontsulta (1) + erantzuna (1); gainerakoak baliabide bat irakurtzeko edo zuzentzeko.
-GEHIENEZKO_URRATSAK = 6
+GEHIENEZKO_URRATSAK = 8
+MAX_HUTSAK = 2  # mezu hutsen ondoren gehienez zenbat aldiz berriz saiatu
+ERANTZUN_HUTSA = ("Ez dut erantzunik lortu galdera horretarako. Saiatu beste modu batean "
+                  "galdetzen (adib. \"Zein pokemon dira su motakoak?\").")
 MAX_IRUDIAK = 24         # webean erakusten diren Pokémon txartel kopuru maximoa
 
 # raw.githubusercontent.com sare batzuetan blokeatuta dago; jsDelivr-ek irudi berberak ematen ditu
@@ -213,6 +215,31 @@ def bilatu_pokemonak(emaitza: list) -> list[dict]:
 # BEGIZTA NAGUSIA
 # =============================================================================
 
+class _TestuDeia:
+    """Testutik ateratako tool-dei bat, Ollama-ren tool_calls-en forma berarekin."""
+    def __init__(self, izena: str, argumentuak: dict):
+        self.function = type("F", (), {"name": izena, "arguments": argumentuak})()
+
+
+def testuko_tool_deiak(testua: str) -> list:
+    """
+    Ereduak batzuetan tool-deia testu arrunt gisa idazten du (adib. 'brtc {"name": ..., "arguments": ...}')
+    eta Ollama-k ez du deitzat hartzen. Testuan {"name": ..., "arguments": {...}} JSON bat badago,
+    atera eta tool-dei normal bat bezala exekutatzen dugu (erabiltzaileari ez zaio JSONik erakusten).
+    """
+    deiak = []
+    deskodetzailea = json.JSONDecoder()
+    for m in re.finditer(r"\{", testua or ""):
+        try:
+            objektua, _ = deskodetzailea.raw_decode(testua[m.start():])
+        except json.JSONDecodeError:
+            continue
+        if isinstance(objektua, dict) and isinstance(objektua.get("arguments"), dict) \
+                and isinstance(objektua.get("name"), str):
+            deiak.append(_TestuDeia(objektua["name"], objektua["arguments"]))
+    return deiak
+
+
 def _tresna_emaitza_testua(ondo: bool, emaitza) -> str:
     """Tool-aren emaitza LLMarentzako testu bihurtu."""
     if not ondo:
@@ -297,6 +324,10 @@ def _galdetu_barrua(galdera: str) -> dict:
     skillak = [eskuz_aktibatua] if eskuz_aktibatua else list(automatikoak)
     azken_errorea = None
     oroigarria_bidalita = False
+    hutsak = 0  # ereduaren mezu hutsen kopurua (tool-dei ulertezinak)
+    # Python-ek detektatutako balioak: adibide-kopiak bereizteko (galderan idatzita ez egon arren)
+    ezagunak = ({str(mid) for mid, _ in detektatu_motak(galdera_garbia)}
+                | set(detektatu_habitatak(galdera_garbia)))
 
     def emaitza_hiztegia(erantzun_testua: str, errorea=None, baieztapena=None) -> dict:
         return {
@@ -315,9 +346,18 @@ def _galdetu_barrua(galdera: str) -> dict:
             model=MODELOA, messages=mezuak, tools=TRESNAK, options=AUKERAK
         )
         mezua = erantzuna.message
+        tool_deiak = mezua.tool_calls or testuko_tool_deiak(mezua.content)
 
         # --- Tool-eskaerarik ez: datu-basea kontsultatu gabe erantzun nahi du
-        if not mezua.tool_calls:
+        if not tool_deiak:
+            if not (mezua.content or "").strip() and hutsak < MAX_HUTSAK:
+                # Mezu hutsa = ereduak tool-dei bat idatzi du baina Ollama-k ezin izan du ulertu
+                # (adib. "aktibatu_skill(...)" kode gisa idatzita). Formatua gogoratu eta berriz.
+                hutsak += 1
+                mezuak.append({"role": "user", "content":
+                               "Tu llamada no tenía el formato correcto. Llama a la tool usando "
+                               'EXACTAMENTE <tool_call>{"name": ..., "arguments": {...}}</tool_call>.'})
+                continue
             if skillak and not oroigarria_bidalita:
                 # Pokémon-galdera da (skill bat aktibo dago) baina kontsultatu gabe erantzun nahi du:
                 # memoriatik asmatuko luke. Behin gogoratu kontsulta egin behar duela.
@@ -328,11 +368,14 @@ def _galdetu_barrua(galdera: str) -> dict:
                                "la skill. No respondas de memoria."})
                 continue
             # Galdera ez da Pokémonei buruzkoa (adib. agurra): ereduaren erantzuna bera
-            return emaitza_hiztegia((mezua.content or "").strip(), azken_errorea)
+            testua = (mezua.content or "").strip()
+            if not testua:
+                return emaitza_hiztegia(ERANTZUN_HUTSA, azken_errorea or "Ereduak ez du erantzunik eman")
+            return emaitza_hiztegia(testua, azken_errorea)
 
         # --- Tool-eskaera(k): guk exekutatu eta emaitza itzuli
         mezuak.append(mezua)
-        for deia in mezua.tool_calls:
+        for deia in tool_deiak:
             izena = deia.function.name
             argumentuak = deia.function.arguments
             if izena == "aktibatu_skill" and argumentuak.get("izena") in skillak:
@@ -340,6 +383,12 @@ def _galdetu_barrua(galdera: str) -> dict:
                 ondo, tresna_emaitza = True, (f'La skill {argumentuak.get("izena")} ya está activa '
                                               "(sus instrucciones están arriba). Ahora llama a "
                                               "kontsulta_exekutatu.")
+            elif izena in ("kontsulta_exekutatu", "datuak_aldatu", "datuak_ezabatu") and \
+                    adibide_kopia(argumentuak, galdera_garbia, ezagunak):
+                # Skill-eko adibide bat kopiatu du, galderari kasurik egin gabe
+                ondo, tresna_emaitza = False, (
+                    f'Has copiado el ejemplo "{adibide_kopia(argumentuak, galdera_garbia, ezagunak)}". '
+                    f'Resuelve ESTA pregunta, con sus propios valores: "{galdera_garbia}"')
             elif izena == "kontsulta_exekutatu" and not skillak:
                 # Prozesua: lehenengo skill-a (adibideak eta urratsak), gero kontsulta
                 ondo, tresna_emaitza = False, ("Antes de consultar, activa la skill del tema "
@@ -373,7 +422,8 @@ def _galdetu_barrua(galdera: str) -> dict:
             return emaitza_hiztegia(idatzi_erantzuna(galdera_garbia, kontsulta, emaitza))
 
     # Urrats gehiegi: ez da kontsulta zuzen batera iritsi
-    return emaitza_hiztegia("No he podido responder a esa pregunta (demasiados pasos).",
+    return emaitza_hiztegia("Ez dut lortu galdera horri erantzutea (urrats gehiegi). Saiatu galdera "
+                            "errazago batekin.",
                             azken_errorea or "Urrats gehiegi")
 
 
@@ -392,10 +442,10 @@ def baieztapen_testua(aldaketa: dict) -> str:
             f"EZABATUKO dira: {izenak}. Ezin da desegin.")
 
 
-def galdetu(galdera: str, iturria: str = "proba") -> dict:
+def galdetu(galdera: str, iturria: str = "web") -> dict:
     """
     Galdera bati erantzun eta eskaera erregistratu (pokedex_log.eskaerak).
-    iturria: "web", "terminala" edo "proba" (erregistroan bereizteko).
+    iturria: eskaera nondik datorren ("web"), erregistroan gordetzeko.
     """
     hasiera = time.perf_counter()
     emaitza = _galdetu_barrua(galdera)
