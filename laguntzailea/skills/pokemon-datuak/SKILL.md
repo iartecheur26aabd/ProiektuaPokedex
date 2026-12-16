@@ -3,10 +3,10 @@ name: pokemon-datuak
 description: 'Datos de los Pokémon: qué Pokémon son DE UN TIPO (de tipo fuego, su motakoak), de qué tipo
   es un Pokémon, estadísticas (hp, ataque, defensa, velocidad), peso, altura, alto, miden, color, número,
   pokédex, difícil de capturar, color, hábitat (dónde VIVEN), legendarios. Filtros combinados, ordenar
-  (el más alto, el más rápido, los N mejores), contar y medias. Palabras clave: de tipo, qué tipo, estadísticas,
-  legendario, ataque, defensa, velocidad, peso, altura, alto, miden, color, número, pokédex, difícil de
-  capturar, cuánto pesa, más rápido, cuántos, viven en / motako, estatistikak, pisatzen, handiena, txikiena,
-  zenbat, bizi dira, kondairazko, eraso, abiadura, defentsa.'
+  (el más alto, el más rápido, los N mejores), contar y medias. Palabras clave: tipo, de tipo, qué tipo,
+  estadísticas, legendario, ataque, defensa, velocidad, peso, altura, alto, miden, color, número, pokédex,
+  difícil de capturar, cuánto pesa, más rápido, cuántos, viven en / motako, estatistikak, pisatzen, handiena,
+  txikiena, zenbat, bizi dira, kondairazko, eraso, abiadura, defentsa.'
 ---
 # Datos de los Pokémon
 

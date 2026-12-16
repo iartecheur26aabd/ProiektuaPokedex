@@ -9,7 +9,7 @@ import os
 import httpx  # ollama liburutegiak erabiltzen du; bere erroreak harrapatzeko
 from flask import Flask, jsonify, render_template, request
 
-from erregistroa import azkenak
+from laguntzailea.erregistroa import azkenak
 from laguntzailea import baieztatu, galdetu
 
 app = Flask(__name__)
@@ -71,3 +71,6 @@ def api_erregistroa():
 if __name__ == "__main__":
     # 5001: 5000 portua beste proiektu batek erabiltzen du
     app.run(host="127.0.0.1", port=int(os.environ.get("PORT", 5001)), debug=True)
+
+
+#app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 5001)), debug=False)

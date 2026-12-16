@@ -37,14 +37,15 @@ def irakurri_skill(bidea: Path) -> dict:
 
 
 def aurkitu_skillak(karpeta: Path = SKILL_KARPETA) -> dict:
-    """skills/*/SKILL.md guztiak kargatu. Ezin bada bat kargatu, abisua eta jarraitu."""
+    """skills/*/SKILL.md guztiak kargatu, bakoitza aurretik balidatuta (okerrak: abisua eta jarraitu)."""
     skillak = {}
     for bidea in sorted(karpeta.glob("*/SKILL.md")):
-        try:
-            s = irakurri_skill(bidea)
-            skillak[s["name"]] = s
-        except Exception as e:
-            print(f"Abisua: {bidea} ezin izan da kargatu ({e})")
+        akatsak = balidatu_skill(bidea.parent)
+        if akatsak:
+            print(f"Abisua: {bidea.parent.name} skill-a ez da kargatu: {'; '.join(akatsak)}")
+            continue
+        s = irakurri_skill(bidea)
+        skillak[s["name"]] = s
     return skillak
 
 
@@ -233,7 +234,69 @@ def aukeratu_skillak(galdera: str) -> list[str]:
     return ordenatuak[:MAX_SKILL_AUTOMATIKOAK]
 
 
-def aukeratu_skill(galdera: str) -> str | None:
-    """Skill nagusia (puntuazio handienekoa), edo None."""
-    skillak = aukeratu_skillak(galdera)
-    return skillak[0] if skillak else None
+
+
+# =============================================================================
+# ADIBIDEEN KOPIAK DETEKTATU
+# =============================================================================
+# Galdera laburrekin, 7B ereduak batzuetan skill-eko adibide bat kopiatzen du OSORIK, galderari
+# kasurik egin gabe ("Pokemon tipo agua" -> "¿Qué pokémon viven en la montaña?" adibidea).
+# Deia adibide baten berdina bada eta adibidearen balio zehatzak ("mountain", "90"...)
+# galderan ez badaude, kopia bat da.
+
+import json  # noqa: E402
+
+_TOOL_CALL = re.compile(r"<tool_call>\s*(\{.*?\})\s*</tool_call>", re.DOTALL)
+
+
+def _balioak(datua, balioak: set):
+    """$match / iragazkien balio zehatzak bildu (eremu-izenak eta eragileak ez)."""
+    if isinstance(datua, dict):
+        for gakoa, balioa in datua.items():
+            if gakoa != "$options":
+                _balioak(balioa, balioak)
+    elif isinstance(datua, list):
+        for elementua in datua:
+            _balioak(elementua, balioak)
+    elif isinstance(datua, bool):
+        pass
+    elif isinstance(datua, (int, float)):
+        balioak.add(str(datua))
+    elif isinstance(datua, str) and not datua.startswith("$"):
+        balioak.add(_normalizatu(datua.strip("^$")))
+
+
+def _adibide_deia(argumentuak: dict) -> dict:
+    """Adibide baten datu esanguratsuak: galdera_es, deia (konparatzeko) eta balio zehatzak."""
+    balioak = set()
+    for etapa in argumentuak.get("pipeline", []):
+        if isinstance(etapa, dict) and "$match" in etapa:
+            _balioak(etapa["$match"], balioak)
+    _balioak(argumentuak.get("iragazkia", {}), balioak)
+    _balioak(argumentuak.get("aldaketak", {}), balioak)
+    gakoa = {k: v for k, v in argumentuak.items() if k != "galdera_es"}
+    return {"galdera_es": argumentuak.get("galdera_es", ""), "balioak": balioak,
+            "deia": json.dumps(gakoa, sort_keys=True, ensure_ascii=False)}
+
+
+ADIBIDE_DEIAK = [
+    _adibide_deia(json.loads(m)["arguments"])
+    for s in SKILLAK.values()
+    for m in _TOOL_CALL.findall(s["gorputza"])
+]
+
+
+def adibide_kopia(argumentuak: dict, galdera: str, ezagunak: set[str]) -> str | None:
+    """
+    Deia adibide baten kopia bada (galderarekin zerikusirik gabe), adibidearen galdera itzuli.
+    ezagunak: Python-ek detektatutako balioak (mota_id-ak, habitatak...), galderan ez badaude ere.
+    """
+    deia = _adibide_deia(argumentuak)
+    testua = _normalizatu(galdera)
+    for adibidea in ADIBIDE_DEIAK:
+        if deia["deia"] != adibidea["deia"] and deia["galdera_es"] != adibidea["galdera_es"]:
+            continue
+        faltan = [b for b in adibidea["balioak"] if b not in testua and b not in ezagunak]
+        if faltan:
+            return adibidea["galdera_es"]
+    return None

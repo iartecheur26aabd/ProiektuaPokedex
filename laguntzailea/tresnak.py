@@ -14,8 +14,8 @@ import uuid
 from pymongo import MongoClient
 from pymongo.errors import WriteError
 
-from eskemak import ESKEMAK
-from skill_kargatzailea import SKILL_TRESNAK, aktibatu_skill, irakurri_fitxategia
+from datu_basea.eskemak import ESKEMAK
+from .skill_kargatzailea import SKILL_TRESNAK, aktibatu_skill, irakurri_fitxategia
 
 BILDUMAK = list(ESKEMAK)
 MAX_EMAITZAK = 50  # LLMari itzultzen zaizkion dokumentu kopuru maximoa
