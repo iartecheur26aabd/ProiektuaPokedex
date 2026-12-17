@@ -18,10 +18,11 @@ app = Flask(__name__)
 ADIBIDE_GALDERAK = [
     "Non aurki dezaket pikachu?",
     "¿Qué pokémon son de tipo fuego?",
-    "Zein dira eraso handiena duten 5 pokemonak?",
-    "¿Qué pokémon evolucionan con la piedra trueno?",
-    "¿Qué habilidades tiene gengar?",
-    "¿Cuál es el pokémon más pesado?",
+    "Zein dira eraso handiena duten su motako 5 pokemonak?",
+    "Zenbat pisatzen du altuera handiena duen pokemon-a?",
+    "Fuego Volador motako pokemonetatik zein du pisu handiena?",
+    "Aldatu Snorlaxen pisua 1 kg-tara",
+    "Ezabatu pikachu datu basetik",
 ]
 
 
