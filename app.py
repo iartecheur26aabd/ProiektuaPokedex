@@ -16,8 +16,12 @@ app = Flask(__name__)
 
 # Webeko orri nagusian erakusten diren galdera-adibideak
 ADIBIDE_GALDERAK = [
+<<<<<<< HEAD
     "Non aurki dezaket pikachu?",
     "¿Qué pokémon son de tipo fuego?",
+=======
+    "Non aurkitu dezaket pikachu?",
+>>>>>>> 2061e5ddbf1c32f2fe2201836632c246592b5fdb
     "Zein dira eraso handiena duten su motako 5 pokemonak?",
     "Zenbat pisatzen du altuera handiena duen pokemon-a?",
     "Fuego Volador motako pokemonetatik zein du pisu handiena?",
